@@ -1,0 +1,343 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "199a767b25442a629fede5db2fa40b93025c0a56ccd6e7fcea5c80276b639bd4",
+    "rigid_vortex_sha256": "ce6197545f37d8d08a0fbc629e26052a4144412c3fe1425a04056c68a64b154f",
+    "smooth_lens_sha256": "b14ac2c310defe5aebabbe283d67a736919b4c2405a21d602b8e282aa54584dd",
+    "test_sha256": "5ff8612f8cd14371fd4c03e078efdbbf87e045a1b237588f6886543cbad5db18"
+  },
+  "core_sha256": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "1a8854e3216455b3b2e399abe4bfe2305a508ad5b638c45631950fd2540f37e1",
+  "rigid_vortex_constraints": {
+    "BPS_obstruction": "For a classical straight static string preserving a usual rigid N=1 magnetic string projector, the chiral variation requires F_i=0. At B0=0 the SB equation instead gives F_SB proportional to -vB^2 even with finite Phi-. Therefore every such smooth B0 core breaks this supersymmetry.",
+    "U1_8_and_X_flux_in_charge_coordinates": [
+      "n/4",
+      "m/10 - 3*n/20"
+    ],
+    "required_Phi_zeros": "Every disk spanning a loop in the finite-energy vacuum with n nonzero has nonzero Phi+ and Phi- boundary winding, forcing zeros of both fields somewhere inside. They can separate from the B0 zero outside the radial ansatz.",
+    "trial_core": "Use angular gauge profiles that are O(r^2) at the origin and constant beyond a compact radius, and scalar profiles of order r^|winding| at the origin. Glue smoothly to the rigid vacuum outside that radius. This gives finite canonical rigid energy.",
+    "unit_B0_joint_winding": [
+      2,
+      -2,
+      1,
+      0,
+      0
+    ],
+    "winding_field_order": [
+      "Phi_+",
+      "Phi_-",
+      "B0",
+      "X",
+      "Xbar"
+    ],
+    "windings": [
+      "2*n",
+      "-2*n",
+      "n",
+      "m",
+      "-m"
+    ]
+  },
+  "rigid_vortex_numerical_witness": {
+    "asymptotic_angular_gauge_fields": [
+      0.5,
+      -1.5
+    ],
+    "asymptotic_scalar_magnitudes": [
+      0.89497549,
+      1.11734904,
+      0.94603144,
+      1.0,
+      1.0
+    ],
+    "boundary_conditions": "Leading regular-core powers at a positive inner cutoff and exact vacuum magnitudes and angular gauges at a finite outer cutoff.",
+    "charge_matrix": [
+      [
+        4,
+        0
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        -3,
+        -1
+      ]
+    ],
+    "couplings": "Canonical diagonal scalar kinetic terms, unit diagonal Abelian kinetic matrix in the displayed charge coordinates, unit driver couplings, Mstar=1 and v8^2=vB^2=vX^2=1.",
+    "field_order": [
+      "Phi_plus",
+      "Phi_minus",
+      "B0",
+      "X",
+      "Xbar"
+    ],
+    "runs": [
+      {
+        "X_at_inner_radius": 0.9483,
+        "Xbar_at_inner_radius": 0.96757,
+        "boundary_residual_upper_bound": 1e-08,
+        "collocation_relative_rms_upper_bound": 1e-07,
+        "converged": true,
+        "dimensionless_tension": 23.49151,
+        "inner_radius": 0.0001,
+        "magnetic_potential_energy_balance_error_upper_bound": 0.0001,
+        "outer_radius": 8.0
+      },
+      {
+        "X_at_inner_radius": 0.9483,
+        "Xbar_at_inner_radius": 0.96757,
+        "boundary_residual_upper_bound": 1e-08,
+        "collocation_relative_rms_upper_bound": 1e-07,
+        "converged": true,
+        "dimensionless_tension": 23.49151,
+        "inner_radius": 0.0001,
+        "magnetic_potential_energy_balance_error_upper_bound": 0.0001,
+        "outer_radius": 12.0
+      },
+      {
+        "X_at_inner_radius": 0.9483,
+        "Xbar_at_inner_radius": 0.96757,
+        "boundary_residual_upper_bound": 1e-08,
+        "collocation_relative_rms_upper_bound": 1e-07,
+        "converged": true,
+        "dimensionless_tension": 23.49151,
+        "inner_radius": 1e-05,
+        "magnetic_potential_energy_balance_error_upper_bound": 0.0001,
+        "outer_radius": 16.0
+      }
+    ],
+    "scope": "Classical numerical stationary profiles in the normalized radial rigid model. Stability, an exact infinite-domain existence theorem and the six-dimensional couplings are unestablished.",
+    "winding_vector": [
+      2,
+      -2,
+      1,
+      0,
+      0
+    ]
+  },
+  "schema": "susy_v116_stratum_pushforward_and_vortex_v1",
+  "seven_dimensional_response": {
+    "Borel_class_from_coarse_pullback": false,
+    "Borel_family_unit_thom": "For a globally marked smooth torus cover with fiberwise C4, form the torus bundle over Y x BC4. Its fixed sections have unit equivariant Thom classes and projection p_! i_! is the identity. This recovers the same wall evaluation with the ordinary surface-bundle Gysin normalization.",
+    "coarse_class_mod4": "i11_!(2*a*r4(h'-beta)*r4(k11)) - i00_!(2*a*r4(h'-beta)*r4(k00))",
+    "coarse_evaluation": "Use the unit oriented Thom classes of the ordinary coarse normal disks. The degree-seven cup class evaluates on the coarse fundamental cycle, with each wall term evaluated once.",
+    "coarse_pointwise_normal_map": "w=z^4",
+    "coarse_thom_pullback_coefficient_mod4": 0,
+    "definitions": "a is the independent order-four base class, beta its integral Bockstein, h'=c1(L2'|z00), and k_j is c1 of the corresponding corrected wall line. Pull all base data back to each stratum.",
+    "normal_degree_of_coarse_pullback": 4,
+    "orbifold_weighted_WCS_evaluation_identified": false,
+    "same_response_off_split": "The response is defined with the stated wall data. The fermion phase off the split family has not been evaluated in this construction.",
+    "split_phase_numerator": "2*a*beta*h + 2*a*c*h",
+    "universal_fourth_root_bordism_character": false
+  },
+  "smooth_finite_holonomy_test": {
+    "category": "Closed smooth ordinary Spin x C4_D_R with the actual compensated gauge and flavor matrices. The result constrains completions admitting this smooth restriction.",
+    "complex_half_census": {
+      "H267_complex_half": [
+        243,
+        0,
+        16,
+        8
+      ],
+      "H3_compensated_hyper_shifts": [
+        1,
+        0,
+        3
+      ],
+      "H3_complex_half": [
+        11,
+        6,
+        10,
+        6
+      ],
+      "hyper": [
+        254,
+        6,
+        26,
+        14
+      ],
+      "hyper_minus_vector": [
+        228,
+        1,
+        6,
+        9
+      ],
+      "vector": [
+        26,
+        5,
+        20,
+        5
+      ]
+    },
+    "eta_convention": "V92 Monnier\u2013Moore vector-minus-hyper chirality. Each complex half represents one half of the quaternionic trace. Neutral gravity and tensor determinant terms cancel in the same-manifold holonomy ratio.",
+    "eta_tests": [
+      {
+        "MM_bare_fermion_phase_exponent": "49/16",
+        "MM_bare_fermion_phase_exponent_mod1": "1/16",
+        "bare_fermion_ratio": "nonreal phase",
+        "bare_fermion_ratio_is_total_anomaly": false,
+        "direct_MM_F1_reduced_weights": [
+          "0",
+          "-5/32",
+          "-1/4",
+          "-5/32"
+        ],
+        "hyper_minus_vector_xi": "-49/16",
+        "n": 4,
+        "rank_zero_subtraction": "subtract (H-V)=244 trivial complex characters",
+        "reduced_complex_Dirac_xi_by_charge": [
+          "0",
+          "-5/32",
+          "-1/4",
+          "-5/32"
+        ],
+        "spin_lift": "product_i exp(pi*e_(2i-1)*e_(2i)/n), i=1,...,4",
+        "spin_shift": 0
+      },
+      {
+        "MM_bare_fermion_phase_exponent": "-39/16",
+        "MM_bare_fermion_phase_exponent_mod1": "9/16",
+        "bare_fermion_ratio": "nonreal phase",
+        "bare_fermion_ratio_is_total_anomaly": false,
+        "direct_MM_F1_reduced_weights": [
+          "0",
+          "3/32",
+          "1/4",
+          "3/32"
+        ],
+        "hyper_minus_vector_xi": "39/16",
+        "n": 4,
+        "rank_zero_subtraction": "subtract (H-V)=244 trivial complex characters",
+        "reduced_complex_Dirac_xi_by_charge": [
+          "0",
+          "3/32",
+          "1/4",
+          "3/32"
+        ],
+        "spin_lift": "product_i exp(pi*e_(2i-1)*e_(2i)/n), i=1,...,4, multiplied by central -1",
+        "spin_shift": 2
+      }
+    ],
+    "exclusion_scope": "With tensor lattice U and its standard action, ordinary integral degree-four source refinements and terms supported only on orbifold fixed strata cannot cancel this smooth restriction. An independent invertible response, changed microscopic fields or a theory with a smaller domain needs a separate analysis.",
+    "gauge_projection": {
+      "cocharacter_determinant_weight": 1,
+      "cocharacter_vector_weights": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "derivation": "The continuous path has angles minus theta in all five planes and external phase exp(i theta/2). At 2 pi the two signs form KS. Its free pullback gives (p1-c1(det)^2)/2=2u^2 before restriction.",
+      "generator": "[qhat^-1,zeta] in determinant-mu4 G8",
+      "lambda_c_coefficient": 2
+    },
+    "internal_lift": "D_R closes only modulo the original KS. The normal and R phases cancel, so its finite flat lift is independent of the spin structure. The actual flavor matrices preserve the six-dimensional symplectic reality.",
+    "lens_is_realized_as_a_frozen_compact_torus_orbifold_family": false,
+    "normal_split": "S7 in H^2 with deck left multiplication by i. The right quaternionic fields x i and x j are orthonormal tangent fields invariant under the deck action. They frame a trivial normal two-plane downstairs. Any of the two total spin lifts induces Spin(5) on its complement with the framed Spin(2) normal lift.",
+    "ordinary_wcs": {
+      "all_possible_exponents_mod1": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "any_matching_refinement": false,
+      "flat_lift": "H^3(L7_4;R)=0, so a zero characteristic flat degree-four class vanishes as a differential class.",
+      "frozen_flat_gauge_class_mod4": [
+        0,
+        0
+      ],
+      "relative_frozen_WCS_exponent_mod1": "0",
+      "source_a": [
+        2,
+        2
+      ],
+      "source_b": [
+        2,
+        -1
+      ],
+      "source_tau": [
+        0,
+        2
+      ],
+      "tangent_lambda_mod4_both_spin_lifts": [
+        2,
+        2
+      ]
+    },
+    "square_subgroup_RP7": {
+      "any_matching_refinement": false,
+      "bare_exponents_mod1": [
+        "5/8",
+        "3/8"
+      ],
+      "odd_hyper_minus_vector": 10,
+      "ordinary_WCS_exponents_mod1": [
+        "0",
+        "1/2"
+      ]
+    }
+  },
+  "stratum_line_descent": {
+    "coarse_lines": "r^3 K_+ at z00, r K_- at z11, and physical external charge-two line L2' at z00 descend to ordinary wall lines.",
+    "nonexchange_proof": "The frozen external charge-two line has characters +1 and -1 at z00 and z11. Generator inversion and line conjugation preserve these signs, so a lift preserving this data fixes both strata.",
+    "scope": "Locally frozen oriented square-orbifold families with the selected R-line reduction and an independent flat C4_D_R class on the base.",
+    "split_comparison": "D_R has trivial R component. On the split family L2'=L2 tensor rho and the corrected relative vacuum line is det(E_c) tensor rho.",
+    "strata": {
+      "z00": {
+        "L2_isotropy_exponent_mod8": 0,
+        "R_line_power": 3,
+        "bare_vacuum_exponent_mod8": 3,
+        "corrected_isotropy_exponent_mod8": 0,
+        "quotient_kernel_parities": {
+          "D_geom": 0,
+          "KN": 0,
+          "KS": 0,
+          "KT": 0
+        }
+      },
+      "z11": {
+        "L2_isotropy_exponent_mod8": 4,
+        "R_line_power": 1,
+        "bare_vacuum_exponent_mod8": 1,
+        "corrected_isotropy_exponent_mod8": 0,
+        "quotient_kernel_parities": {
+          "D_geom": 0,
+          "KN": 0,
+          "KS": 0,
+          "KT": 0
+        }
+      }
+    }
+  },
+  "terminal_decision": {
+    "closed_family_seven_dimensional_stratum_response_constructed": true,
+    "closed_gates": [],
+    "frozen_ordinary_WCS_fails_smooth_restriction": true,
+    "matched_inherited_fermion_phase_off_split": false,
+    "microscopic_same_action_inflow_or_vortex_constructed": false,
+    "normalized_rigid_finite_interval_vortex_witness": true,
+    "ordinary_smooth_restriction_realized_as_frozen_compact_family": false
+  },
+  "version": "V116"
+}

@@ -1,0 +1,1654 @@
+{
+  "artifact_hashes": {
+    "determinant_reduction_sha256": "33d2385fb97f4fd1fdd3b2d50ba17392fc7352d411eaea7031492b8fba509a0e",
+    "empty_orbit_reconstruction_sha256": "e553091150fe1970a479aa137d808f6a82284bce2ce95afdbe19838414ccf8ac",
+    "generator_sha256": "bf839b3d69734484cf6d3aa771d758b7ae810310ee0e7a252447198287987ba8",
+    "higher_extension_tests_sha256": "b0ad41f298f479a6a687e45699fe1ee83ad5f13a9f4b6f1114ddbb1633b06efc",
+    "localized_kernel_sha256": "0cb6bed7250a3709f5cf9b9d881ab94fb79746aa5cd7532793f668bed1e3ba14",
+    "minimal_product_cover_sha256": "f1d4fbb8bd895af6cae7083dce61948f31151c0ce88f0ecf5736df089ce6e39a",
+    "test_sha256": "513227e8836c2b1e1654ff0443646c67a5c3b50c5c2cc13b108c7f444baf798d"
+  },
+  "core_sha256": "07c02e476e216e8b42bf1f7dbb69a050f4675734b3bf5f6612cb9a5c9c24c427",
+  "determinant_reduction": {
+    "bare_fermion_phase_equals_same_determinant_reference": true,
+    "classes": {
+      "a": "c1(rho); the boundary differential character is flat of order dividing four",
+      "b": "c1(sigma); the boundary differential character is flat of order dividing two",
+      "d": "c2(E_w + E_c)",
+      "ell": "(p1(V)-h^2)/2",
+      "h": "c1(L2)",
+      "half_lambda": "Any integral half of lambda on the seven-dimensional boundary",
+      "k": "c1(K^-1), so s=h+2k",
+      "lam": "p1(T)/2",
+      "s": "c1(E_w + E_c)"
+    },
+    "general_minus_reference_bare_APS_density": "8*a**3*h - 8*a**3*s - 8*a**2*d - 6*a**2*h**2 + 6*a**2*s**2 + 4*a*d*s - 20*a*h**3 + 22*a*h**2*s - a*h*lam + a*lam*s - 2*a*s**3",
+    "inherited_even_U": {
+      "boundary_differential_source_shifts": [
+        "0",
+        "-2*(h+k)*a"
+      ],
+      "exact_source_shifts": [
+        "-64*a**2 - 118*a*h + 2*a*s",
+        "-16*a**2 - 37*a*h - a*s"
+      ],
+      "first_reference_source_has_even_integral_characteristic_class": true,
+      "reason": "The V119 ordinary even-U relative exponent is the variation of the cup product Y1*Y2. The first shift is zero as a differential character. The remaining Y1 times the second shift is zero by the flat product rule and the even integral characteristic class of Y1. The locked C2 parity has trivial tensor-source projection.",
+      "relative_phase": "1"
+    },
+    "integral_boundary_factor_of_four_a": "-4*a**2*k - 2*a*d + 6*a*h*k + 6*a*k**2 + d*h + 2*d*k + 8*h**2*k - 6*h*k**2 + half_lambda*k - 4*k**3",
+    "nonsplit_orbifold_response_evaluated": false,
+    "reference_bare_APS_density": "-14*a**4/3 - 62*a**3*b/3 - 139*a**3*h/3 - 39*a**2*b**2/2 - 78*a**2*b*h - 183*a**2*h**2 + 5*a**2*lam/3 - 14*a*b**3/3 - 19*a*b**2*h - 24*a*b*h**2 + 7*a*b*lam/3 + 53*a*h**3/3 + 25*a*h*lam/6 - 265*b**4/24 - 71*b**3*h - 793*b**2*h**2/2 + 265*b**2*lam/24 - 1014*b*h**3 + 71*b*h*lam/2",
+    "reference_gauge_bundle": {
+      "E_c": "1 + 1 + 1",
+      "E_w": "L2 + 1",
+      "K": "1",
+      "same_data": "Keep L2 with its connection, both finite lines, and the tangent spin data. Extend the reference gauge bundle on the common V118 spin filling using its extension of L2."
+    },
+    "remaining_smooth_data": [
+      "spin",
+      "L2",
+      "rho",
+      "sigma"
+    ],
+    "scope": "Closed ordinary smooth spin seven-manifolds with the V118 connected gauge bundle and independent flat C4 and C2 lines.",
+    "why_lambda_is_even": "Spin implies w4=v4. On a closed seven-manifold, v4 pairs trivially with every degree-three mod-two class by the instability of Sq4. Mod-two Poincare duality gives w4=0, and the integral class lambda reduces to w4. The coefficient exact sequence therefore gives an integral half of lambda on the boundary.",
+    "why_the_integral_difference_is_invisible": "The integer-coefficient difference on a common filling is a Chern-Weil polynomial for an integral degree-eight differential character, so its integral modulo one is the boundary evaluation. For a flat first Chern character represented by u in H^1(R/Z), multiplication by any differential class uses the cup product of u with the other class's integral characteristic class. Taking one factor a flat, the complementary product only sees s=h+2k and lambda=2 half_lambda in integral cohomology. Its factor of four annihilates u. No differential half of lambda is needed."
+  },
+  "empty_orbit_reconstruction": {
+    "continuous_charge_counts_k0_through_k4": [
+      144,
+      3,
+      19,
+      11,
+      90
+    ],
+    "gauge_dependent_index": {
+      "basis_powers_x_y_z": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "coefficient_vector": [
+        -354,
+        -487,
+        -309,
+        0,
+        0,
+        0,
+        -188,
+        -176,
+        -56,
+        -64,
+        -39,
+        0,
+        -108,
+        -103,
+        -33,
+        -18
+      ],
+      "coordinates_in_relation_lattice": [
+        232,
+        -89,
+        -309,
+        0,
+        0,
+        0,
+        63,
+        -21,
+        -19,
+        -16,
+        -3,
+        0,
+        -45,
+        -103,
+        -33,
+        -18
+      ],
+      "relation_lattice_hermite_columns_in_basis": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "relations": "For x=rho\u22121, y=sigma\u22121 and z=L2\u22121, impose (1+x)^4=1 and (1+y)^2=1 on the flat boundary, with their polynomial multiples. The spin-seven Dirac spectrum is invariant under simultaneous charge conjugation, giving x\u2192(1+x)^\u22121\u22121, y\u2192y and z\u2192(1+z)^\u22121\u22121. Terms of total degree at least five have no eight-form index density on the common spin filling, since each difference of lines starts in degree two. Inverses can be expanded with a finite polynomial remainder containing five factors. Each relation has zero relative phase on every ordinary smooth background in scope."
+    },
+    "pure_finite_index": {
+      "residue_moduli": [
+        32,
+        32,
+        16,
+        8,
+        2
+      ],
+      "signed_counts_odd_r_r2_Podd_Podd_odd_r_Podd_r2": [
+        -16,
+        -6,
+        -240,
+        -8,
+        -12
+      ],
+      "vanishing_residues": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "relative_ordinary_smooth_anomaly_phase": "1",
+    "remaining_H267_parity_odd_count": 240,
+    "replacement_orbits": [
+      {
+        "L2_exponent": 0,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(-1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(-1 + I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 + I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(-1 + I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 2,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(-1 + I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 + I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 2,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 0
+      },
+      {
+        "L2_exponent": 2,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 1
+          },
+          {
+            "B_flavor": [
+              [
+                "2*sqrt(2)/(1 + I)**3",
+                "0"
+              ],
+              [
+                "0",
+                "2*sqrt(2)/(1 - I)**3"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 2
+      },
+      {
+        "L2_exponent": 3,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "4*sqrt(2)*I/(1 + I)**5",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 3
+      },
+      {
+        "L2_exponent": 3,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 1
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 1,
+            "sigma_exponent": 1
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 3,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 3
+      },
+      {
+        "L2_exponent": 4,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-8*sqrt(2)/(1 + I)**7",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 0
+      },
+      {
+        "L2_exponent": 4,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-8*sqrt(2)/(1 + I)**7",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 0
+      },
+      {
+        "L2_exponent": 4,
+        "lines": [
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 0,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-8*sqrt(2)/(1 + I)**7",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 1,
+            "rho_exponent_mod4": 0,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*I*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 2,
+            "rho_exponent_mod4": 2,
+            "sigma_exponent": 0
+          },
+          {
+            "B_flavor": [
+              [
+                "-sqrt(2)*I*(1 - I)/2",
+                "0"
+              ],
+              [
+                "0",
+                "-sqrt(2)*(1 - I)/2"
+              ]
+            ],
+            "R_flavor": [
+              [
+                "I",
+                "0"
+              ],
+              [
+                "0",
+                "-I"
+              ]
+            ],
+            "m": 3,
+            "rho_exponent_mod4": 2,
+            "sigma_exponent": 0
+          }
+        ],
+        "old_rho_exponent_mod4": 0
+      }
+    ],
+    "same_H_V_T": [
+      300,
+      56,
+      1
+    ],
+    "scope": "This exact coefficient branch keeps the continuous charge inventory, original eleven constant modes and their finite tags, and the unrefined geometric cyclic traces. It cancels the ordinary smooth phase with both independent flat lines. Traces with extra finite stabilizer insertions, anomaly inflow on general compact atlas backgrounds, and a same-action microscopic completion are separate obligations.",
+    "signed_reference_fermion_weights": [
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 0,
+        "signed_count": 18
+      },
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 1,
+        "signed_count": -136
+      },
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 0,
+        "signed_count": 2
+      },
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 1,
+        "signed_count": -4
+      },
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 0,
+        "signed_count": 10
+      },
+      {
+        "L2_exponent": 0,
+        "rho_exponent_mod4": 3,
+        "sigma_exponent": 0,
+        "signed_count": 4
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 0,
+        "signed_count": 8
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 1,
+        "signed_count": -2
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 0,
+        "signed_count": -1
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 1,
+        "signed_count": -1
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 0,
+        "signed_count": 8
+      },
+      {
+        "L2_exponent": 1,
+        "rho_exponent_mod4": 3,
+        "sigma_exponent": 0,
+        "signed_count": 2
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 0,
+        "signed_count": -3
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 1,
+        "signed_count": -4
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 0,
+        "signed_count": -6
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 0,
+        "signed_count": -1
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 1,
+        "signed_count": -12
+      },
+      {
+        "L2_exponent": 2,
+        "rho_exponent_mod4": 3,
+        "sigma_exponent": 0,
+        "signed_count": -4
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 0,
+        "signed_count": -12
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 1,
+        "signed_count": -2
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 0,
+        "signed_count": -2
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 1,
+        "sigma_exponent": 1,
+        "signed_count": -2
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 0,
+        "signed_count": -8
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 3,
+        "sigma_exponent": 0,
+        "signed_count": -3
+      },
+      {
+        "L2_exponent": 3,
+        "rho_exponent_mod4": 3,
+        "sigma_exponent": 1,
+        "signed_count": -1
+      },
+      {
+        "L2_exponent": 4,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 0,
+        "signed_count": -13
+      },
+      {
+        "L2_exponent": 4,
+        "rho_exponent_mod4": 0,
+        "sigma_exponent": 1,
+        "signed_count": -76
+      },
+      {
+        "L2_exponent": 4,
+        "rho_exponent_mod4": 2,
+        "sigma_exponent": 0,
+        "signed_count": -3
+      }
+    ],
+    "split_four_dimensional_zero_modes_preserved": true,
+    "unchanged_geometric_cyclic_traces_at_all_four_strata": true,
+    "why_determinant_reduction_still_applies": "Retuned H267 contributions see only L2 and the two finite lines. Their change is identical on the general and reference bundles, so the V120 determinant reduction of the gauge and H3 terms survives. The inherited tensor action sees the same gauge projection."
+  },
+  "extension_obstructions": {
+    "ancestor_cores": {
+      "V118": "678c48521b029869dd7b9038ae215538fbabf16c84caf8908691041251dc0542",
+      "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb"
+    },
+    "one_stage_parity_postnikov_extensions": {
+      "hypothesis": "On restriction to the pure parity axis, the background projection is a fibration with fiber K(A,d-1), for a finite abelian C2-module A and a single Postnikov class k in H^d(BC2;A), d >= 3.",
+      "proof": {
+        "even_degree": "Write d=2j and k represented by u*x^j for u in A^C2, j>=2. Its pullback is represented by 2^j*u*t^j. On the factored C4 module, 4u=N_C4(u) is zero in positive even cohomology, so q*k=0.",
+        "obstruction": "The spin scalar lens L^7(4) with parity q of its standard C4 bundle and trivial remaining backgrounds lifts. The inherited relative anomaly survives on this lift in both spin structures.",
+        "odd_degree": "Write d=2j+1 and k=c*x^j, j>=1. H^1(BC2;A)=ker(1+g)/(g-1)A is killed by 2 since 2c=(1-g)c on ker(1+g). Thus q*c*(2t)^j=0.",
+        "periodicity": "Cup product by the canonical generator x of H^2(BC2;Z) gives cyclic group cohomology periodicity with local coefficients. For q:C4 -> C2 and t the canonical generator on BC4, q*x=2t."
+      },
+      "pullback_trivializes_inherited_response": false,
+      "pure_parity_lens_exponents_mod1": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    "ordinary_finite_extensions_over_fixed_connected_group": {
+      "hypothesis": "An ordinary finite-kernel extension of the reduced symmetry whose identity component maps isomorphically onto the original connected gauge group.",
+      "inherited_circle_exponent_mod1": "1/2",
+      "inherited_tensor_ratio": "1",
+      "lift": "The flat circle bundle lifts by choosing any preimage of a generator of C4_D. Its powers define a homomorphism from pi1(S1)=Z. Conjugation by that preimage on the connected component is trivial because its projection is central and the projection is injective on that component. The same connected bundle over the Wall manifold therefore combines with the lift.",
+      "pullback_trivializes_inherited_response": false
+    },
+    "references": {
+      "cyclic_cohomology_periodicity": "https://link.springer.com/book/10.1007/978-1-4684-9327-6",
+      "higher_symmetry_backgrounds": "https://arxiv.org/abs/1803.09336"
+    },
+    "restricted_mixed_degree_three_descent": {
+      "background": "Take a in Z^1(-;Z4) for C4_D, h=c1(L2) for the baseline determinant, and B in C^2(-;Z4) with delta B = a cup r4(h). Here r4 is reduction mod 4.",
+      "scope": "The cochains give relative descent for the indicated representatives on liftable backgrounds. The split formula treats only the color term. A complete anomaly response and a dynamical tensor realization are open.",
+      "smooth_circle_coboundary": "-a cup r4(h^3) / 4",
+      "smooth_circle_inverse": "-B cup r4(h)^2 / 4",
+      "smooth_circle_scope": "For the D_R circle in the V119 gauge slice with lambda=32 h^2, the spin index of L2 is -5*integral(h^3)/2. The inherited index mod 4 is 2*(integral(h^3)+ind(L2)) = integral(h^3) mod 4.",
+      "split_color_coboundary": "-2 a cup r4(h) cup r4(c1(E_c)) / 4",
+      "split_color_inverse": "-2 B cup r4(c1(E_c)) / 4",
+      "split_inherited_inverse": "(-1)^<a_bar*h_bar*c1(E_c)_bar + p^3*h_bar,[Y]>",
+      "wall_lift_obstruction": "On the Wall witness, h is primitive and a has unit circle holonomy. The defining class a cup r4(h) evaluates to 1 mod 4 on the product of S1 and a two-cycle pairing to 1 with h. No B exists there."
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "independent_determinant_cover_check": {
+    "integer_filling_polynomial": "-135680*B**4 - 436224*B**3*H - 7168*B**3*a - 1218048*B**2*H**2 - 14592*B**2*H*a - 3744*B**2*a**2 + 2120*B**2*lam - 1557504*B*H**3 - 9216*B*H**2*a - 7488*B*H*a**2 + 3408*B*H*lam - 496*B*a**3 + 56*B*a*lam + 3392*H**3*a - 8784*H**2*a**2 - 556*H*a**3 + 50*H*a*lam",
+    "monomials_annihilated": {
+      "flat_order_16": 6,
+      "flat_order_4": 11
+    },
+    "reference_filling": "The reference E_w=L2+1, E_c=1^3, K=1 extends once the three lines H, a and B extend. In the spin AHSS for BU(1)^3 the only possible degree-seven entry is (6,1). The Sq2 complex over F2 is a tensor product of single-generator complexes with d(t^j)=j*t^(j+1). Its positive degree homology vanishes, so the three lines have a spin filling."
+  },
+  "lift_groupoid_and_split_sector": {
+    "RP7_parity_witness_lifts": false,
+    "RP7_parity_witness_obstruction": "A homomorphism from pi1(RP7)=C2 into C16 sends the generator to an even element.",
+    "Wall_witness_lifts": false,
+    "Wall_witness_obstruction": "The primitive non-torsion h has nonzero reduction mod 4.",
+    "fiber": "When both obstructions vanish, lifts up to isomorphism form an H^1(M;C4 x C8) torsor. Their automorphisms over the fixed original bundle are H^0(M;C4 x C8).",
+    "obstructions_in_original_background": [
+      "r4(h) in H^2(M;C4)",
+      "delta_16(p) in H^2(M;C8), for 0 -> C8 -> C16 -> C2 -> 0"
+    ],
+    "ordinary_six_dimensional_relative_theory": {
+      "construction": "Apply the spin symmetry extension construction of Kobayashi, Ohmori and Tachikawa to the inverse ordinary relative anomaly. Its closed pullback is 1. Choose compatible reference vectors on representatives of degree-six covered spin bordism and transport them along covered bordisms in the inverse anomaly theory. The transport is independent of the bordism because the closed pullback is 1. Sum the resulting vectors in the original inverse anomaly line over the lift groupoid with weight 1/|H^0(M;C4 x C8)|.",
+      "empty_lift_sum": "0",
+      "reference_choice": "The relative theory depends on the trivialization choice.",
+      "references": [
+        "https://arxiv.org/html/1905.05391#S2.SS4",
+        "https://arxiv.org/html/2209.07471"
+      ],
+      "scope": "Ordinary spin bordisms and the prescribed relative anomaly. Nonsplit orbifold compatibility is open."
+    },
+    "split_cochain_descent": {
+      "T4_color_example": "Use h=p=0, D_R on the first circle, and c1(E_c) the cup of the second and third circle classes. Choose c1(E_w)=-c1(E_c) and trivial K. Translation of the root lift by a generating C4 holonomy on the fourth circle pairs opposite signs.",
+      "closed_degree_three_class": "Lambda_3=a_bar cup c_bar + p cup p cup p",
+      "coboundary": "delta(ell_bar cup Lambda_3)=h_bar cup Lambda_3",
+      "cochain_order": "Take h_bar cup Lambda_3 as the representative of the inherited class.",
+      "reference": "Choose compatible cochain representatives for the background and its lifts.",
+      "relative_weight": "(-1)^integral(ell_bar cup Lambda_3)",
+      "root_cochain": "ell in C^1(M;Z4), delta ell=r4(h)",
+      "weighted_T4_nontrivial_color_character": "0",
+      "weighted_T4_trivial": "32768"
+    },
+    "unweighted_fiber_cardinalities_on_trivial_connected_backgrounds": {
+      "S1_x_S5": "1",
+      "S6": "1/32",
+      "T6": "33554432"
+    }
+  },
+  "minimal_product_cover": {
+    "cover": {
+      "central_kernel_invariant_factors": [
+        4,
+        8
+      ],
+      "central_kernel_order": 32,
+      "connected": "G_tilde={(g,z) in G x U(1): z^4=L2(g)} -> G",
+      "connectedness": "L2 has primitive winding (1,1,2) on pi1(G)=Z^3, so the root cover is connected.",
+      "finite": "C4_D_R x C16 -> C4_D_R x C2_P, identity on D_R and reduction modulo two on parity",
+      "lift_conditions": [
+        "h mod 4=0 in H^2(M,C4)",
+        "delta p=0 in H^2(M,C8) for C16 -> C2"
+      ],
+      "lift_groupoid": "When nonempty, classes form an H^1(M,C4 x C8) torsor, with automorphisms H^0(M,C4 x C8).",
+      "local_gauge_algebra_and_particle_representations_preserved_by_pullback": true,
+      "root_c1": "h=4H, s1=4H-2k=2S, b=8B, 4 a=16 B=0 for the two flat lines"
+    },
+    "cover_compatible_spin_filling": {
+      "AHSS_incoming_d2_rank": 34,
+      "AHSS_only_total_degree_seven_entry": [
+        6,
+        1
+      ],
+      "AHSS_outgoing_d2_rank": 12,
+      "APS_filling": "The only total-degree-seven term is killed by the two d2 maps dual to Sq^2. Integral homology is free and even, so reduction before the incoming d2 loses no rank. On this filling extend the C4 and C16 lines as continuous lines and use b=8B. The gauge lift, its fourth-root isomorphism, and the boundary connections extend together.",
+      "extended_group": "G_tilde x U(1)_a x U(1)_B",
+      "mod2_dimensions_H4_H6_H8": [
+        17,
+        46,
+        108
+      ],
+      "polynomial_cohomology": "The projection (det E_w,K,Z) of G_tilde onto U(1)^3 has kernel SU(2)xSU(3). Its universal c2(E_w), c2(E_c), c3(E_c) restrict to fiber generators. Their monomials give the integral Leray-Hirsch basis over the polynomial base.",
+      "spin_bordism_degree_seven": 0
+    },
+    "inherited_tensor_and_split": {
+      "ordinary_smooth_even_U_proof": "Already on the original ordinary slice, 4 beta=0 in differential cohomology, so Delta Y1=0 and Delta Y2=2 beta (k-19h) has order at most two. The characteristic of Y1 is even by the spin-seven Wu relation. Hence the V119 relative even-U differential cup Y1 Delta Y2 vanishes. This uses the fixed inherited source and cup convention.",
+      "ordinary_smooth_tensor_character_trivial_on_original_slice": true,
+      "relative_Y_shift_after_s_equals_h_minus_2k": [
+        "-64*beta**2 - 116*beta*h - 4*beta*k",
+        "-16*beta**2 - 38*beta*h + 2*beta*k"
+      ],
+      "split_character_before_cover": "(-1)^<a_bar*h_bar*c1(E_c)_bar + p^3*h_bar,[Y]>",
+      "split_character_trivial_on_cover": true,
+      "split_proof": "Every term in the split wall exponent contains h mod 2, which is zero on the cover."
+    },
+    "minimality_within_product_ansatz": {
+      "circle_weighted_index": "53*m**3/3 + 25*m/3",
+      "circle_witness": "On S1 x CP3 take primitive D_R holonomy on S1 and trivial parity. With integral u^3=1 choose h=s1=m u, E_w=L2+1, E_c=1^3, K trivial. Then s2=m^2 u^2 and lambda=2u^2. For any root degree d not divisible by four, m=lcm(d,2)=2 mod 4 gives an actual root and weighted index 2 mod 4, so the ordinary phase is -1.",
+      "connected_root_degree_must_be_multiple_of_four": true,
+      "minimality_scope": "Product covers using a root of L2 and a cyclic parity cover, with D_R fixed. The two axis exclusions are independent. This does not classify entangled or higher extensions.",
+      "original_C2_parity_exponents_mod1": [
+        "9/16",
+        "7/16"
+      ],
+      "parity_lens_proof": "On L^7_{2m}(1,1,1,1) use the spin lift induced by four identical line rotations. Then lambda=2u^2, the pulled-back sign has b=m u, and the primitive flat linking value is \u00b11/(2m). Three times the pure parity density has integral levels for m=2,4. Its nontrivial phases, together with RP7, exclude C2, C4 and C8 on the parity axis. An odd factor in a cyclic cover restricts to the same sign on its 2-primary subgroup.",
+      "parity_lens_third_multiple_exponents_mod1_up_to_orientation": {
+        "4": "3/4",
+        "8": "1/2"
+      }
+    },
+    "ordinary_smooth_character_trivial_on_cover": true,
+    "scope": "This is a theorem about the prescribed ordinary smooth and split wall anomaly characters after changing the global form. The ordinary covering proof uses independent spin and finite backgrounds. The split result uses the inherited split or fixed atlas character. It leaves a coherent microscopic six-dimensional sector on the original backgrounds, and the nonsplit orbifold anomaly and its gluing law, open.",
+    "smooth_relative_index": {
+      "ancestor_APS_density_I8": "-14*a**4/3 - 62*a**3*b/3 - 115*a**3*h/3 - 8*a**3*s1 - 39*a**2*b**2/2 - 78*a**2*b*h - 189*a**2*h**2 + 5*a**2*lambda/3 + 2*a**2*s1**2 + 4*a**2*s2 - 14*a*b**3/3 - 19*a*b**2*h - 24*a*b*h**2 + 7*a*b*lambda/3 - 7*a*h**3/3 + 22*a*h**2*s1 + 19*a*h*lambda/6 + a*lambda*s1 - 2*a*s1*s2 - 265*b**4/24 - 71*b**3*h - 793*b**2*h**2/2 + 265*b**2*lambda/24 - 1014*b*h**3 + 71*b*h*lambda/2",
+      "boundary_lambda_divisibility": "For any closed spin seven-manifold, w4=v4=0 because Sq^4 vanishes on degree three. Hence lambda=p1/2 has even integral characteristic. For a flat differential factor its cup product uses the integral characteristic of the other factor. We use this divisibility only on the boundary, after verifying integrality on the spin filling.",
+      "multiples_by_flat_factor_after_Wu": {
+        "contains_B_but_no_a": [
+          -135680,
+          -436224,
+          -1218048,
+          4240,
+          -1557504,
+          6816
+        ],
+        "contains_a": [
+          -496,
+          -460,
+          -48,
+          -3744,
+          -7488,
+          -9072,
+          24,
+          12,
+          -7168,
+          -14592,
+          -9216,
+          112,
+          -448,
+          2112,
+          76,
+          -12,
+          12
+        ]
+      },
+      "ordinary_smooth_fermion_character_trivial_on_cover": true,
+      "pure_D_R_subtraction": "The V117 lens coordinates detect the order-64 ordinary spin bordism bound for BC4. The retuned pure D_R character vanishes on those generators. Its signed density is minus 16 times the charge-one and minus 6 times the charge-two relative line index.",
+      "subtracted_pure_D_R_density": "-14*a**4/3 + 5*a**2*lambda/3",
+      "third_multiple_residual_covered_APS_density_I8": "-135680*B**4 - 436224*B**3*H - 7168*B**3*a - 1218048*B**2*H**2 - 14592*B**2*H*a - 3744*B**2*a**2 + 2120*B**2*lambda - 1557504*B*H**3 - 9216*B*H**2*a - 7488*B*H*a**2 + 3408*B*H*lambda - 496*B*a**3 + 56*B*a*lambda - 448*H**3*a + 2112*H**2*S*a - 9072*H**2*a**2 - 460*H*a**3 + 38*H*a*lambda + 24*S**2*a**2 - 48*S*a**3 + 6*S*a*lambda - 12*S*a*s2 + 12*a**2*s2",
+      "two_primary_index": "Write u=rho-1 and v=sigma-1 in flat differential K. The binomial relations give 4u in (u^2) and 2v in (v^2). Because a product with a flat K class uses the other factor's underlying K class, u^5=v^5=0 on a seven-complex: the other four factors are in skeletal filtration F^2 and multiply into F^8. Thus 4^4u=2^4v=0. The signed relative Dirac pairing lies in the subgroup these classes generate over ordinary K, so its exponent is two-primary. Multiplying by three is injective on that subgroup."
+    },
+    "split_character_trivial_on_cover": true
+  },
+  "parent_core_sha256": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+  "reconstructed_wall_checks": {
+    "basic_split_fermion_character_after_reconstruction": "(-1)^<a_bar*h_bar*c1(E_c)_bar + p^3*h_bar,[Y]>",
+    "conditional_AP_diagonal_isotropy": {
+      "change_in_pure_normal_polynomial_coefficients_at_z00": {
+        "x3": "-11/32",
+        "x_p1T4": "-1/32"
+      },
+      "obstruction_with_fixed_local_response": "The removed whole four-orbits have scalar parity tags and zero summed pure-normal term. With s(m)=(-1,1,1,-1), the new diagonal shifts are -(11,1)*sum_{p=1} s(m)/96. Requiring the old diagonal pure-normal response and keeping all other fields and terms forces this sum to zero. Reducing mod two forces an even number of inserted odd-parity lines. The removed odd count is a multiple of four, so the original odd total 265 stays odd and cannot cancel the ordinary RP7 parity phase.",
+      "scope": "At z00, if the background category includes a diagonal AP isotropy with the same order-four normal action, use the actual replacement m,p labels in the V93 kernel. Basic split backgrounds use A without a parity insertion.",
+      "signed_sum_over_P_odd_lines": 3
+    },
+    "split_eta_argument": "Each removed or added block has empty vertical Dirac kernel. At a positive vertical mass mu, D_v/mu intertwines the vertical chiralities and commutes with the geometric rotation and the basic horizontal transitions. For each horizontal eigenvalue l the projected matrix has diagonal entries l,-l and both off-diagonal entries mu. Its eigenvalues are paired and the reduced eta invariant of that block vanishes. The displayed inherited split wall character therefore survives the reconstruction unchanged.",
+    "split_witness": "RP3 x S2 with primitive P on RP3 and h degree one on S2.",
+    "split_witness_phase_after_reconstruction": "-1"
+  },
+  "schema": "susy_v120_global_cover_and_boundary_v1",
+  "terminal_decision": {
+    "arbitrary_nonsplit_equivariant_anomaly_evaluated": false,
+    "closed_gates": [],
+    "cover_preserves_original_background_category": false,
+    "displayed_split_relative_anomaly_vanishes_on_cover": true,
+    "ordinary_relative_anomaly_vanishes_on_cover": true,
+    "reconstruction_trivializes_inherited_basic_split_character": false,
+    "reconstruction_trivializes_original_ordinary_relative_anomaly": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "version": "V120"
+}

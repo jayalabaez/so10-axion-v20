@@ -1,0 +1,857 @@
+{
+  "artifact_hashes": {
+    "conditional_wall_packets_sha256": "b9a7f15b7b860303ae444fb6af3dfaf3c360da429512b43493dde44bc9e4ffff",
+    "fixed_stratum_curvature_sha256": "690e38e319da0b97932c057b39158e5fda0b7a310d750f298d6e632e0cdd587e",
+    "generator_sha256": "325fd9b734e519ce1b21d5c50e853cebb72a195c0cb16a17a91551bc7d90bb95",
+    "normal_root_torsion_probe_sha256": "393081cc93c5ecb87f0de7cb3d69232f1d7fb01845ac1485b90fc8780eee7ebf",
+    "test_sha256": "0fd8511dde4a57f53e95fa9702de6cbc50fb7fc95dde09aff6c6d840fbafba42"
+  },
+  "conditional_wall_packets": {
+    "finite_retagging_interpretation": "A pair of opposite rho tags gives the degree-six density beta^2(h+b); the extra terms at z11 are multiples of four in the flat rho character and vanish. On spin five-manifolds beta^2 b has zero evaluation by the Wu pairing in V122. Two active packets supply 2 beta^2 h, precisely the Bockstein sign, while their parity coordinates restore the basic p^3 h sign. The full six-coordinate check also excludes any residual pure finite or joint mixed character.",
+    "five_dimensional_flat_eta_orders": [
+      4,
+      2,
+      8,
+      2,
+      4,
+      2
+    ],
+    "four_quotient_sectors": {
+      "A0_T0": {
+        "active_quotient_packets": [],
+        "additional_Weyl_modes": 0,
+        "connected_moments_required_and_supplied": [
+          0,
+          0
+        ],
+        "decorated_geometric_packet_characters": {
+          "z00": -1,
+          "z10": -1,
+          "z11": -1
+        },
+        "finite_ratio_and_neutral_reference_restored": true,
+        "packet_six_finite_eta_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restored_connected_moments": [
+          18,
+          108
+        ],
+        "restored_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ]
+      },
+      "A0_T1": {
+        "active_quotient_packets": [
+          "z10",
+          "z11"
+        ],
+        "additional_Weyl_modes": 11,
+        "connected_moments_required_and_supplied": [
+          18,
+          108
+        ],
+        "decorated_geometric_packet_characters": {
+          "z00": -1,
+          "z10": 1,
+          "z11": 1
+        },
+        "finite_ratio_and_neutral_reference_restored": true,
+        "packet_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ],
+        "restored_connected_moments": [
+          18,
+          108
+        ],
+        "restored_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ]
+      },
+      "A1_T0": {
+        "active_quotient_packets": [
+          "z00",
+          "z11"
+        ],
+        "additional_Weyl_modes": 11,
+        "connected_moments_required_and_supplied": [
+          18,
+          108
+        ],
+        "decorated_geometric_packet_characters": {
+          "z00": 1,
+          "z10": -1,
+          "z11": 1
+        },
+        "finite_ratio_and_neutral_reference_restored": true,
+        "packet_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ],
+        "restored_connected_moments": [
+          18,
+          108
+        ],
+        "restored_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ]
+      },
+      "A1_T1": {
+        "active_quotient_packets": [
+          "z00",
+          "z10"
+        ],
+        "additional_Weyl_modes": 12,
+        "connected_moments_required_and_supplied": [
+          20,
+          116
+        ],
+        "decorated_geometric_packet_characters": {
+          "z00": 1,
+          "z10": 1,
+          "z11": -1
+        },
+        "finite_ratio_and_neutral_reference_restored": true,
+        "packet_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "restored_connected_moments": [
+          18,
+          108
+        ],
+        "restored_six_finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    "neutral_reference": "Set the two horizontal finite bundles to the identity while keeping the same spatial \u03b1,\u03c4. In this reference the signed difference between transformed and original undeformed wall spectra sees L2 alone and has both linear and cubic determinant moments zero. Its APS density vanishes identically, and Omega5^Spin(BU(1))=0 by the V122 filling calculation. Adding the six calibrated finite coordinates thus restores the full exponentiated marked relative phase and its connected reference. The other V122 contributions are unchanged.",
+    "packet_data": {
+      "z00": {
+        "complex_normal_exponent_mod8": 2,
+        "extra_geometric_sign_line": "N_z00^2",
+        "left_Weyl_weights_k_r_p": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1
+          ]
+        ],
+        "linear_cubic_moments": [
+          10,
+          58
+        ],
+        "local_determinant_line": "L2' rho^-1",
+        "neutral_reference_APS_density": "29*h**3/3 - 5*h*p1/12",
+        "physical_L2_prime_exponent_mod8": 0,
+        "relative_rho_retagging_density_with_parity_kept": "b*beta**2 + beta**2*h",
+        "six_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        "stabilizer_word": "A",
+        "undecorated_coefficient_character": -1
+      },
+      "z10": {
+        "complex_normal_exponent_mod8": 4,
+        "extra_geometric_sign_line": "N_z10^1",
+        "left_Weyl_weights_k_r_p": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1
+          ]
+        ],
+        "linear_cubic_moments": [
+          10,
+          58
+        ],
+        "local_determinant_line": "L2' N_z10^-1 rho^-1",
+        "neutral_reference_APS_density": "29*h**3/3 - 5*h*p1/12",
+        "physical_L2_prime_exponent_mod8": 4,
+        "relative_rho_retagging_density_with_parity_kept": "b*beta**2 + beta**2*h",
+        "six_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        "stabilizer_word": "UA^2",
+        "undecorated_coefficient_character": -1
+      },
+      "z11": {
+        "complex_normal_exponent_mod8": 2,
+        "extra_geometric_sign_line": "N_z11^2",
+        "left_Weyl_weights_k_r_p": [
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "linear_cubic_moments": [
+          8,
+          50
+        ],
+        "local_determinant_line": "L2' N_z11^-2 rho^-1",
+        "neutral_reference_APS_density": "25*h**3/3 - h*p1/3",
+        "physical_L2_prime_exponent_mod8": 4,
+        "relative_rho_retagging_density_with_parity_kept": "b*beta**2 - 4*b*beta*h + beta**2*h - 4*beta*h**2",
+        "six_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "stabilizer_word": "UA",
+        "undecorated_coefficient_character": -1
+      }
+    },
+    "quotient_projection_assumption": "This is a conditional zero-mode construction with the fixed marked geometry and an invariant-field projection for localized coefficient bundles. The chosen transverse normal power has old stabilizer sign -1. Every candidate Weyl is P odd, so the projection retains it exactly when the stabilizer carries P. The lone order-two quotient stratum is represented by z10; its z01 image is counted once. No propagating mode is added in the undecorated reference sector. Decorated sectors have 11 or 12 additional physical Weyls at this projection level.",
+    "restricted_minimum": {
+      "charge_alphabet_k": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "first_weight_multiset_at_each_minimum": {
+        "z00": [
+          -1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "z10": [
+          -1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "z11": [
+          -1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "minimum_Weyl_count_each_activation": {
+        "z00": 6,
+        "z10": 6,
+        "z11": 5
+      },
+      "minimum_total_Weyls": 17,
+      "reason": "The two single decorations activate the XOR packet and exactly one other packet. The double decoration activates both other packets. The required connected moments therefore force the three individual packet moments. Enumerating sorted charge multisets exhausts the fixed alphabet. The displayed spectra attain the resulting lower bound and all finite tests.",
+      "scope": "Disjoint activated packets of ordinary left Weyl determinant lines with charges k=-4 through +4 and no additional modes in the undeformed spatial sector. This bound does not cover other charge alphabets, nonabelian representations, interacting sectors, or different projection rules."
+    },
+    "scope": "Marked products with horizontally trivial normal geometry and the same horizontal bundles as V122. Relative phases and anomaly polynomials are verified after projection. This construction does not define an absolute local microscopic path integral at separately varied strata, cancel independent-corner half periods, establish allowed interactions, or prove gluing on nonsplit or unmarked orbifolds."
+  },
+  "core_sha256": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+  "full_corner_curvature_and_relative_inverse": {
+    "characteristic_classes": "c=c1 of the physical determinant, x=2u for the genuine normal spin root, p1=p1(T).",
+    "explicit_integer_line_index_decomposition": "Set T(v,w)=J(v+w)+J(v-w)-2J(v)=v*w^2 and U(u)=J(2u)-2J(u)=u^3. The normal-neutral residuals are -5T(u,c)+15T(c,u)+6U(u)-3J(u), -16T(u,c)+12T(c,u)+12U(u)-6J(u), and 5T(c,u) at z00,z11 and the C2 stratum respectively. Reverse their signs and subtract each difference from the actual packet normal weights to obtain quantized APS inverses.",
+    "full_cover_shifts_when_the_local_tag_is_odd": {
+      "z00": {
+        "f3": "-232/3",
+        "f_p1T4": "5/6",
+        "x2_f": "15/2",
+        "x3": "11/16",
+        "x_f2": "-10",
+        "x_p1T4": "1/16"
+      },
+      "z01": {
+        "f3": "-116/3",
+        "f_p1T4": "5/12",
+        "x2_f": "5/4",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z10": {
+        "f3": "-116/3",
+        "f_p1T4": "5/12",
+        "x2_f": "5/4",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z11": {
+        "f3": "-200/3",
+        "f_p1T4": "2/3",
+        "x2_f": "6",
+        "x3": "11/8",
+        "x_f2": "-32",
+        "x_p1T4": "1/8"
+      }
+    },
+    "normalization": "Use the V93 half-angle kernel on the full reconstructed H267 matrices. The order-four shift is measured at the corresponding C4 point and each order-two cover density uses the original 1/4 average. The physical C2 quotient stratum has both cover points, so their polynomials add and the spectral packet is counted once.",
+    "physical_stratum_terms": {
+      "z00": {
+        "H267_local_curvature_shift": "-29*c**3/3 - 5*c**2*u + 5*c*p1/12 + 15*c*u**2 + p1*u/8 + 11*u**3/2",
+        "activated_local_Weyl_curvature": "29*c**3/3 + 44*c**2*u - 5*c*p1/12 + 80*c*u**2 - p1*u + 64*u**3",
+        "geometric_packet_weight_in_spin_root_units": [
+          "c + 4*u",
+          "c + 4*u",
+          "c + 4*u",
+          "c + 4*u",
+          "3*c + 4*u",
+          "3*c + 4*u"
+        ],
+        "normal_neutral_residual": "-5*c**2*u + 15*c*u**2 + p1*u/8 + 11*u**3/2",
+        "quantized_relative_inverse": "-39*c**2*u - 95*c*u**2 + 7*p1*u/8 - 139*u**3/2",
+        "residual_with_actual_normal_weights": "39*c**2*u + 95*c*u**2 - 7*p1*u/8 + 139*u**3/2"
+      },
+      "z10": {
+        "H267_local_curvature_shift": "-29*c**3/3 + 5*c*p1/12 + 5*c*u**2",
+        "activated_local_Weyl_curvature": "29*c**3/3 - 36*c**2*u - 5*c*p1/12 + 48*c*u**2 + p1*u/3 - 64*u**3/3",
+        "geometric_packet_weight_in_spin_root_units": [
+          "c",
+          "c",
+          "c",
+          "c",
+          "3*c - 4*u",
+          "3*c - 4*u"
+        ],
+        "normal_neutral_residual": "5*c*u**2",
+        "quantized_relative_inverse": "36*c**2*u - 53*c*u**2 - p1*u/3 + 64*u**3/3",
+        "residual_with_actual_normal_weights": "-36*c**2*u + 53*c*u**2 + p1*u/3 - 64*u**3/3"
+      },
+      "z11": {
+        "H267_local_curvature_shift": "-25*c**3/3 - 16*c**2*u + c*p1/3 + 12*c*u**2 + p1*u/4 + 11*u**3",
+        "activated_local_Weyl_curvature": "25*c**3/3 - 56*c**2*u - c*p1/3 + 112*c*u**2 + p1*u/2 - 32*u**3",
+        "geometric_packet_weight_in_spin_root_units": [
+          "-c + 8*u",
+          "2*c - 4*u",
+          "2*c - 4*u",
+          "2*c - 4*u",
+          "3*c - 8*u"
+        ],
+        "normal_neutral_residual": "-16*c**2*u + 12*c*u**2 + p1*u/4 + 11*u**3",
+        "quantized_relative_inverse": "72*c**2*u - 124*c*u**2 - 3*p1*u/4 + 21*u**3",
+        "residual_with_actual_normal_weights": "-72*c**2*u + 124*c*u**2 + 3*p1*u/4 - 21*u**3"
+      }
+    },
+    "quantization": "The order-four normal-neutral residuals are integral combinations of J(u) and the ordinary integral cubic cup terms. The physical order-two residual is 5*c*u^2. Adding the actual geometric normal powers changes each residual by differences of honest spin line indices. Each physical residual has integral periods independently on the stated ordinary spin domain. Its inverse can be defined by a Spin(5) filling extending the two lines, using ordinary differential cups and spin line eta. It supplies a quantized curvature target. Equality of the full equivariant torsion characters and realization by the microscopic tensor action are open.",
+    "same_fields_with_arbitrary_integral_normal_root_retagging": "At z00 and the physical C2 stratum all determinant weights k are positive. Changing to any normal-root charges nu adds nonnegative sum(k*nu^2)/2 to the c*u^2 coefficient, which would have to decrease. At z11 denote the normal weights of k=3 and k=-1 by v,e. The linear cancellation conditions leave v=1+3t, e=5t-1, and the three k=2 weights must sum to 6-8t. The mixed quadratic condition requires their square sum to be -(t+1)(t+13). For its nonnegative range -13<=t<=-1 this violates the three-variable square-sum lower bound (6-8t)^2/3. Outside that range the required square sum is negative.",
+    "same_local_gauge_polynomial_on_flat_normal_geometry": true,
+    "separate_cover_point_half_period": {
+      "period_at_each_cover_point": "5/2",
+      "physical_quotient_period": "5",
+      "test": "CP3, c=u the hyperplane class, p1=4u^2. Split the physical C2 term equally between cover points."
+    },
+    "why_integer_normal_powers_alone_do_not_remove_curvature": "At z00 the full H267 coefficient of u*p1 is 1/8. An ordinary Weyl twist by an integer power of the normal plane has even charge in u, so the sum of all such mixed gravity coefficients lies in (1/12)Z. It cannot cancel 1/8. This is a curvature constraint on plane-power Weyls even though the full physical stratum admits an integral spin eta inverse."
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "independent_normal_root_torsion_probe": {
+    "extra_triggered_Weyl_obstruction": {
+      "assumptions": "The only variable normal-curvature repair consists of additional ordinary Weyl lines activated or removed by the same local P sign projection. Every varying line then has P odd. Counts may be signed for disappearing fields. Keep the ordinary normal background and hold all other parity-dependent responses fixed.",
+      "cannot_be_torsion_neutral_in_all_sectors": true,
+      "common_marked_root_sector_witnesses": [
+        {
+          "active_normal_linear_moment": 0,
+          "alpha": 0,
+          "common_C8_root_disk_exponent_mod1": "0",
+          "independent_root_L3_times_S2_exponent_mod1": "0",
+          "tau": 0
+        },
+        {
+          "active_normal_linear_moment": 6,
+          "alpha": 0,
+          "common_C8_root_disk_exponent_mod1": "0",
+          "independent_root_L3_times_S2_exponent_mod1": "1/2",
+          "tau": 1
+        },
+        {
+          "active_normal_linear_moment": 9,
+          "alpha": 1,
+          "common_C8_root_disk_exponent_mod1": "1/2",
+          "independent_root_L3_times_S2_exponent_mod1": "1/4",
+          "tau": 0
+        },
+        {
+          "active_normal_linear_moment": 3,
+          "alpha": 1,
+          "common_C8_root_disk_exponent_mod1": "1/2",
+          "independent_root_L3_times_S2_exponent_mod1": "3/4",
+          "tau": 1
+        }
+      ],
+      "fixed_linear_normal_moments": {
+        "z00": 3,
+        "z11": 6,
+        "z2": 0
+      },
+      "independent_honest_root_witness": "On RP\u00b3xS\u00b2 use primitive sigma on RP\u00b3 and normal root M of degree one on S\u00b2. The basis eta is 1/4 for the induced spin lens choice.",
+      "reason": "At trivial determinant and rho, the V122 spin-five formula with M as the continuous line says the relative parity-normal coordinate is the linear moment modulo four times xi((sigma-1)(M-1)). Cross terms with the determinant or rho are absent. Curvature cancellation fixes the indicated moment through the mixed gravitational density.",
+      "scope": "This excludes the stated Weyl-only mechanism with an unchanged finite response. It leaves independent finite responses and absolute spin-index terms triggered by the isotropy label open. A reduction which trivializes the normal differential line excludes the C8 test; bounding real curvature alone does not trivialize its flat holonomy. The calculation does not construct arbitrary Gamma gluing."
+    },
+    "literal_geometric_kernel_check": {
+      "corners": {
+        "z00": {
+          "k2nu_minus_k_mod2": 0,
+          "knu2_minus_k_mod8": 0,
+          "nu3_minus_nu_mod24": 12,
+          "required_moments": [
+            10,
+            58,
+            10,
+            -30,
+            3,
+            -33
+          ]
+        },
+        "z11": {
+          "k2nu_minus_k_mod2": 0,
+          "knu2_minus_k_mod8": 0,
+          "nu3_minus_nu_mod24": 0,
+          "required_moments": [
+            8,
+            50,
+            32,
+            -24,
+            6,
+            -66
+          ]
+        },
+        "z2": {
+          "k2nu_minus_k_mod2": 0,
+          "knu2_minus_k_mod8": 4,
+          "nu3_minus_nu_mod24": 0,
+          "required_moments": [
+            10,
+            58,
+            0,
+            -10,
+            0,
+            0
+          ]
+        }
+      },
+      "excludes_genuine_odd_normal_Weyl_only_raw_inverse_at": [
+        "z00",
+        "z2"
+      ],
+      "hypothesis": "Keep the V103 kernel D_geom identifying tangent and normal central signs with no internal entry. A genuine tangent Weyl has odd normal root charge nu, so a normal-neutral individual packet only belongs to the independent marked product reduction.",
+      "necessary_congruences": "For odd nu, nu\u00b2=1 mod 8, nu\u00b3=nu mod 24, and k\u00b2=k mod 2. These identities survive signed sums and restriction of any genuine representation to the two commuting line weights.",
+      "order_of_required_moments": [
+        "sum k",
+        "sum k^3",
+        "sum k^2 nu",
+        "sum k nu^2",
+        "sum nu",
+        "sum nu^3"
+      ]
+    },
+    "normal_root_C8_spin_disk": {
+      "finite_residue_rows": [
+        {
+          "normal_power_mod8": 0,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 0,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 0,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 0,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 1,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 1,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 1,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 1,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 2,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 2,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 2,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 2,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 3,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 3,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 3,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 3,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 4,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 4,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 4,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 4,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 5,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 5,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 5,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 5,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 6,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 6,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 6,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 6,
+          "parity_exponent_mod1": "0",
+          "rho_power_mod4": 3
+        },
+        {
+          "normal_power_mod8": 7,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 0
+        },
+        {
+          "normal_power_mod8": 7,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 1
+        },
+        {
+          "normal_power_mod8": 7,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 2
+        },
+        {
+          "normal_power_mod8": 7,
+          "parity_exponent_mod1": "1/2",
+          "rho_power_mod4": 3
+        }
+      ],
+      "geometry": "Take the oriented boundary of the disk bundle of a line of Euler class 8b over the product-spin S\u00b2xS\u00b2, where b is the sum of the two sphere generators. The disk bundle is spin and the boundary has fundamental group C8. The pulled-back line M of class b has a primitive C8 flat boundary connection. It can be the normal Spin(2) root since its square has C4 quarter-turn holonomy.",
+      "horizontal_finite_lines_on_probe": "sigma=M^4 and rho=M^2; rho can also be trivial.",
+      "one_Weyl_toggle": "At fixed rho, toggling sigma changes n=nu+2*r to n+4. The difference of indices is n\u00b2/2+2*n, hence nu/2 modulo one. This test is unaffected by any even rho power. One may also reverse the toggle when the compensated reference includes sigma; the sign is the same.",
+      "rank_zero_APS_formula": "xi(M^n-1)=(n^3-16*n)/24 mod 1",
+      "relative_integrals_b_cubed_and_p1_b": [
+        "1/4",
+        "16"
+      ],
+      "xi_of_flat_product_(sigma-1)(M-1)": "1/2"
+    }
+  },
+  "marked_projection_and_transport": {
+    "C2_orbit_projection_ranks": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ambient_spin_lift": {
+      "conditional_local_lift": "A normal half-angle factor Sigma and the selected R-line r have opposite phases zeta and zeta^-1 at C4, i and -i at C2. With the tangent spin representation use (Sigma*r) or its inverse to kill the old central kernel; the center parities agree for the two choices. The horizontal normal/R line must be trivialized for the spectrum in this computation. This is a local compatibility check.",
+      "coordinate_order": [
+        "T4",
+        "N2",
+        "Spin11",
+        "R",
+        "H3",
+        "H267",
+        "k4"
+      ],
+      "normal_R_compensated_kernel_parities": {
+        "D_geom": 0,
+        "KN": 0,
+        "KS": 0,
+        "KT": 0
+      },
+      "primary_marked_choice": "Independent tangent Spin structure on the base, pulled back to the stratum gerbe.",
+      "tangent_only_kernel_parities": {
+        "D_geom": 1,
+        "KN": 0,
+        "KS": 0,
+        "KT": 1
+      }
+    },
+    "compensated_deck_extension": "On the marked product cover use deck B_R=A D_R. Rebase by the global vertical A P^alpha, which acts as the identity on the invariant subspace, giving the horizontal factor D_R P^alpha at every physical stratum. At z11 the covering representative uses U P^tau on both sides of this comparison, so no extra tau survives. The induced order-two orbit gives one physical copy. In this rebased, normal-flat presentation L_j uses rho(a+t)^-1, so the remaining common determinant is L2 and the actual finite arguments are a+t,p+alpha*r2(t).",
+    "descended_line_on_rebased_gerbe": "For Weyl weight (k,r), the horizontal factor is L2^k rho(a+t)^r sigma(p+alpha*r2(t)); the inertia factor is sign^(1+delta_j). This expression uses an independent tangent spin module. It also applies to the compensated ambient module when the horizontal Sigma*r factor is fixed trivial. Its determinant is the ordinary projected Dai-Freed line; the determinant of the inactive zero module is the canonical unit.",
+    "field_on_each_marked_stratum": "On the stratum with isotropy C_n use the coefficient L_j^k rho^r Q_j with Q_j=N_j^(n/2)*sigma_orb. Here N_j is the equivariant normal line, sigma_orb includes the marked spatial parity and horizontal parity, and L_j is L2' N_j^-s_j with the effective horizontal rho removed. The ordinary tangent Spin bundle is pulled back from the base. On the fixed-stratum gerbe take invariant sections by the normalized finite projector. The stabilizer action of Q_j is (-1)^(1+delta_j) with delta_j=alpha, alpha xor tau, tau at the physical strata. A surviving bundle has trivial inertia and descends. A nontrivial sign has zero invariant sections. This is a rule on separate marked sectors.",
+    "finite_chiral_superfield_assignment": "In an N=1 line multiplet one can take Rtilde charges 1 on the scalar and 0 on its Weyl fermion with external charge 2k. The old relation P=Rtilde^2*k_external^4*f then gives odd parity on both. The compensated D_R action is trivial on theta. This is a representation check for the finite action, with no choice of superpotential or full continuous R and flavor completion.",
+    "local_determinant_normal_corrections": [
+      0,
+      2,
+      1,
+      1
+    ],
+    "normal_exponents_mod8_z00_z11_z10_z01": [
+      2,
+      2,
+      4,
+      4
+    ],
+    "physical_determinant_exponents_mod8_z00_z11_z10_z01": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "restoration_on_marked_monodromic_covers": "The packet equality of connected and finite characters holds for every horizontal pair of finite arguments on product backgrounds. Apply it to the effective deck-shifted arguments and separately to the effective reference t,alpha*r2(t). It therefore holds for their relative ratio on the marked cover with that compensated lift and flat normal geometry. The original V121 wall theory can keep its basic coupling on this domain.",
+    "scope": "This constructs the projected fields and their marked anomaly ratio. An honest general ambient lift, arbitrary normal and R transport, the regulator at changing stabilizers, and the global tensor action require additional data."
+  },
+  "parent_core_sha256": "165cee3d66789cc9d2cf608474c4dcc334072f6b9a3fc09da719b69c2d536bc9",
+  "schema": "susy_v123_conditional_wall_completion_v1",
+  "terminal_decision": {
+    "absolute_regulator_and_arbitrary_atlas_gluing_established": false,
+    "all_four_marked_sectors_restore_reference_connected_and_finite_anomalies": true,
+    "all_three_physical_stratum_curvature_residues_have_quantized_spin_APS_inverses": true,
+    "closed_gates": [],
+    "fixed_V121_wall_response_suffices_for_the_restored_finite_marked_character": true,
+    "full_connected_gauge_curvature_matches_at_each_physical_stratum_when_normal_curvature_zero": true,
+    "no_added_Weyls_in_the_undecorated_reference": true,
+    "restoration_extends_to_compensated_marked_flat_normal_covers": true,
+    "same_Weyls_alone_cancel_arbitrary_normal_curvature": false,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "unrestricted_charge_comparison": {
+    "four_line_cube_residues_mod27_by_linear_moment": {
+      "10": [
+        1,
+        7,
+        10,
+        16,
+        19,
+        22,
+        25
+      ],
+      "8": [
+        2,
+        5,
+        8,
+        11,
+        17,
+        20,
+        26
+      ]
+    },
+    "minimum_Weyls_in_same_ansatz_with_unrestricted_integer_charges": 15,
+    "scope": "No packet can have four or fewer fields, by reducing all charges modulo 27 and padding omitted fields by zero. Each of the two six-field packets can be replaced by the displayed five-field packet with the same connected moments and finite coordinates. The five-field z11 packet is unchanged. This comparison leaves the inherited charge alphabet and is not the candidate used for the local-curvature calculation.",
+    "wide_replacement_exponents": [
+      -32,
+      -23,
+      13,
+      19,
+      33
+    ]
+  },
+  "version": "V123"
+}

@@ -1,0 +1,77 @@
+{
+  "artifact_hashes": {
+    "susy_v135_hexagonal_finite_compensator_audit.py": "a6423b0f84a213894cfff43c0381a7c5ab29cab3cbd05d14262c53893d70a46b",
+    "test_susy_v135_hexagonal_finite_compensator_audit.py": "552ca01251a29eaafd9edfd064a8d319017b0d6e4b0d6cc38989ccf121087dce"
+  },
+  "background": "An auxiliary smooth spin seven-manifold with a separately lifted Spin(11) bundle, an ordinary charge-one line x and a flat order-three differential line t. P is p1(V)/2 and lambda is p1(T)/2. The independent C3 generator acts by the V134 internal compensator, with external charge-one weight -1, SU(2) R doublet weights +/-1, and net hyperino weights -1,0,+1 on the three vector hypers. The twisted actual determinant is h'=2(x-t). This removes the normal spin from the geometric action. One left hyperino has spin weight +1 modulo three, opposite to the vector gaugino. Removing it from the total scalar/superfield phases yields the stated net hyperino weights and zero for the V134 singlets. The relative comparison subtracts t=0 at fixed x and Spin(11) bundle.",
+  "core_sha256": "58f44c1d3babc31681d67def0b3c4cd783a8e90f9333c38cd7ad0f58634ffed1",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "locked_geometry": "Using the smooth patch literally at a geometric fixed point with t=N and x=0 would add (1,1)N\u00b2 to the two magnetic sources. With the normal plane as separate marked flat data, one can instead write beta*x*(t-N)+gamma*(t\u00b2-N\u00b2). It reduces to the smooth patch when N=0 and is identically zero on the locked family where the differential lines agree. On the marked unit-flux test the halves pairing with order-three classes can be taken using the inverse of two. This is a correction on the two tested background families, without a construction of the equivariant tensor action on their full compactification.",
+  "ordinary_relative_proof": "The even hyperbolic ordinary normalization uses Y1 cup Y2. The relative index of the R doublets, including the ghost-subtracted gravitino, follows from ch(R)/2. The fermionic and tensor variations have equal curvature for flat t. In spin bordism with BU(1)^2 x BSpin(11) the degree-seven group is zero after localization at three: only q=0 and 4 can occur in the spin AHSS, and both H7 and H3 of the base vanish there. Therefore an integer multiple prime to three of each spin background bounds with extensions of both lines and the Spin(11) bundle. The APS comparison after multiplication by four is the differential cup of the displayed integral polynomial. Every term has a factor of the flat character t and coefficient divisible by three. The reduced group with BC3, relative to t=0, is three-primary because the reduced BC3 homology is zero away from three. Multiplication by four and the filling multiple are invertible on this relative anomaly. This proves the repaired ordinary relative phase is trivial throughout the separately liftable smooth test category.",
+  "original_product_probes": {
+    "K3_times_L3": [
+      "1/3",
+      "0",
+      "1/3"
+    ],
+    "S4_instanton_times_L3": [
+      "2/3",
+      "1/3",
+      "1/3"
+    ]
+  },
+  "parent_core_sha256": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+  "probe_column_order": [
+    "fermion_turns",
+    "inherited_tensor_turns",
+    "relative_turns"
+  ],
+  "retune": "Choose eight existing neutral full hypers and give their positive hyperinos net weight +1. Their paired chiral superfields have total phases (2,0). Each contributes a neutral constant chiral mode. Neutral bilinears for these eight invariant fields can give them masses at the chosen wall with zero condensates. This changes the flavor boundary conditions while keeping the six-dimensional continuous charged spectrum and the local connected gauge polynomial.",
+  "schema": "susy_v135_hexagonal_finite_compensator_v1",
+  "tensor_patch": {
+    "beta_x_t": [
+      0,
+      1
+    ],
+    "four_times_relative_difference": "-384*P*t**2 + 696*P*t*x + 1233*lambda*t**2 - 2484*lambda*t*x - 68625*t**4 + 277884*t**3*x - 418992*t**2*x**2 + 280368*t*x**3",
+    "gamma_t_squared": [
+      1,
+      1
+    ],
+    "matter_relative_I8": "-7*P*t**2 + lambda*t**2/4 - 5*t**4/4 + 198*t**2*x**2",
+    "repaired_product_probes": {
+      "K3_times_L3": [
+        "0",
+        "0",
+        "0"
+      ],
+      "S4_instanton_times_L3": [
+        "2/3",
+        "2/3",
+        "0"
+      ]
+    },
+    "tensor_relative_I8": "89*P*t**2 - 174*P*t*x - 308*lambda*t**2 + 621*lambda*t*x + 17155*t**4 - 69471*t**3*x + 104946*t**2*x**2 - 70092*t*x**3"
+  },
+  "terminal_decision": {
+    "absolute_orbifold_anomaly_trivial": false,
+    "closed_gates": [],
+    "inherited_gs_passes_independent_smooth_test": false,
+    "repaired_separately_liftable_ordinary_relative_phase_trivial": true
+  },
+  "vector_phase_scan_residual_numerators_mod3": {
+    "012": 1,
+    "111": 2,
+    "210": 1
+  },
+  "version": "V135"
+}

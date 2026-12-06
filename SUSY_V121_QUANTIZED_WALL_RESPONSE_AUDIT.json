@@ -1,0 +1,2642 @@
+{
+  "artifact_hashes": {
+    "diagonal_normal_quantization_sha256": "52d131713327a15c363ecfdebbdd3a7120abc56d0dd41b7a01c2704fb015970b",
+    "fermion_packet_sha256": "09198aa6d780d324c1fd9e8eb066e68583c5337d6e979d907d21dd5d7622a3e8",
+    "generator_sha256": "be923fba12857db35f87c6266b78a897eb71aeaf62f5c108199d517e955cfcd4",
+    "space_group_projectors_sha256": "0445cdad821e608c0dbd0cd298d16377a2f83078cc035e6422187de99a8cf2b7",
+    "stratum_descent_sha256": "199a767b25442a629fede5db2fa40b93025c0a56ccd6e7fcea5c80276b639bd4",
+    "test_sha256": "b70172441bb949d79dc8c1e25b7785f76a7b47dca19489d5724eee79c7a5fcd4",
+    "topological_lifts_sha256": "ddecb8469b3f0ba2db5bb00f79d3319452b8eb323cb47cd28c977871134658fb"
+  },
+  "conditional_diagonal_AP_quantization": {
+    "characteristic_classes": {
+      "c": "c1 of the Spin^c(11) gauge determinant, c=2f",
+      "f": "V93 continuous U(1)_8 curvature in covering normalization",
+      "normalization_source": "V94 uses 2f=c with c=c1(E) mod 2 in the U(5) reduction. V96 identifies the physical determinant character (g,z)->z^2 of Spin^c(11). The tangent spin condition in this test is separate from that gauge-group quotient.",
+      "p1": "first Pontryagin class of the tangent bundle",
+      "u": "c1 of a chosen normal Spin(2) line, x=2u",
+      "x": "normal SO(2) class"
+    },
+    "double_delta_quantization": {
+      "cancels_the_single_corner_delta": false,
+      "construction": "Use integer powers of exponentiated reduced eta for the three genuine lines with roots u, u+c, and c. Use degree-six differential cup characters for the other terms. Invert this action for the doubled positive-corner delta and reverse its sign at the other order-four corner.",
+      "integer_spin_eta_index_terms": "J(u)+2 J(u+c)-4 J(c)",
+      "integral_differential_cup_terms": "-c**3 + 10*c**2*u + 2*c*u**2 - 6*u**3"
+    },
+    "fixed_stratum_increments": {
+      "z00": {
+        "f3": "-16/3",
+        "f_p1T4": "1/12",
+        "x2_f": "3/4",
+        "x3": "-11/32",
+        "x_f2": "11",
+        "x_p1T4": "-1/32"
+      },
+      "z01": {
+        "f3": "0",
+        "f_p1T4": "0",
+        "x2_f": "0",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z10": {
+        "f3": "0",
+        "f_p1T4": "0",
+        "x2_f": "0",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z11": {
+        "f3": "16/3",
+        "f_p1T4": "-1/12",
+        "x2_f": "-3/4",
+        "x3": "11/32",
+        "x_f2": "-11",
+        "x_p1T4": "1/32"
+      }
+    },
+    "independent_single_corner_Weyl_or_absolute_CS_repair_exists": false,
+    "minimum_integral_multiple_on_spin_product_domain": 2,
+    "obstruction": "Any genuine localized Weyl representation defines an integer twisted spin index on these examples, and an absolute quantized spin Chern-Simons response has integral curvature periods. Their sum cannot supply the half period at either witness. Mixed R and nonabelian polynomials cannot alter the normal-only witness with those gauge curvatures turned off.",
+    "period_class_mod_Z": "(integral J(u) - integral c^3)/2 mod Z, where J(t)=t^3/6-t*p1/24",
+    "period_witnesses": {
+      "gauge_only": {
+        "gauge_bundle": "E=L_H+1^4 with determinant c=H, giving c=c1(E) mod 2. In the U(2)xU(3) reduction put L_H in E_w and take K trivial.",
+        "integral_J_c": 0,
+        "integral_delta": "-1/2",
+        "manifold": "CP3 with tangent spin, u=0, and c the positive generator H",
+        "p1": "4H^2"
+      },
+      "normal_only": {
+        "integral_J_u": 1,
+        "integral_delta": "-33/2",
+        "integral_u_cubed": 6,
+        "manifold": "(S2)^3 with product spin structure, c=0 and u the sum of sphere generators"
+      }
+    },
+    "remaining_scope": "The opposite signs of the two increments leave correlated, relative or isotropy-dependent inflow open. The separate corner fillings may not be varied independently in such a construction. Neither a microscopic Green-Schwarz term nor a supersymmetric orbifold gluing law is proved here.",
+    "scope": "Conditional diagonal AP isotropy with the same geometric rotation and V93 kernel. The comparison is relative to the old fixed response. The period tests assume independent ordinary tangent spin, a genuine normal line root, and arbitrary admissible connected gauge bundles on closed spin six-manifolds. They do not assert that this whole category is realized by the frozen compact orbifold.",
+    "z00_delta_in_covering_classes": "-16*f**3/3 + 11*f**2*x + f*p1/12 + 3*f*x**2/4 - p1*x/32 - 11*x**3/32",
+    "z00_delta_in_integral_generators": "-2*c**3/3 + 11*c**2*u/2 + c*p1/24 + 3*c*u**2/2 - p1*u/16 - 11*u**3/4"
+  },
+  "core_sha256": "9e50c9a274b6c3ec381f70e0066adc4cda02121bc790b9213d74edc799e3bec4",
+  "finite_split_wall_theories": {
+    "V120_core_sha256": "07c02e476e216e8b42bf1f7dbb69a050f4675734b3bf5f6612cb9a5c9c24c427",
+    "central_C2_classification": {
+      "analytic_sufficiency": "On a lift insert H=tau*p\u00b2+sigma*A*p in H(A*C+p\u00b3). The resulting terms A*C*p\u00b2 and A*p\u2074 are Sq\u00b9(A*C*p) and Sq\u00b9(A*p\u00b3), which pair to zero on an oriented five-manifold. Here Sq\u00b9A=0 since a lifts to C4, and Sq\u00b9C=0 since C has an integral lift. The term A\u00b2*C*p vanishes, and p\u2075=Sq\u00b2(p\u00b3) pairs to zero by the spin Wu relation.",
+      "basis_H2_over_F2": [
+        "H",
+        "C",
+        "K",
+        "T",
+        "p\u00b2",
+        "A\u00b7p"
+      ],
+      "basis_definitions": "H=r2(c1(L2)), C=r2(c1(E_c)), K=r2(c1(K)), A=r2(a), T=r2(beta4(a)), p the locked parity class. The connected part has three independent Chern classes, since H=r2(c1(E_w))+C.",
+      "enumeration": [
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "color",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "v",
+            "H": "u",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "color",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "v",
+            "H": "u",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "color",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "v",
+            "H": "u",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "color",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "v",
+            "H": "u",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": true,
+          "witness": null,
+          "witness_anomaly_exponent_mod2": null,
+          "witness_connected_choice": null,
+          "witness_obstruction_coordinates": null
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": true,
+          "witness": null,
+          "witness_anomaly_exponent_mod2": null,
+          "witness_connected_choice": null,
+          "witness_obstruction_coordinates": null
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": true,
+          "witness": null,
+          "witness_anomaly_exponent_mod2": null,
+          "witness_connected_choice": null,
+          "witness_obstruction_coordinates": null
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": true,
+          "witness": null,
+          "witness_anomaly_exponent_mod2": null,
+          "witness_connected_choice": null,
+          "witness_obstruction_coordinates": null
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "finite_Bockstein",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "u",
+            "H": "T",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "finite_Bockstein",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "u",
+            "H": "T",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "finite_Bockstein",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "u",
+            "H": "T",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "finite_Bockstein",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": "u",
+            "H": "T",
+            "K": "0"
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              0,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              1,
+              1
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              0
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        },
+        {
+          "coefficients": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "pullback_trivial_on_spin5": false,
+          "witness": "parity_with_adjusted_connected_bundle",
+          "witness_anomaly_exponent_mod2": 1,
+          "witness_connected_choice": {
+            "C": [
+              1,
+              1
+            ],
+            "H": [
+              1,
+              0
+            ],
+            "K": [
+              0,
+              0
+            ]
+          },
+          "witness_obstruction_coordinates": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minimal_nontrivial_kernel_order": 2,
+      "minimality": "The identity extension leaves the inherited RP\u00b3xS\u00b2 sign. Kernel order two is therefore minimal within ordinary central extensions.",
+      "obstruction_formula_for_solutions": "H+tau*p\u00b2+sigma*A*p, tau,sigma in F2",
+      "scope": "Ordinary central C2 extensions of the split zero-form group U(2)xU(3)xU(1)xC4_DxC2_P, classified by H\u00b2(BG;F2).",
+      "solutions": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "witnesses": {
+        "color": "Y=S\u00b9xS\u00b2xS\u00b2, A the mod-two primitive circle class, T=p=0, H=u,C=v the two sphere classes. The anomaly pairs as A*u*v=1.",
+        "finite_Bockstein": "Y=L(4,1)xS\u00b2 with primitive C4 line, p=0, H=T,C=u. The reduction T of the generator of H\u00b2(L(4,1);Z)=C4 is nonzero and A*T pairs to one on the oriented three-dimensional lens by Poincare duality. Thus A*T*u pairs to one on Y.",
+        "parity": "The same RP\u00b3xS\u00b2 witness with C=K=0; the anomaly pairs as u*p\u00b3=1.",
+        "parity_with_adjusted_connected_bundle": "Y=RP\u00b3xS\u00b2, p the RP\u00b3 generator, a=0, H=u of unit degree on S\u00b2. Choose C or K as (h coefficient)*u+(p\u00b2 coefficient)*p\u00b2 to solve the extension obstruction using the indicated nonzero coefficient. The torsion class p\u00b2 has an integral Bockstein lift, so these are realizable connected bundles. The anomaly pairs as u*p\u00b3=1."
+      }
+    },
+    "closed_wall_examples": {
+      "S2_x_S2_color_automorphism": {
+        "Euler_characteristic": 4,
+        "dual": "0",
+        "square_root": "0"
+      },
+      "S4_trivial": {
+        "Euler_characteristic": 2,
+        "dual": "2",
+        "square_root": "1/2"
+      },
+      "T4_color_clutching": {
+        "Euler_characteristic": 0,
+        "dual": "0",
+        "square_root": "0"
+      },
+      "T4_trivial": {
+        "Euler_characteristic": 0,
+        "dual": "8",
+        "square_root": "8"
+      }
+    },
+    "cochain_covariance": "For H->H+delta gamma, Lambda->Lambda+delta beta, take ell->ell+gamma and B->B+beta. Either weighted lift sum changes by (-1)^integral(gamma*Lambda+H*beta+gamma*delta beta). The coboundary of this exponent is the change of H*Lambda.",
+    "dual": {
+      "cochain_descent": "delta(H*B)=H*Lambda",
+      "complementary_obstruction": "The dual lift can exist with H nonzero. Its weighted partition still vanishes there by the middle-degree Poincare pairing.",
+      "field": "B in C\u00b2(M;F2), delta B=Lambda, with one-form gauge and gauge-for-gauge shifts.",
+      "homotopy_cardinality": "Classes form an H\u00b2(M;F2) torsor, with pi1=H\u00b9(M;F2), pi2=H\u2070(M;F2). A class contributes |H\u2070|/|H\u00b9| times its sign.",
+      "relative_partition": "Sum (-1)^integral(H*B) over the two-groupoid of lifts."
+    },
+    "exact_selection": "Both sums vanish unless [H]=[Lambda]=0, by ordinary mod-two Poincare duality and character orthogonality over H\u00b9 or H\u00b2. Where both vanish, the two weights agree since delta(ell*B)=H*B+ell*Lambda. The magnitudes are |H\u00b9|/|H\u2070| and |H\u00b2||H\u2070|/|H\u00b9|, respectively. Their ratio is 2^chi(M).",
+    "inherited_anomaly": "(-1)^integral(H*Lambda), Lambda=A*C+p\u00b3",
+    "mapping_torus_checks": {
+      "nontrivial_H": {
+        "automorphism": "Use a constant primitive C4_D gauge transformation.",
+        "exponent_mod2": 1,
+        "gauge_data": "E_w=(line of c1=u-v)+1 and E_c=(line of c1=v)+1+1.",
+        "mapping_torus": "S\u00b9_time x S\u00b2 x S\u00b2 with A=time and unchanged H,C,p.",
+        "pairing": "integral(time*u*v)=1",
+        "relative_partition_forced_zero": true,
+        "wall": "S\u00b2xS\u00b2, with H=u,C=v,a=p=0 and K trivial"
+      },
+      "nontrivial_Lambda": {
+        "automorphism": "Multiply the L_C^-1 summand of E_w by a circle-valued function with winding x4. Keep its complement, E_c and K fixed.",
+        "exponent_mod2": 1,
+        "gauge_data": "E_w=L_C^-1+1 and E_c=L_C+1+1 with c1(L_C)=x2*x3.",
+        "mapping_torus": "Clutching gives c1(E_w)=-c1(E_c)+time*x4 up to the time orientation. The relation L2=K\u00b2 det(E_w) det(E_c) therefore gives H=time*x4 while C,A,p stay fixed. The lift of the independent gauge data is an ordinary G bundle with the original relation.",
+        "pairing": "integral(x1*time*x4*x2*x3)=1",
+        "relative_partition_forced_zero": true,
+        "wall": "T\u2074 with H=p=0, A=x1,C=x2*x3 and K trivial"
+      },
+      "reason": "Naturality makes a relative partition vector fixed by each automorphism of its background. The inverse anomaly line has holonomy -1 around either indicated automorphism, so its invariant vector is zero.",
+      "scope": "These examples rule out a gauge-natural inverse relative theory with a nonzero scalar partition vector on every original split background."
+    },
+    "scope": "These finite relative theories match the displayed split wall inflow. They use the original horizontal bundles as backgrounds and can have vanishing partitions there. The individual nonsplit stratum lift and microscopic gluing to the bulk still require a construction.",
+    "square_root": {
+      "automorphisms": "Each class has |H\u2070(M;F2)| automorphisms over the fixed background.",
+      "background": "H=r2(c1(L2)), C=r2(c1(E_c)), A=r2(a), with p the original C2.",
+      "cochain_descent": "delta(ell*Lambda)=H*Lambda",
+      "field": "ell in C\u00b9(M;F2), delta ell=H, gauge shifts ell -> ell+delta f.",
+      "ordinary_extension": "Use a square root of L2 at the wall. The mod-two Chern class of L2 is the sole lift obstruction; the independent C4 and C2 stay unchanged.",
+      "relative_partition": "Sum (-1)^integral(ell*Lambda) over the lift groupoid."
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "localized_wall_fermions": {
+    "APS_density": "b**2*h + c*h*u",
+    "APS_explanation": "The classes u=c1(R), b=c1(S), h=c1(L), c=c1(C) extend as ordinary line classes. The common spin filling exists since Omega5^Spin(BU(1)^n)=0. The only AHSS entry in total degree five is H4(-;Z/2), and the two adjacent d2 maps kill it: Sq2 of the degree-two generators gives the squares, and Sq2 of each mixed degree-four monomial gives a distinct nonzero cubic combination. Each triple line difference has rank, ch1 and ch2 zero, so the APS index density is exactly the indicated integral degree-six product. On the boundary the flat holonomy representatives for R and S are a_bar/2 and p/2. Multiplication by a flat differential character uses the other integral classes. Reduction of c1(S) is Sq1(p)=p^2, giving the two desired sign terms.",
+    "actual_eight_Weyls": {
+      "allowed_symmetric_mass_slots": [],
+      "continuous_linear_L_K_and_cubic_L3_L2K_LK2_K3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "left_Weyl_count": 8,
+      "left_Weyl_weights_L_K_D_R_P": [
+        [
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          -1,
+          2,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "local_continuous_I6": "0",
+      "max_invariant_quadratic_mass_rank": 0
+    },
+    "actual_ten_Weyls": {
+      "allowed_symmetric_mass_slots": [],
+      "continuous_linear_L_K_and_cubic_L3_L2K_LK2_K3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "left_Weyl_count": 10,
+      "left_Weyl_weights_L_K_D_R_P": [
+        [
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          -1,
+          2,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "local_continuous_I6": "0",
+      "max_invariant_quadratic_mass_rank": 0
+    },
+    "color_pair_lower_bound": {
+      "ansatz": "Any number of Weyl pairs vectorlike under U(1)_L x U(1)_K, each pair of charges plus/minus (m,n), with arbitrary independent C4 tags. Set P trivial.",
+      "enumerated_single_pair_vectors": 118,
+      "minimum_number_of_Weyl_fields_in_ansatz": 6,
+      "moduli": [
+        4,
+        4,
+        4,
+        8,
+        8
+      ],
+      "necessary_residues": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "scope": "No lower bound here for arbitrary non-pairwise or nonabelian wall spectra.",
+      "witnesses": "On S1 x S2 x S2 use primitive C4 circle holonomy and respectively h=u+v, k=u+v, or h=u,k=v. They give the diagonal and mixed charge residues mod4. On L3(4;1,1) x S2 with either h or k the sphere generator, the canonical lens eta coordinates (0,3,4,3)/8 give the two linear residues mod8."
+    },
+    "mass_and_scope": "On the original spin wall backgrounds the full connected line charges and both finite tags forbid every quadratic mass matrix entry in either packet. An everywhere invertible ordinary quadratic mass respecting the full group pairs dual representations or acts on a self-dual real representation, whose symmetric Majorana term gives an invariant regulator. Such a packet would have trivial anomaly and cannot have this nontrivial inverse. The proposed Weyls are new four-dimensional gapless defect modes and are absent on smooth backgrounds without strata. Couplings to existing modes, symmetry-breaking gaps, or interacting topological order are different physical branches and are not established here.",
+    "primary_sources": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/2311.18023"
+    ],
+    "separate_geometric_strata_candidate": {
+      "arbitrary_nonsplit_phase_matching_established": false,
+      "honest_local_lines": {
+        "K00": "kappa00",
+        "K11": "kappa11 rho^-1",
+        "L00": "L2' rho^-1",
+        "L11": "L2' N11^-2 rho^-1"
+      },
+      "line_descent_and_split_comparison": "In the V116 oriented marked strata the charge-two external line L2' is isotropy-even at z00 and sign at z11. The equivariant complex normal line N11 has phase i at z11, so N11^-2 compensates this sign. On the split family it is horizontally trivial and L00=L11=L2. The oriented V116 vacuum lines satisfy kappa11/kappa00=C rho on split backgrounds. The rho^-1 decoration removes the extra Bockstein term.",
+      "local_continuous_I6_each_stratum": "0",
+      "localized_left_Weyl_total_with_short_parity": 14,
+      "z00_color": {
+        "allowed_symmetric_mass_slots": [],
+        "continuous_linear_L_K_and_cubic_L3_L2K_LK2_K3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "left_Weyl_count": 6,
+        "left_Weyl_weights_L_K_D_R_P": [
+          [
+            -1,
+            -1,
+            2,
+            0
+          ],
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "local_continuous_I6": "0",
+        "max_invariant_quadratic_mass_rank": 0,
+        "orientation": -1,
+        "virtual_representation": "-1*(R-1)*(L-1)*(K-1)"
+      },
+      "z00_parity": {
+        "allowed_symmetric_mass_slots": [],
+        "continuous_linear_L_K_and_cubic_L3_L2K_LK2_K3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "left_Weyl_count": 2,
+        "left_Weyl_weights_L_K_D_R_P": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            -2,
+            0,
+            0,
+            1
+          ]
+        ],
+        "local_continuous_I6": "0",
+        "max_invariant_quadratic_mass_rank": 0
+      },
+      "z11_color": {
+        "allowed_symmetric_mass_slots": [],
+        "continuous_linear_L_K_and_cubic_L3_L2K_LK2_K3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "left_Weyl_count": 6,
+        "left_Weyl_weights_L_K_D_R_P": [
+          [
+            1,
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            -1,
+            2,
+            0
+          ],
+          [
+            -1,
+            -1,
+            0,
+            0
+          ]
+        ],
+        "local_continuous_I6": "0",
+        "max_invariant_quadratic_mass_rank": 0,
+        "orientation": 1,
+        "virtual_representation": "+1*(R-1)*(L-1)*(K-1)"
+      }
+    },
+    "short_parity_proof": "The two Weyls L^2 and S L^-2 give \u2212(S\u22121)(L^2\u22121) after dropping real neutral signs and a vectorlike reference. Since S^2=1 on the boundary, this equals (S\u22121)^2(L\u22121)\u2212(S\u22121)(L\u22121)^2 as a boundary class. The last term has six-form APS density b h^2 and flat boundary value <p h_bar^2>/2=0: on a spin five-manifold Sq2(p h_bar)=p h_bar^2 and the second Wu class vanishes.",
+    "split_lines": {
+      "C": "det(E_c)",
+      "L": "L2",
+      "R": "rho^2",
+      "S": "sigma"
+    },
+    "target_inverse": "(-1)^<a_bar*h_bar*c1(E_c)_bar + p^3*h_bar,[Y]>",
+    "virtual_color": "(R-1)*(L-1)*(C-1)",
+    "virtual_parity": "(S-1)^2*(L-1)",
+    "virtual_to_actual": "Expand the virtual triple products. A negative summand is replaced by a left Weyl with its conjugate representation because the spin-five eta character changes sign under conjugation. Rank-one neutral or finite real sign summands admit invariant Majorana masses and carry no anomaly. After dropping them the color piece has six Weyls and the parity piece has four."
+  },
+  "paired_diagonal_transport": {
+    "matching_normal_roots_mod2_alone_does_not_suffice": "u11=u00+2r changes the spin index mod two by integral(r u00^2+r^3). On spin CP3 take u00=0 and r the hyperplane class. Then J(2r)=1 and the matched mod-two classes still give a half period.",
+    "natural_match_in_marked_torus_families": "For a smooth genus-one cover with fiberwise order-four action and an invariant vertical metric, the holomorphic one-forms form a line on the base. Evaluation identifies its pullback with the vertical cotangent line since a nonzero holomorphic one-form on a genus-one fiber has no zeros. The two geometric normal lines therefore agree. With the first section as origin, fiberwise Abel integration identifies the torus cover with the torus of its H1 integral local system. When A is globally defined the monodromy commutes with its order-four action on H1. In a square basis the determinant-one commuting integral matrices have the form a+bA with a^2+b^2=1. On the at-most-four-fold cover killing this monodromy, the two sections are constant fixed points of A in the product torus, hence homotopic. Restrictions of a common bulk determinant line then differ by torsion killed by the degree of that cover, by transfer. The same geometry makes the normal lines torsion and any normal-root period zero. This suffices for cancellation of the paired closed periods on these families. Defining the transgression as a differential action still requires actual transport.",
+    "normal_identification_change": {
+      "background": "Y=S1 x S2 x S2, u pulled back as the sum of the two sphere classes and c=0.",
+      "clutch": "Change one root identification by unit winding on the circle. The closed six-dimensional clutch has u equal to the sum of the three oriented surface generators on T2 x S2 x S2, with integral u^3=6 and p1=0.",
+      "period": "-33/2",
+      "phase": "-1"
+    },
+    "paired_closed_period_mod_one": "(J(u00)-J(u11) - integral(c00^3-c11^3))/2 mod 1",
+    "paired_transgression": "On a spin five-manifold choose identifications of the two normal-root lines and the two determinant lines, with a common tangent spin connection. Extend the two common underlying lines over a spin six-filling, with independent connections for each endpoint. Such a filling exists because Omega5^Spin(BU(1)^2)=0, by the spin AHSS and Sq2. Integrate minus the difference of the two AP index densities. Changing the filling gives zero closed period because the two sets of classes agree. Equivalently the term is the transgression along an interpolation of the matched connections.",
+    "quantized_on_actual_common_bundles": true,
+    "separate_root_sufficient_test": {
+      "determinant_c1_divisibility": 2,
+      "normal_root_c1_divisibility": 4,
+      "proof": "The paired remedy needs no such roots. For one corner, J(nu)=nJ(u)+(n^3-n) integral(u^3)/6 is even for 4|n, and c^3 is even for even c. The pure determinant CP3 test forces the degree of that root to be even. The pure normal (S2)^3 test forces n even and the CP3 test for even n rules out n=2 mod 4. These tests are on independent product bundles."
+    }
+  },
+  "parent_core_sha256": "07c02e476e216e8b42bf1f7dbb69a050f4675734b3bf5f6612cb9a5c9c24c427",
+  "schema": "susy_v121_quantized_wall_response_v1",
+  "spatial_parity_twists_of_the_square_cover": {
+    "four_flat_tags": {
+      "A0_T0": {
+        "increment_at_each_stratum": {
+          "z00": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z01": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z10": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z11": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          }
+        },
+        "isotropy_parity_z00_z11_z10_z01": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_constant_chiral_weights_in_det_line_units": [],
+        "total_on_common_determinant_with_zero_normal_class": "0"
+      },
+      "A0_T1": {
+        "increment_at_each_stratum": {
+          "z00": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z01": {
+            "f3": "-8/3",
+            "f_p1T4": "1/24",
+            "x2_f": "1/8",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z10": {
+            "f3": "-8/3",
+            "f_p1T4": "1/24",
+            "x2_f": "1/8",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z11": {
+            "f3": "16/3",
+            "f_p1T4": "-1/12",
+            "x2_f": "-3/4",
+            "x3": "11/32",
+            "x_f2": "-11",
+            "x_p1T4": "1/32"
+          }
+        },
+        "isotropy_parity_z00_z11_z10_z01": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "new_constant_chiral_weights_in_det_line_units": [],
+        "total_on_common_determinant_with_zero_normal_class": "0"
+      },
+      "A1_T0": {
+        "increment_at_each_stratum": {
+          "z00": {
+            "f3": "-16/3",
+            "f_p1T4": "1/12",
+            "x2_f": "3/4",
+            "x3": "-11/32",
+            "x_f2": "11",
+            "x_p1T4": "-1/32"
+          },
+          "z01": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z10": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z11": {
+            "f3": "16/3",
+            "f_p1T4": "-1/12",
+            "x2_f": "-3/4",
+            "x3": "11/32",
+            "x_f2": "-11",
+            "x_p1T4": "1/32"
+          }
+        },
+        "isotropy_parity_z00_z11_z10_z01": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "new_constant_chiral_weights_in_det_line_units": [],
+        "total_on_common_determinant_with_zero_normal_class": "0"
+      },
+      "A1_T1": {
+        "increment_at_each_stratum": {
+          "z00": {
+            "f3": "-16/3",
+            "f_p1T4": "1/12",
+            "x2_f": "3/4",
+            "x3": "-11/32",
+            "x_f2": "11",
+            "x_p1T4": "-1/32"
+          },
+          "z01": {
+            "f3": "-8/3",
+            "f_p1T4": "1/24",
+            "x2_f": "1/8",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z10": {
+            "f3": "-8/3",
+            "f_p1T4": "1/24",
+            "x2_f": "1/8",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          },
+          "z11": {
+            "f3": "0",
+            "f_p1T4": "0",
+            "x2_f": "0",
+            "x3": "0",
+            "x_f2": "0",
+            "x_p1T4": "0"
+          }
+        },
+        "isotropy_parity_z00_z11_z10_z01": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "new_constant_chiral_weights_in_det_line_units": [
+          -2,
+          -3,
+          3
+        ],
+        "total_on_common_determinant_with_zero_normal_class": "-4*c**3/3 + c*p1/12"
+      }
+    },
+    "relative_baseline": "The removed blocks have uniform odd parity and an unrefined local cyclic spectrum invariant under each allowable constant sign shift. Their decorated translation and rotation projectors still give zero constant rank. The V120 replacement lines give the displayed changes relative to these removed blocks. Only the replacement sector is counted here.",
+    "scope": "This is a space-group-compatible test of local polynomials and constant kernels of the changed block sector, assuming such parity bundles are admitted. It leaves the full refined eta and nonsplit anomaly open.",
+    "space_group": "A parity character of the square space group sends U and V to the same sign because A conjugates U to V and V to U^-1. Its independent tags are the rotation A and the common translation. At the four points use A, UA, UA^2, VA^2, so one decorated order-four corner forces both order-two corners to be decorated as well.",
+    "total_closed_periods_on_marked_family": "On a globally marked square torus family as above the normal classes are rationally zero and restrictions of a common determinant have equal rational first Chern class. The total closed polynomial period is zero for three parity choices and equals the index of the genuine line of weight -2 for simultaneous rotation and translation parity. The latter choice has three replacement-sector constant chiral weights (-2,-3,3), with the last two canceling in the continuous index."
+  },
+  "terminal_decision": {
+    "arbitrary_nonsplit_orbifold_anomaly_evaluated": false,
+    "closed_gates": [],
+    "every_original_split_background_can_have_nonzero_relative_partition": false,
+    "finite_split_wall_sector_adds_propagating_fields": false,
+    "independent_absolute_single_corner_AP_repair_in_stated_category": false,
+    "localized_Weyl_alternative_keeps_light_spectrum": false,
+    "matched_pair_AP_transgression_defined_with_chosen_transport": true,
+    "original_ordinary_relative_smooth_cancellation_preserved": true,
+    "relative_finite_split_wall_cancellation_on_original_background_category": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "two_stratum_shared_lift": {
+    "construction": "Choose an interval in the coarse normal surface from z00 to z11 whose interior avoids the other stratum. On the split wall spacetime M, make a degree-one Z2 root cochain ell dynamical on the strip S=M x I, with delta ell=H pulled back from M. Use the endpoint sign (-1)^integral(ell00 Lambda00 + ell11 Lambda11). The coboundary at each wall is H Lambda_j. Taking their product gives the V120 inverse by the split line identities. The lift groupoid on S is equivalent to the one on M by interval homotopy and keeps only one copy of the automorphism weight. This is a relative finite topological sector on the chosen strip and walls, with no local propagating fields. On split-family bordisms the cochain coboundary law gives the relative action and the finite gauge measure composes by groupoid summation.",
+    "endpoint_sources": {
+      "z00": "Lambda00=A cup r2(c1(K00))+p^3",
+      "z11": "Lambda11=A cup r2(c1(K11))"
+    },
+    "independent_endpoints_T4": {
+      "background": "Set p=0, H=0, c1(E_c)=0, A=t1 and c1(K00)=c1(K11)=t2 t3; choose E_w with determinant K00^-2 and color trivial. The flat D_R line on the first circle has zero integral Chern class. Then Lambda00=Lambda11=t1 t2 t3.",
+      "one_shared_root_weighted_partition": 8,
+      "two_independent_roots_weighted_partition": 0
+    },
+    "nonsplit_dependencies": "For an extension beyond split, a chosen strip family and a determinant line with endpoint identifications are additional geometric data. The nonsplit anomaly and independence of the strip family have not been proved.",
+    "stratum_bundle_representatives": {
+      "normal_isotropy": "N11 rotates by i, so its inverse square cancels the sign of L2' at z11.",
+      "split_identification": "On the marked split family L00=L11=L2 and K11 K00^(-1)=det(E_c).",
+      "z00": [
+        "L00=L2' tensor rho^(-1)",
+        "K00=kappa00"
+      ],
+      "z11": [
+        "L11=L2' tensor N11^(-2) tensor rho^(-1)",
+        "K11=kappa11 tensor rho^(-1)"
+      ]
+    }
+  },
+  "version": "V121"
+}

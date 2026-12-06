@@ -1,0 +1,121 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "ca179ba7838dd6ef20ca658a507af11f11774becf8e62c5306b582cebc3136d7",
+    "test_sha256": "facbe861c9b5b5fa74d0d6b1a130fbf0f38045049c64d5d56f8943ad00904fe1"
+  },
+  "core_sha256": "1a8854e3216455b3b2e399abe4bfe2305a508ad5b638c45631950fd2540f37e1",
+  "defect_symbol_and_relative_response": {
+    "existing_relative_eta": "-xi_Z((rho^-1-1)F) mod 1",
+    "full_divisor_inverse_mod4_density": "-a_D cup r4(c + beta) on Z",
+    "inverse_defect_eta": "+xi_Z((rho^-1-1)F) mod 1",
+    "inverse_mod4_density": "a_D cup r4(beta - e + 2h) on Z",
+    "koszul_identity": "j_!^spin(F)=[E_w](1-[L2]^-2).",
+    "mass_map": "B0 maps E_w L2^-2 rho^-1 to E_w rho^-1 after conjugating H_dSigma.",
+    "normal_weights": {
+      "left_after_normal_spin": -1,
+      "left_before_normal_spin": -2,
+      "normal_line": 2,
+      "right_after_normal_spin": -1,
+      "right_before_normal_spin": 0
+    },
+    "rank_two_bundle": "F=E_w tensor L2^-1 on Z. The complex chiral symbol has twist F tensor rho^-1.",
+    "relative_cohomology": "Cup the mod-four Thom class of B0 in H^2(Y,Y minus Z;Z/4) with either displayed degree-three ambient class to get a supported degree-five response. Their absolute integrals agree on closed split spin backgrounds.",
+    "same_action_vortex_solution_constructed": false,
+    "section": "B0 is a section of M=L2^2. Its oriented transverse zero locus j:Z->Y has normal line M|Z.",
+    "spin_structure": "The given root L2|Z lifts the normal SO(2) bundle to Spin(2) and induces a spin structure on Z from spin Y.",
+    "vacuum_constraint": "The driver Phi- B0^2/M*=vB^2 with vB nonzero cannot hold at a smooth B0 zero with finite Phi-."
+  },
+  "exact_witnesses": {
+    "inherited_witnesses": {
+      "Bockstein_only_background": {
+        "bare_phase": "-1",
+        "inverse_phase": "-1",
+        "product_phase": "1"
+      },
+      "nonliftable_mapping_torus": {
+        "bare_phase": "-1",
+        "inverse_phase": "-1",
+        "product_phase": "1"
+      },
+      "torsion_background": {
+        "bare_phase": "-1",
+        "inverse_phase": "-1",
+        "product_phase": "1"
+      }
+    },
+    "mod_two_divisor_pushforward": 0,
+    "two_sheet_flux_example": {
+      "alternative_inverse_phase_each": "i",
+      "eta_inverse_phase_each": "-i",
+      "total_phase": "-1"
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "inflow_obstructions": {
+    "forgetting_weak_color": {
+      "common_bundle": "E=L_v + L_(u-v) + 1^3 and L2=det E on S1 x S2 x S2.",
+      "required_inverse_phases": [
+        "-1",
+        "1"
+      ],
+      "scope": "A response using the ordinary base Spin^c(11) bundle, metric and independent a_D alone cannot distinguish these backgrounds. The vertical W equivariance distinguishes the subbundles.",
+      "splittings": [
+        "E_w=L_v+1, E_c=L_(u-v)+1^2",
+        "E_w=1^2, E_c=L_v+L_(u-v)+1"
+      ]
+    },
+    "induced_gauge_ratio": {
+      "central_component": "g=[qhat^-1,zeta] with g^4=1 in the gauge quotient.",
+      "central_twist": "E_w and E_c tensor rho^-1, L2 tensors rho.",
+      "identity_holds": false,
+      "nu_P_2a": "1",
+      "nu_P_a": "-1",
+      "nu_twisted_P_a": "1",
+      "required_cocycle_identity": "F(P star 2a)/F(P) = [F(P star a)/F(P)] [F((P star a) star a)/F(P star a)].",
+      "test": "The V114 Bockstein-only background L(4,1) x S2 with primitive a_D."
+    },
+    "saved_scope": {
+      "V91": "Ordinary cocharacter quantization and a torsion choice on determinant-mu4 G8.",
+      "V92": "Four ordinary seven-dimensional lens tests with WCS on G8.",
+      "V93": "Formal curvature-polynomial descent at the orbifold strata.",
+      "equivariant_torsion_or_defect_matching_certified": false
+    }
+  },
+  "parent_core_sha256": "7d0d02963c11e0d4d30849df657388c418884b2e4034450576fec3dae4c0432d",
+  "schema": "susy_v115_b0_defect_inflow_v1",
+  "source_cores": {
+    "v70": "3e7b8e53916fbbc05bdcdf9632bcf4359aa4888b037df775c37d8d7d2551b228",
+    "v90": "ec095daa641345934d285a56a1916bf701352ee5cb113018296487ade36b966f",
+    "v91": "4a581af0dd4cfc6fd3f66ef1e3ea2801b9770c67822d984a02deb602865c0322",
+    "v92_route": "3d4365681c9ebdbcbda6d9d57377a1046a6ab00b3a8b1b2290f2858a7ee4f4fb",
+    "v93_route": "4f81852d9e272d3fb12946ad41cb01d9f93462f75cef69123106a80b03f092f2"
+  },
+  "stratum_sensitive_split_response": {
+    "central_twisted_relative_line_extra_charge_mod4": 1,
+    "exact_relative_line": "K_- tensor K_+^-1 = det E_c on the connected common centralizer.",
+    "honest_local_lines": "K_+ and K_- are external charge one times the spinor vacuum line for the respective complex polarization. Both central signs are -1.",
+    "local_rank_five_vectors": {
+      "z00": "E_w+E_c",
+      "z11": "E_w+E_c^dual"
+    },
+    "quantized_split_response": "exp(2 pi i integral_Y 2 rho_hat cup L2_hat cup (K_-_hat - K_+_hat + rho_hat)).",
+    "scope": "A differential-character response using the two pullback wall bundles and an independent flat order-four rho. Identification with a microscopic six-dimensional tensor term is open."
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "equivariant_microscopic_response_constructed": false,
+    "ordinary_base_trace_response_excluded": true,
+    "quantized_inverse_on_closed_split_backgrounds": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "version": "V115"
+}

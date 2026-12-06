@@ -1,0 +1,615 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "cd0613834398ff19fa05c3b15fcb154c49e36bba72dd0fc396007b20200ec33f",
+    "test_sha256": "d1d7222d196854090039e00bbdc5fadf4b1151ec18e701180522e84b814523c3"
+  },
+  "conditional_mixed_anomaly": {
+    "Spin11_vector_trace_restriction_indices": [
+      2,
+      2
+    ],
+    "bare_light_spectrum_coefficients": [
+      6,
+      2
+    ],
+    "coefficient_order": [
+      "SU(3)^2 U(1)_L",
+      "SU(2)^2 U(1)_L"
+    ],
+    "invariant_finite_mass_block": "A nondegenerate mass identifies the finite fermion representation with its dual under the unbroken group. Trace q_L 2T changes sign under duality, so each such block has zero mixed coefficient.",
+    "light_nonzero_contributions": [
+      {
+        "2T2": 0,
+        "2T3": 6,
+        "name": "color gaugino",
+        "weight": 1
+      },
+      {
+        "2T2": 4,
+        "2T3": 0,
+        "name": "weak gaugino",
+        "weight": 1
+      },
+      {
+        "2T2": 1,
+        "2T3": 0,
+        "name": "light up higgsino",
+        "weight": -1
+      },
+      {
+        "2T2": 1,
+        "2T3": 0,
+        "name": "light down higgsino",
+        "weight": -1
+      }
+    ],
+    "mixed_coefficient_difference": 4,
+    "normalization": "Left Weyl coefficient sum q_L 2T, with 2T=1 for a fundamental and positive instanton-index sign.",
+    "required_nonuniversal_contribution_color_minus_weak": -4,
+    "scope": "Conditional four-dimensional zero-mode anomaly for the displayed visible sector with this diagonal circle. It constrains the needed contribution from the complete compactification and inflow.",
+    "single_universal_Spin11_trace_can_cancel_both": false
+  },
+  "core_sha256": "95f57c1874913de5b82e144f1211ff827ec8e4d3ca867e523f876c2e7d174ff6",
+  "diagonal_wall_group": {
+    "A_fourth_power_before_quotient": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "A_nonscalar_powers_on_bound_four_orbit": [
+      true,
+      true,
+      true
+    ],
+    "H267_other_positive_root": "1/2",
+    "H267_selected_positive_roots": {
+      "Phi_minus": "-7/2",
+      "Phi_plus": "-9/2",
+      "S2": "-1/2",
+      "S4": "-3/2",
+      "S6": "-5/2"
+    },
+    "H3_positive_roots": [
+      "-7/2",
+      "-5/2",
+      "-7/2"
+    ],
+    "circle_lift_endpoint_KN_KS": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "circle_path": "For angle alpha lift to b=r=u=exp(i*alpha/2), with tangent and Spin(11) factors 1. H3 and H267 are the indicated symplectic flavor paths.",
+    "group": "Spin(4) x [(C_Spin11(qhat)^0 x U(1)_8)/<(z11,-1)>] x U(1)_L x C4_Rtilde x C4_A",
+    "kernel_argument": "The nonscalar four-orbit block excludes nontrivial powers of A from the other factors modulo the scalar kernel. The normal projection then fixes the L angle to zero. Rtilde odd powers have nonreal R phase, and Rtilde squared has a noncentral H267 action. The remaining quotient is exactly KS.",
+    "local_geometry": "On an oriented spin four-manifold M, take a unitary line L and the oriented normal disk associated to it. The product of the spin frames and line frames lifts through the circle map, with the chosen gauge bundle if present. A acts fiberwise by the frozen quarter rotation. Its lift commutes with the transition maps, yielding the group and smooth-field bundles on the C4 quotient of the tubular disk.",
+    "mass_bundle_action": {
+      "A_on_selected_bulk_fields_and_theta": "identity",
+      "Rtilde_theta_W_phases": [
+        "I",
+        "-1"
+      ],
+      "W_wall": "Phi_- * (S2^T S6 + S4^T S4/2)",
+      "all_18_component_circle_rows": [
+        {
+          "diagonal_weight": 2,
+          "id": "V90_1",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_2",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_3",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_4",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_5",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_6",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_7",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_8",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_9",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_10",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_11",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_12",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 0,
+          "id": "V90_17",
+          "required_weight": 0
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_constant_S8",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_constant_SB",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V90_constant_SX",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V93_lambda",
+          "required_weight": 2
+        },
+        {
+          "diagonal_weight": 2,
+          "id": "V93_kappa",
+          "required_weight": 2
+        }
+      ],
+      "continuous_external_charges": {
+        "Phi_-": -8,
+        "S2": 2,
+        "S4": 4,
+        "S6": 6
+      },
+      "diag_weights": {
+        "1": 1,
+        "10": 1,
+        "5bar": 1,
+        "A0": 1,
+        "B0": 0,
+        "D": 0,
+        "Dbar": 2,
+        "H_dC": 0,
+        "H_dSigma": 1,
+        "H_uA": 0,
+        "H_uB": 1,
+        "P_A": 1,
+        "Phi_+": 0,
+        "Phi_-": 0,
+        "S2": 1,
+        "S4": 1,
+        "S6": 1,
+        "S8": 2,
+        "SB": 2,
+        "SX": 2,
+        "W": 2,
+        "X": 0,
+        "Xbar": 0,
+        "theta": 1
+      }
+    },
+    "restricted_kernel": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scope": "A reduction of the classical structure group on the z00 tubular neighborhood. The mass action uses the inherited bulk representations. The rest of the displayed action passes the component circle weights, with full localized representations, compact gluing and the nonlinear quantum theory still subject to construction."
+  },
+  "frozen_square_gluing": {
+    "all_rotation_and_twist_checks": [
+      {
+        "geometric_rotation_power": 0,
+        "geometric_twist_factor_power": 0,
+        "preserves_frozen_translation_lifts": true
+      },
+      {
+        "geometric_rotation_power": 0,
+        "geometric_twist_factor_power": 1,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 0,
+        "geometric_twist_factor_power": 2,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 0,
+        "geometric_twist_factor_power": 3,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 1,
+        "geometric_twist_factor_power": 0,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 1,
+        "geometric_twist_factor_power": 1,
+        "preserves_frozen_translation_lifts": true
+      },
+      {
+        "geometric_rotation_power": 1,
+        "geometric_twist_factor_power": 2,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 1,
+        "geometric_twist_factor_power": 3,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 2,
+        "geometric_twist_factor_power": 0,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 2,
+        "geometric_twist_factor_power": 1,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 2,
+        "geometric_twist_factor_power": 2,
+        "preserves_frozen_translation_lifts": true
+      },
+      {
+        "geometric_rotation_power": 2,
+        "geometric_twist_factor_power": 3,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 3,
+        "geometric_twist_factor_power": 0,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 3,
+        "geometric_twist_factor_power": 1,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 3,
+        "geometric_twist_factor_power": 2,
+        "preserves_frozen_translation_lifts": false
+      },
+      {
+        "geometric_rotation_power": 3,
+        "geometric_twist_factor_power": 3,
+        "preserves_frozen_translation_lifts": true
+      }
+    ],
+    "allowed_rotation_and_twist_powers": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "consequence": "The four-orbit translation lifts distinguish the four rotations. Every factor of the proposed group other than A acts as a scalar on this flavor block. The geometric rotation must match the A power, which forces the additional L phase to be one on such transitions.",
+    "image_of_U_under_the_four_rotations": [
+      "U",
+      "V",
+      "U^-1",
+      "V^-1"
+    ],
+    "more_general_compact_gluing_constructed": false,
+    "square_linear_gluing_scope": "Fixed square periods, a distinguished zero section and affine isometric fiber charts. Transitions on fields belong to the proposed reduced wall group."
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "input_core_hashes": {
+    "f102_driver": "afc65cd55881b5ce6570926d38ef4b2268ee8541f9e69c40be72410288b67855",
+    "saved_higgs": "0bb2dc688f660d85e2d20dc1d1075251209d749a86497bd7b0ff4b67bcbe805b",
+    "v100_master": "5727d33c6678cdf23539387e20b2a3cae2ab92095723adfb2a368c7fd2d75a24",
+    "v100_route": "804242337e0681fe39a84891badd9545447b7f980794366da6a45d4f3277018a",
+    "v101_master": "f9ce5079b759b615190564bd41b6e9783e6244889bb3e7237e63132cb23f5300",
+    "v101_route": "a2c321a1889b312305dca187fda511892a2d0e9b3e9e9b18fbcd0a2b9cba42b6",
+    "v102_master": "6c9421c299c4e8976a62a1ba50382e0a88d7ac4c8f289a18b94811d46aff88e5",
+    "v102_route": "3d3f664328d8e92b069ff75f2f9599287e65703fa37c565e998351e07ea6e79e",
+    "v103_route": "cb5074dae5e38ea34c167d869050abd1926053c6bda229edf919b7d7f2e16e53",
+    "v70": "3e7b8e53916fbbc05bdcdf9632bcf4359aa4888b037df775c37d8d7d2551b228",
+    "v88": "d8172ac25c3336ae622b250cf29b8a48089be4f15455c0163562a86a49b55033",
+    "v90": "ec095daa641345934d285a56a1916bf701352ee5cb113018296487ade36b966f",
+    "v91": "4a581af0dd4cfc6fd3f66ef1e3ea2801b9770c67822d984a02deb602865c0322",
+    "v92_route": "3d4365681c9ebdbcbda6d9d57377a1046a6ab00b3a8b1b2290f2858a7ee4f4fb",
+    "v93_route": "4f81852d9e272d3fb12946ad41cb01d9f93462f75cef69123106a80b03f092f2",
+    "v95_route": "e8ed3aa98cc23726cd41d0b62bbfb8822253d7a9282f1184ba22a77956cb4729"
+  },
+  "normal_derivative_screen": {
+    "H267": {
+      "P_even_first_jets": [
+        {
+          "Phi_hyper_m": 0,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "minus",
+          "signed_charge": -8,
+          "stratum": "z00"
+        },
+        {
+          "Phi_hyper_m": 0,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "minus",
+          "signed_charge": -8,
+          "stratum": "z11"
+        },
+        {
+          "Phi_hyper_m": 0,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "minus",
+          "signed_charge": -8,
+          "stratum": "z10"
+        },
+        {
+          "Phi_hyper_m": 0,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "minus",
+          "signed_charge": -8,
+          "stratum": "z01"
+        },
+        {
+          "Phi_hyper_m": 3,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "plus",
+          "signed_charge": 8,
+          "stratum": "z00"
+        },
+        {
+          "Phi_hyper_m": 3,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "plus",
+          "signed_charge": 8,
+          "stratum": "z11"
+        },
+        {
+          "Phi_hyper_m": 3,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "plus",
+          "signed_charge": 8,
+          "stratum": "z10"
+        },
+        {
+          "Phi_hyper_m": 3,
+          "Rtilde_charge": 2,
+          "jet_rank": 1,
+          "side": "plus",
+          "signed_charge": 8,
+          "stratum": "z01"
+        }
+      ],
+      "first_jet_dimensions_at_each_stratum_by_P265": {
+        "z00": {
+          "even": 2,
+          "odd": 137
+        },
+        "z01": {
+          "even": 2,
+          "odd": 265
+        },
+        "z10": {
+          "even": 2,
+          "odd": 265
+        },
+        "z11": {
+          "even": 2,
+          "odd": 137
+        }
+      },
+      "frozen_singlet_zero_modes_annihilated": 11,
+      "rule": "The invariant first holomorphic normal jet is the rho^-1 scalar eigenspace."
+    },
+    "SM_singlet_H3_jets": [
+      {
+        "Rtilde_charge": 0,
+        "side": "plus",
+        "signed_external_charge": 6,
+        "source_projector_row_sha256": "6c94e86a65095cf8a5970b8f1e66387ae26738d18150fd25c75ce24546465283",
+        "species": "A",
+        "strata": [
+          "z00",
+          "z11",
+          "z10",
+          "z01"
+        ]
+      },
+      {
+        "Rtilde_charge": 2,
+        "side": "minus",
+        "signed_external_charge": -4,
+        "source_projector_row_sha256": "94a43f85cf5220ed51b6a4c60d96a8577e50f0f435d00b985f57c39d992e32c1",
+        "species": "B",
+        "strata": [
+          "z00",
+          "z11",
+          "z10",
+          "z01"
+        ]
+      },
+      {
+        "Rtilde_charge": 0,
+        "side": "plus",
+        "signed_external_charge": 6,
+        "source_projector_row_sha256": "52ef92ce28e35050bc469fa2b7121e3ce41eb2ae046b65fa1a77851c0e589664",
+        "species": "C",
+        "strata": [
+          "z10",
+          "z01"
+        ]
+      }
+    ],
+    "any_single_hyper_jet_with_neutral_VEV_dressing_passes": false,
+    "direct_derivative_mass_rank_on_frozen_zero_modes": 0,
+    "frozen_VEV_registry": {
+      "B0": {
+        "U1_8": 4,
+        "U1_X": 0,
+        "Z4R": 0
+      },
+      "Phi_+": {
+        "U1_8": 8,
+        "U1_X": 0,
+        "Z4R": 0
+      },
+      "Phi_-": {
+        "U1_8": -8,
+        "U1_X": 0,
+        "Z4R": 0
+      },
+      "X": {
+        "U1_8": 6,
+        "U1_X": 10,
+        "Z4R": 0
+      },
+      "Xbar": {
+        "U1_8": -6,
+        "U1_X": -10,
+        "Z4R": 0
+      }
+    },
+    "independent_checks": [
+      "A derivative insertion gives zero when projected on the covariantly constant external profiles and VEVs.",
+      "An odd H267 jet needs another odd factor to produce a P-even coefficient. Both P-even jets carry Rtilde charge 2.",
+      "X and Xbar must occur with equal net powers in U(1)_X-neutral dressing of a gauge-singlet jet. The remaining VEV charges generate 4Z. The R-neutral H3 jets have charge 6, outside 4Z.",
+      "A gauge connection transforms inhomogeneously, and a smooth geometric tensor of normal weight 1 has no invariant value at a C4 or C2 fixed point."
+    ],
+    "scope": "Smooth local holomorphic operators using a single existing hyper jet or direct derivative overlap in the flat, zero-flux truncation. Heavy Kaluza-Klein exchange and flux-supported profiles are distinct dynamical problems."
+  },
+  "odd_rank_global_spin_condition": {
+    "W_is_Spinc_determinant": "W=N tensor R_+^2",
+    "kernel_tangent_and_theta_phase_signs": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonspin_test_wall": {
+      "S4_base_bundle": "trivial rank 3",
+      "S4_mass_determinant_Chern_class": "3H",
+      "base": "CP2 with c1(N)=H, trivial internal curvature along the base, and its Spin^c lift via the tangent/normal pair",
+      "everywhere_invertible_mass_possible": false,
+      "w2_Twall": "H mod 2"
+    },
+    "odd_rank_cases": [
+      {
+        "determinant_section_line": "W^3 tensor det(E_3)^(-2)",
+        "mod2_obstruction": "w2(Twall)",
+        "rank": 3,
+        "root": "det(E_3) tensor W^(-1)"
+      },
+      {
+        "determinant_section_line": "W^9 tensor det(E_9)^(-2)",
+        "mod2_obstruction": "w2(Twall)",
+        "rank": 9,
+        "root": "det(E_9) tensor W^(-4)"
+      }
+    ],
+    "proof": "An invertible W-valued symmetric pairing gives det(E)^2 \u2245 W^rank. For odd rank it gives a square root of W. Twisting the theta Spin^c structure by the inverse of this root reduces it to Spin(4).",
+    "theta_map": "[s,b,g,r,H3,H267,u] -> [s,b*r] in Spin^c(4)"
+  },
+  "rigid_zero_mode_vacuum": {
+    "complexified_gauge_kernel_dimension": 2,
+    "derivative_of_divided_equation": "A**2/m**2 + 3*m**2",
+    "driver_Jacobian_minor": "2*B0*Xbar*phi_minus**2/Mstar",
+    "driver_Jacobian_rank": 3,
+    "finite_stabilizer_order_in_saved_group": 16,
+    "positive_D_flat_radial_equation": "-A**2 - B*m/2 + m**4",
+    "rigid_solution": "A=|v8^2|, B=|Mstar vB^2|, m=|Phi_-|. Pick the unique positive root, |Phi_+|=A/m, |B0|^2=B/m and |X|=|Xbar|. The three product phases can be chosen independently.",
+    "scope": "Canonical rigid zero-mode F and D equations with a flat product and the displayed action. Curved wall supersymmetry, the full gauged quaternionic-Kahler equations and bulk source backreaction are separate requirements.",
+    "singlet_mass_determinant_identity_normalized_couplings": "-phi_minus**9",
+    "singlet_mass_rank": 9
+  },
+  "schema": "susy_v112_diagonal_wall_mass_covariance_v1",
+  "terminal_decision": {
+    "closed_gates": [],
+    "full_localized_representations_and_compact_gluing_constructed": false,
+    "full_quantum_anomaly_cancelled": false,
+    "independent_normal_symmetry_repaired_on_all_backgrounds": false,
+    "nonzero_rigid_singlet_mass_witness": true,
+    "reduced_classical_z00_singlet_wall_action_constructed": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "version": "V112"
+}

@@ -1,0 +1,570 @@
+{
+  "artifact_hashes": {
+    "auxiliary_compact_index_sha256": "0935582682b3962b1786b0f74632d140f49e97cbab3481d6e4a636e6e05bc2fe",
+    "generator_sha256": "e30e5c45173fae26e7aef61eac2681247498950b8df9547a0300da0c93ab9770",
+    "retune_constraints_sha256": "5e8f4722ddaa4f01650f008af002ccabaacd98048f80144b2277ea1d30aeda23",
+    "tensor_lattice_constraints_sha256": "92937df97becbf9dbef5eb5811eb3d73f880727acb0dec4fb7aa9b1d744b6b74",
+    "test_sha256": "4eb242f02c70067dcbb02842970e4e361cc2cef6329719db164e85a5214447b5"
+  },
+  "core_sha256": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+  "fixed_atlas_eta_deformation": {
+    "SMW_normalization": "In eight spin dimensions the chiral spinors are real. Quaternionic coefficient reality commutes with the finite group and the APS projectors, so the invariant complex index is even before taking the SMW half.",
+    "category": "The same smooth finite quotient cover with a path of compatible invariant metrics and connections. The finite lines are pulled back from the base and act trivially in all stabilizer fibers.",
+    "conclusion": "The projected relative exponent is constant modulo integers along the path and equals the product phase. This permits compatible nonproduct metrics on a fixed atlas, with no claim about changes of atlas or nonbasic finite twists.",
+    "local_index_proof": "On the cylinder, each equivariant fixed-locus term agrees between the twisted and reference bundles. The summands differ by flat base characters with identical stabilizer action. Averaging gives zero relative local term for the projected APS problem.",
+    "relative_eta_phase": "1 for the prescribed full auxiliary response"
+  },
+  "full_auxiliary_compact_index": {
+    "background_scope": "Marked product-metric split square torus/orbifold families with no vertical gauge curvature and with independent base gauge and finite data as in V118.",
+    "coefficient_pullback": {
+      "auxiliary_effective_translation_phases": [
+        -1,
+        -1
+      ],
+      "epsilon": {
+        "A": 1,
+        "B_R": 1,
+        "U": -1,
+        "V": -1
+      },
+      "geometric_model": "Pull the coefficient bundle back by the fiber map z->4z on the marked square torus; keep the original geometry, tangent spinor and base bundle.",
+      "horizontal_transport": "The V118 reduced G bundle and the independent D_R,P265 actions are unchanged. In a lifted chart B_R=A*D_R retains its rotation and horizontal factor.",
+      "labels": "The affine lift preserving z00 sends A by a translation of even parity, and the quarter-turn preserves the sign on the translation lattice.",
+      "normalization": "Use the opposite signed physical SMW determinant combination H3+H267\u2212V. On the ordinary smooth slice with no spatial data this is V118: charge-conjugate seven-dimensional twists have identical spectrum, so halving the full traces returns the complex halves. On split, pairing holds before taking the SMW half.",
+      "opposite_sign_spectral_pair_eigenvalues": [
+        "sqrt(lambda^2+mu^2)",
+        "-sqrt(lambda^2+mu^2)"
+      ],
+      "quotient_kernel": "The central kernel still annihilates the full spinor modules. The scalar sign is trivial on the kernel and real, so it preserves the quaternionic coefficient structures.",
+      "reference": "With the same tangent and G data and identical auxiliary vertical lift, set the two independent horizontal flat bundles to trivial. Both signed eta values vanish after split projection.",
+      "smooth_limit": "The ordinary smooth restriction of the auxiliary phase is the V118 full inverse for the reduced G bundle and both finite lines.",
+      "space_group_endomorphism": "U->U^4, V->V^4, A->A on the vertical coefficient action.",
+      "split_relative_phase": "1",
+      "vertical_zero_mode_count": 0
+    },
+    "frozen_translation_spectrum": {
+      "H267_joint_translation_counts": {
+        "-1,-I": 64,
+        "-1,I": 64,
+        "-I,-1": 64,
+        "1,1": 11,
+        "I,-1": 64
+      },
+      "H3_joint_translation_counts": {
+        "(-1, -1)": 18,
+        "(1, 1)": 15
+      },
+      "all_fourth_powers_identity": true,
+      "coefficient_ranks_V_H3_H267": [
+        56,
+        33,
+        267
+      ],
+      "count_convention": "Complex halves of the physical symplectic Majorana-Weyl operators.",
+      "vector_joint_translation_counts": {
+        "(-1, -1)": 30,
+        "(1, 1)": 26
+      }
+    },
+    "microscopic_action_constructed": false,
+    "nonsplit_phase_evaluated": false,
+    "primary_sources": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/1808.01334",
+      "https://arxiv.org/pdf/0901.0381"
+    ],
+    "sign_only_projection_test": {
+      "H3_zero_modes_of_epsilon_times_frozen_lift": [
+        {
+          "D_R_charge_mod4": 0,
+          "L2_exponent": 3,
+          "bundle": "E_c",
+          "hyper": "A",
+          "side": 1
+        },
+        {
+          "D_R_charge_mod4": 3,
+          "L2_exponent": -2,
+          "bundle": "E_c",
+          "hyper": "B",
+          "side": -1
+        },
+        {
+          "D_R_charge_mod4": 0,
+          "L2_exponent": 3,
+          "bundle": "E_c^dual",
+          "hyper": "C",
+          "side": 1
+        }
+      ],
+      "adjoint_D_R_neutral_zero_mode_complex_dimension": 12,
+      "characteristic_terms_in_index": "6*u**2 - 2*u*v",
+      "charged_adjoint_zero_mode": "E_c^dual tensor rho",
+      "relative_phase": "-1",
+      "scope": "A test of the sign-only lift with unchanged physical coefficient matrices, not an obstruction to other auxiliary lifts.",
+      "sphere_product_index": -2,
+      "surviving_relative_flat_K_factor": "(rho^-1-1)[E_c]([L2]^-2-1)",
+      "witness": "S1 x S2 x S2, primitive rho on S1, h=u, c1(E_c)=v, c1(E_w)=u-v."
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "678c48521b029869dd7b9038ae215538fbabf16c84caf8908691041251dc0542",
+  "prescribed_smooth_and_split_response": {
+    "filling_quantization": "The inverse index changes by an integer on closed spin fillings. Y1'Y2'-Y1Y2 is an integral characteristic product. An independent choice of ordinary torsion source must be included in its differential cup version.",
+    "inherited_connected_Y": [
+      "-2*ell - 60*h**2 + lambda",
+      "ell - 18*h**2 + lambda"
+    ],
+    "ordinary_smooth_total_inverse": "Use the V118 inverse APS density plus the source cup difference Y1'Y2'-Y1Y2 for the fixed ordinary even-U convention. This cancels the fermion-minus-WCS relative phase on the prescribed smooth data.",
+    "relative_Y_shift": [
+      "-64*beta**2 - 118*beta*h + 2*beta*s",
+      "-16*beta**2 - 37*beta*h - beta*s"
+    ],
+    "same_microscopic_action": false,
+    "split_basic_tensor_continuation": "For the auxiliary continuation choose the tensor difference on the horizontal base from the untwisted vertical source, with no additional vertical class. Its degree-eight differential character is zero on the five-dimensional base. This is a choice of continuation, not an evaluation of the inherited full equivariant WCS on the orbifold.",
+    "split_wall_inverse": "(-1)^<a_bar*h_bar*c1(E_c)_bar + p^3*h_bar,[Y]>",
+    "split_wall_support": "Use the V117 color response on the two order-four strata and the V118 differential cup sigma_hat^2 L2_hat at z00, with the V116 unit Thom classes.",
+    "standard_relative_tensor_density": "1024*beta**4 + 4256*beta**3*h + 32*beta**3*s - 32*beta**2*ell + 6478*beta**2*h**2 + 44*beta**2*h*s - 80*beta**2*lambda - 2*beta**2*s**2 - 44*beta*ell*h + 4*beta*ell*s + 4344*beta*h**3 + 24*beta*h**2*s - 155*beta*h*lambda + beta*lambda*s",
+    "tensor_monodromy_constraint": "D_R and P preserve the connected gravitational and gauge polynomials. The vectors a,b have Gram determinant -36 and span the real tensor plane, so an action fixing both is the identity at T=1.",
+    "whose_phase_is_reversed": "Relative fermion plus fixed ordinary tensor on the ordinary smooth subgroup; inherited displayed relative fermions on the split compact subgroup."
+  },
+  "same_spectrum_retune_constraints": {
+    "S4_counterfactual_witness": {
+      "boundary": "Removes the circle sign and retains a lens phase outside the inherited connected even-U torsion refinement range.",
+      "lens_gauge_exponents_mod1": [
+        "1/4",
+        "1/4"
+      ],
+      "pure_D_R_character": "Same as V117, hence zero in ordinary pure Spin\u00d7C4.",
+      "retune": "Hold S2 and S6 fixed, use the real quarter-turn on two of the three identical S4 copies and the verified V117 +i shift on one empty neutral four-orbit.",
+      "retuned_hyper_weights": [
+        248,
+        11,
+        26,
+        15
+      ],
+      "three_sphere_circle_index_mod4": 0
+    },
+    "frozen_retune_class": {
+      "conditional_H3_rephase_extension": "For scalar H3 rephasings the invariant B0 VEV fixes the B shift and the written Giudice\u2013Masiero term forces opposite A,C shifts t,-t. The single-character up Yukawa enforces 2q10+t=0 mod4. More generally for a full-rank three-family up Yukawa with ordinary U10^4=1, taking determinants of its invariance gives det(U10)^2=i^(-3t), so t is even. The t=2 rephase exchanges the shifts 1,3 of equal-charge H3 copies A,C and preserves both mixed index sums and the parity-even smooth census.",
+      "distinct_translation_characters": [
+        [
+          "I",
+          "-1"
+        ],
+        [
+          "-1",
+          "I"
+        ],
+        [
+          "-I",
+          "-1"
+        ],
+        [
+          "-1",
+          "-I"
+        ]
+      ],
+      "empty_four_orbit_copies_by_L2_charge": {
+        "0": 36,
+        "2": 4,
+        "3": 2,
+        "4": 22
+      },
+      "fixed_line_multiplicities": {
+        "Phi_minus": 1,
+        "Phi_plus": 1,
+        "S2": 3,
+        "S4": 3,
+        "S6": 3
+      },
+      "mass_constraint": "At invariant Phi_-, the nondegenerate S2-S6 pairing forces contragredient phase matrices. Their odd eigenphases therefore occur in n matched pairs, 0<=n<=3. The symmetric nondegenerate S4 pairing forces equal multiplicities of i and -i.",
+      "orbit_constraint": "On every nonzero-charge empty orbit isotypic block, operators commuting with U,V,A have identical eigenphase multiplicities in each of its four translation slots. Thus changes in each positive-half C4 count are multiples of four. Neutral orbit changes do not enter the two gauge-flux tests.",
+      "scope": "Hold the V113 backgrounds A,U,V and D_R gauge/normal/R action fixed. Retune unitary order-four flavor phases commuting with the frozen translations, rotation, external charge and locked P265, with invariant VEVs and fixed nondegenerate singlet masses."
+    },
+    "joint_and_gauge_constraints": {
+      "P_odd_odd_weight_residue_mod8": 6,
+      "baseline_witnesses": {
+        "V113_unretuned": {
+          "circle_index_mod4": 0,
+          "lens_eta_exponents_mod1": [
+            "1/4",
+            "1/4"
+          ],
+          "signed_odd_and_charge_two_lens_indices": [
+            -130,
+            -148
+          ]
+        },
+        "V117_retuned": {
+          "circle_index_mod4": 2,
+          "lens_eta_exponents_mod1": [
+            "1/2",
+            "1/2"
+          ],
+          "signed_odd_and_charge_two_lens_indices": [
+            -140,
+            -148
+          ]
+        }
+      },
+      "boundary": "These are necessary-test obstructions for the stated mass-preserving flavor retunes and the inherited connected even-U source. They do not classify changes to the gauge lift, action, field content, or independent refinements outside that source ansatz.",
+      "circle_congruence_proof": "The frozen circle index is divisible by four. Empty orbit changes are fourfold and S4 cubes are multiples of eight. An odd paired S2/S6 phase contributes signed difference \u00b1(1\u00b3\u22123\u00b3), of residue two mod4. Thus the retuned index is 2n mod4. The WCS shift vanishes for all integral source refinements, so n must be even.",
+      "circle_gauge_background": "S\u00b9 \u00d7 (S\u00b2)^3 with primitive D_R circle holonomy, E_w=L2+1, E_c=1\u00b3, h=s the sum of the sphere generators; line Dirac index k\u00b3.",
+      "gauge_requirements_by_odd_pair_count": [
+        {
+          "circle_exponent_mod1": "0",
+          "circle_matches_some_integral_source_by_itself": true,
+          "lens_exponent_mod_half": "1/4",
+          "lens_matches_some_integral_source_by_itself": false,
+          "odd_S2_S6_pairs": 0
+        },
+        {
+          "circle_exponent_mod1": "1/2",
+          "circle_matches_some_integral_source_by_itself": false,
+          "lens_exponent_mod_half": "0",
+          "lens_matches_some_integral_source_by_itself": true,
+          "odd_S2_S6_pairs": 1
+        },
+        {
+          "circle_exponent_mod1": "0",
+          "circle_matches_some_integral_source_by_itself": true,
+          "lens_exponent_mod_half": "1/4",
+          "lens_matches_some_integral_source_by_itself": false,
+          "odd_S2_S6_pairs": 2
+        },
+        {
+          "circle_exponent_mod1": "1/2",
+          "circle_matches_some_integral_source_by_itself": false,
+          "lens_exponent_mod_half": "0",
+          "lens_matches_some_integral_source_by_itself": true,
+          "odd_S2_S6_pairs": 3
+        }
+      ],
+      "integral_WCS_exponents_lens_and_circle": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "joint_constraint_proof": "Subtract the fixed parity-even odd count two, obtaining O_P=6 mod8. On RP7 where rho=sigma is the parity sign line, M has values \u00b11/8 and N=0. Thus the residual \u2212O_P M is \u00b11/4 after the pure axes are removed. It is outside the ordinary even-U range 0,1/2.",
+      "joint_finite_matching_in_retune_class": false,
+      "lens_congruence_proof": "The unretuned lens phase is 1/4 on each spin lift. Each odd S2/S6 pair adds 1\u00b2+3\u00b2=10 to the odd hyper index. Empty orbits change that index in multiples of four; S4 odd phases enter in pairs with index 2\u00b2+2\u00b2=8. Charge-two changes have an even index. Hence each spin lens exponent is (1-3n)/4 modulo 1/2. Every allowed standard even-U shift is 0 or 1/2, forcing n odd.",
+      "lens_gauge_background": "L3_4 \u00d7 S\u00b2 \u00d7 S\u00b2 with primitive D_R lens holonomy, E_w=L2+1, E_c=1\u00b3, h=s the sum of the sphere generators; line Dirac index k\u00b2.",
+      "mixed_D_R_P_Klein_exponents": [
+        "1/4",
+        "3/4"
+      ],
+      "parity_even_H_minus_V_weights": [
+        -13,
+        1,
+        -10,
+        1
+      ],
+      "pure_D_R_quarter_integral_necessity": "For total signed odd and charge-two counts O,E, the canonical lens numerator over 32 is 5O+8E. A quarter-integral pure D_R exponent requires O=0 mod8.",
+      "simultaneous_gauge_matching_in_retune_class": false
+    }
+  },
+  "schema": "susy_v119_retune_and_response_compatibility_v1",
+  "source_free_index_crosscheck": {
+    "crosscheck_against_full_APS": [
+      {
+        "c2_Ec_multiple_of_h_squared": 14,
+        "fermion_phase": "-1",
+        "ordinary_tensor_ratio": "1",
+        "pontryagin_convention": -1,
+        "source_class_coefficients": [
+          0,
+          0
+        ],
+        "weighted_Dirac_index": 414
+      },
+      {
+        "c2_Ec_multiple_of_h_squared": -13,
+        "fermion_phase": "-1",
+        "ordinary_tensor_ratio": "1",
+        "pontryagin_convention": 1,
+        "source_class_coefficients": [
+          0,
+          0
+        ],
+        "weighted_Dirac_index": 198
+      }
+    ],
+    "gauge_choice": "E_w=L2+1, c1(L2)=h; E_c is SU3 with the displayed c2, and the canonical Spin^c lift gives s=h.",
+    "manifold_data": "A Wall spin six-manifold with H^2=Z h, integral h^3=2, p1=64 h^2 and b3=4.",
+    "tadpole_scope": "The ordinary integral Bianchi source vanishes before and after the flat circle twist. It leaves no topological obstruction to a source-free tensor trivialization. No tensor-field equations of motion are assumed.",
+    "two_normal_fields": "b2=1,b3=4 give Euler characteristic zero, so a nonzero tangent field on M combines with the circle tangent to frame a normal plane.",
+    "unit_line_indices_k0_through_4": [
+      0,
+      -5,
+      -8,
+      -7,
+      0
+    ]
+  },
+  "tensor_lattice_and_tadpole_constraints": {
+    "RP7_source_free_checks": {
+      "gauge_source": "P is pure H267, so its ordinary gauge projection is trivial. The D_R\u00b2P side has determinant sign and \u03bb_c=2\u03b2\u00b2=0, with \u03b2 of order two. The inherited h\u00b2 coefficients on both lattices are even, so these sources are topologically zero and the natural flat differential lift is zero since H\u00b3(RP7;R)=0.",
+      "possible_ordinary_quadratic_values": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "proof": "An ordinary normalized torsion quadratic refinement on H4(RP7;\u039b) has bilinear linking of denominator two. The identity q(2x)=2q(x)+b(x,x)=0 implies 4q(x)=0. Its relative shift adds a half-integral linking term. Therefore neither the pure parity nor the bare Klein-diagonal sixteenth-integral phases fit. A mixed-only Klein quarter phase might fit a nonstandard refinement, so this conclusion uses the full bare restriction.",
+      "round_gravity": "On round RP7 the Pontryagin curvature form vanishes. For either spin lift, \u03bb_T is 0 in H4=Z/2 (the four stable complex tangent weights give half their sum of squares, even)."
+    },
+    "fixed_continuous_factorization": {
+      "embeddings": {
+        "even_U": {
+          "a": [
+            2,
+            2
+          ],
+          "b": [
+            2,
+            -1
+          ],
+          "c": [
+            -472,
+            -148
+          ],
+          "cocharacter_vector_patterns": [
+            [
+              -116,
+              -38
+            ],
+            [
+              -118,
+              -37
+            ],
+            [
+              -236,
+              -74
+            ],
+            [
+              -472,
+              -148
+            ]
+          ],
+          "source_signs": {
+            "minus_b": {
+              "all_integral_refinements_give_trivial_phase_on_three_sphere_circle": true,
+              "h_square_coefficient": [
+                -60,
+                -18
+              ],
+              "three_sphere_circle_WCS_cross_exponent": "-27*t1 - 90*t2"
+            },
+            "plus_b": {
+              "all_integral_refinements_give_trivial_phase_on_three_sphere_circle": false,
+              "h_square_coefficient": [
+                -58,
+                -19
+              ],
+              "three_sphere_circle_WCS_cross_exponent": "-57*t1/2 - 87*t2"
+            }
+          }
+        },
+        "odd_I11": {
+          "a": [
+            3,
+            1
+          ],
+          "b": [
+            0,
+            -2
+          ],
+          "c": [
+            -384,
+            88
+          ],
+          "cocharacter_vector_patterns": [
+            [
+              -96,
+              20
+            ],
+            [
+              -96,
+              22
+            ],
+            [
+              -192,
+              44
+            ],
+            [
+              -384,
+              88
+            ]
+          ],
+          "source_signs": {
+            "minus_b": {
+              "all_integral_refinements_give_trivial_phase_on_three_sphere_circle": true,
+              "h_square_coefficient": [
+                -48,
+                12
+              ],
+              "three_sphere_circle_WCS_cross_exponent": "-72*t1 - 18*t2"
+            },
+            "plus_b": {
+              "all_integral_refinements_give_trivial_phase_on_three_sphere_circle": true,
+              "h_square_coefficient": [
+                -48,
+                10
+              ],
+              "three_sphere_circle_WCS_cross_exponent": "-72*t1 - 15*t2"
+            }
+          }
+        }
+      },
+      "exhaustion_scope": "The rank-two integral unimodular lattices of signature (1,1) are U and I_1,1. On I_1,1, characteristic a of norm 8 has entries \u00b13,\u00b11, and integral b of norm \u22124 has entries 0,\u00b12. Their pairing fixes the relative sign and c is unique. In U the original a,b fix c and span the rational plane. The comparison keeps all local factorization pairings and T=1.",
+      "preserved_Gram_abc": [
+        [
+          8,
+          2,
+          -1240
+        ],
+        [
+          2,
+          -4,
+          176
+        ],
+        [
+          -1240,
+          176,
+          139712
+        ]
+      ],
+      "rational_U_to_I11_isometry": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "-1/2",
+          "1"
+        ]
+      ]
+    },
+    "primary_sources": [
+      "https://doi.org/10.1007/BF01389738",
+      "https://arxiv.org/abs/1711.04777",
+      "https://arxiv.org/abs/1808.01334",
+      "https://arxiv.org/abs/1608.05894"
+    ],
+    "three_sphere_tadpole_comparison": {
+      "Y0_U_minus_b": "(-60,-18) h\u00b2 is nonzero on (S\u00b2)^3",
+      "normalization": "Use Bianchi [Y0]+PD[worldsheet charge]=0.",
+      "ordinary_string_inflow": "Three disjoint factor spheres can represent the tadpole, each with trivial normal and \u222bh=1. A shift \u0394Y=t \u03b2 h gives sum of worldsheet coupling Q\u00b7t/4 = \u22126 \u03c4\u00b7t/4, integral. Ordinary charge-proportional inflow alone supplies no compensating phase on this representative. No existence or intrinsic anomaly of the physical strings is asserted.",
+      "required_charge_on_each_of_three_factor_spheres": {
+        "even_U": [
+          120,
+          36
+        ],
+        "odd_I11": [
+          96,
+          -24
+        ]
+      }
+    },
+    "whole_orbit_charge_congruence": {
+      "c_source_integrality": "b\u00b7c=176 gives c1=2c2\u2212176. U integrality requires c2=4 mod8, equivalently odd m. On I_1,1 integrality permits every c2 divisible by 4. The odd-lattice condition is weaker before imposing the spectator moments.",
+      "candidate_c_U_coordinates": [
+        "8*m - 176",
+        "4*m"
+      ],
+      "divisibility_proof": "Each complete spectator orbit of external charge 2k contains four hypermultiplets, so (D4\u2212D4_fixed\u22124(D2\u2212D2_fixed))/64 is a sum of k^4\u2212k^2, divisible by 12. Substituting factorization forces m=0 or3 mod4. On U this means m=3 mod4 (n odd when m=2n+1). Odd I_1,1 alone permits m=0 mod4.",
+      "fixed_H3_and_selected_mode_moments_D2_D4": [
+        1264,
+        44224
+      ],
+      "inherited_tau_I11": [
+        "m-11",
+        "12"
+      ],
+      "inherited_tau_U": [
+        "m-22",
+        "(m+1)/2"
+      ],
+      "odd_only_moment_scout": {
+        "m": -36,
+        "odd_h_square_coefficient": [
+          -47,
+          12
+        ],
+        "orbit_counts_at_q0_q2_q4_q6_q8": [
+          36,
+          0,
+          3,
+          5,
+          20
+        ],
+        "scope": "An arithmetic count with altered continuous moments. It is not installed as a new space-group representation."
+      },
+      "scope": "This uses the inherited connected H3 and 11-mode sector and whole-orbit spectator retunes. It does not classify simultaneous changes to the finite phases of the selected fields or to the tensor action.",
+      "spectator_moment_polynomial": "3*m**2 - 57*m - 744",
+      "zero_tadpole_family": {
+        "Dirac_index_of_L2": "2*m - 15",
+        "h_cube": 36,
+        "lambda_c_over_h_square_minus_sign": "m/6 - 15/2",
+        "lambda_c_over_h_square_plus_sign": "13/2 - m/6",
+        "p1_times_h": "504 - 48*m",
+        "proof": "For each m, realize the displayed characteristic numbers on the rank-one Wall spin manifold with b3=4. Existence follows since 504\u221248m\u22124\u00b736 is divisible by 24. The SU3 block supplies c2=\u2212\u03bb_c since c1(E)=h; both signs give Y0=0. On S\u00b9\u00d7M6 the weighted fermion index is 2(h\u00b3+index(L2))=2 mod4. Whole even-charge orbit changes affect that index only by multiples of four if the finite character multiplicities are equal along each four-orbit translation cycle. Thus with the fixed H3 and selected-mode characters the minus sign survives even the odd-only continuous charge reassignments. The zero-source WCS relative phase is one."
+      }
+    },
+    "zero_tadpole_circle_witness": {
+      "branches": {
+        "minus_b": {
+          "SU3_c2_coefficient_of_h_square": 14,
+          "Y0_topological_class": [
+            0,
+            0
+          ],
+          "gauge_lambda_c_coefficient_of_h_square": -14,
+          "relative_fermion_phase": "-1",
+          "tangent_lambda_coefficient_of_h_square": 32,
+          "usual_WCS_relative_phase": "1",
+          "weighted_index": 414
+        },
+        "plus_b": {
+          "SU3_c2_coefficient_of_h_square": -13,
+          "Y0_topological_class": [
+            0,
+            0
+          ],
+          "gauge_lambda_c_coefficient_of_h_square": 13,
+          "relative_fermion_phase": "-1",
+          "tangent_lambda_coefficient_of_h_square": 32,
+          "usual_WCS_relative_phase": "1",
+          "weighted_index": 198
+        }
+      },
+      "gauge_bundle": "Take E_w=L2+1 with c1(L2)=h and choose E_c an SU3 bundle with the displayed c2. The c2 map BSU3\u2192K(Z,4) is 6-connected, so this class lifts on a 6-complex. The canonical Spin^c lift of the sum has c1(det)=h and \u03bb_c=\u2212c2(E_c).",
+      "manifold": "S\u00b9 times the Wall spin M6 with torsion-free cohomology, H\u00b2=Zh, \u222bh\u00b3=2, \u222bp1(T)h=128 and b3=4. Wall's congruence holds for every kh. The zero Euler characteristic gives a nonzero tangent field, which together with the circle tangent frames two normals.",
+      "tadpole_and_response_scope": "The connected source has zero integral characteristic class, and \u03b2, pulled from S\u00b9 with primitive C4 holonomy, has zero integral class. Thus the characteristic tensor tadpole vanishes without strings. The differential flat shift \u03b2h has product zero with the reference characteristic class and with itself (the circle has no integral c1(\u03b2)); standard WCS gives no relative phase. This checks the ordinary smooth class with its framing, and does not establish a frozen torus fibration or a microscopic solution."
+    }
+  },
+  "terminal_decision": {
+    "arbitrary_off_split_orbifold_phase_matched": false,
+    "closed_gates": [],
+    "fixed_parameter_ordinary_rank_two_tensor_action_repairs_anomalies": false,
+    "full_smooth_auxiliary_inverse_split_trivial": true,
+    "same_action_microscopic_parent_accepted": false,
+    "source_free_ordinary_smooth_counterexample": true,
+    "specified_mass_preserving_retunes_can_match_both_gauge_witnesses": false
+  },
+  "version": "V119"
+}

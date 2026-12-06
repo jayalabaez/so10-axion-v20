@@ -1,0 +1,220 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "9aa73fd26371e04fcdd41d199ce18f4760f6287d359e62045eda48d30e4bcdf1",
+    "test_sha256": "1ae1976bce411515c79f15bec1b3cad1cb2cb2b008d0159a7a03fb6c9cd9e79f"
+  },
+  "core_sha256": "7d0d02963c11e0d4d30849df657388c418884b2e4034450576fec3dae4c0432d",
+  "existing_wall_mass_cancellation": {
+    "A0_P_A_pair": "The physical Weyl bundles L_2^-3 tensor rho^-1 and L_2^3 tensor rho are dual on the quotient, so the saved M_A mass trivializes their relative anomaly.",
+    "P_A_line": {
+      "D_R_charge": 1,
+      "Spin11_center_action": 1,
+      "Weyl_Rtilde_exponent_mod4": 3,
+      "external_minus_one_action": 1,
+      "geometric_A_isotropy": 1,
+      "representation": "L_2^3 tensor rho for the scalar and Weyl gauge/D_R factors.",
+      "scalar_Rtilde_exponent": 0,
+      "stratum": "z00"
+    },
+    "doublet_pair": "H_uB is E_w tensor L_2^-2 tensor rho^-1 and H_dSigma is E_w^dual tensor rho. An everywhere-nonzero B0 trivializes L_2^2 and makes these representations dual.",
+    "other_displayed_wall_D_R_characters": {
+      "1": 0,
+      "10": 0,
+      "5bar": 0,
+      "D": 0,
+      "Dbar": 0,
+      "S8": 0,
+      "SB": 0,
+      "SX": 0,
+      "X": 0,
+      "Xbar": 0
+    },
+    "saved_mass_operators": [
+      {
+        "D_R_superpotential_charge": 0,
+        "fields": [
+          "A0",
+          "P_A"
+        ],
+        "operator_id": "V90_4"
+      },
+      {
+        "D_R_superpotential_charge": 0,
+        "fields": [
+          "B0",
+          "H_uB",
+          "H_dSigma"
+        ],
+        "operator_id": "V90_5"
+      }
+    ]
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "b3763f3e8430243d707649a3d34e97b700f7111fac1dc6095c7a812de80023d7",
+  "relative_split_fermion_anomaly": {
+    "Higgs_reduction": "A nowhere-zero B0 reduces the gauge background to the stabilizer of its L_2^2 character. It identifies the two doublet bundles as dual, including on backgrounds where h is nonzero two-torsion.",
+    "bare_smooth_pure_C4_relative_order": 4,
+    "bare_smooth_pure_Hsieh_2_31_coordinates_mod1": [
+      "3/4",
+      "1/2"
+    ],
+    "bare_smooth_pure_linear_and_cubic_moments": [
+      -1,
+      -1
+    ],
+    "beta_convention": "beta is the integral Bockstein for 0 -> Z -(4)-> Z -> Z/4 -> 0 applied to a_D. The bars in the sign formula reduce the respective classes to Z/2.",
+    "examples": {
+      "Bockstein_only_background": {
+        "E_c": "trivial rank three",
+        "E_w": "F plus 1",
+        "L_2": "F of degree one on S2",
+        "lens_virtual_bundle": "4 - 4/t",
+        "phase_after_P_A": -1,
+        "reduced_relative_eta_mod1": "1/2",
+        "sphere_Dirac_index_difference": -4,
+        "test": "L(4,1) x S2, primitive D_R on the lens factor"
+      },
+      "nonliftable_mapping_torus": {
+        "B0_line_c1": "2u (nonzero)",
+        "D_R_exponent_mod4": 2,
+        "Dirac_index_of_doublet_bundle_difference": -2,
+        "E_c": "L_(u-v) plus 1 plus 1",
+        "E_w": "L_v plus 1",
+        "h": "first sphere generator u",
+        "phase_after_P_A": -1,
+        "test": "S1 x S2 x S2, primitive D_R on S1"
+      },
+      "pure_bulk_spin_gravity": {
+        "bare_smooth_phase": -1,
+        "compensated_bulk_singlet_charge": -1,
+        "phase_with_P_A": 1,
+        "spin_Dirac_index_K3": 2,
+        "test": "S1 x K3, trivial gauge and primitive D_R holonomy"
+      },
+      "torsion_background": {
+        "B0_line_c1": "2 c1(T) (nonzero torsion)",
+        "E_c": "T tensor F^-1 plus 1 plus 1",
+        "E_w": "F plus 1",
+        "L_2": "T (order four)",
+        "Phi_lines_topologically_trivial": true,
+        "lens_virtual_bundle": "-t**2 + t + 1 - 1/t",
+        "phase_after_P_A": -1,
+        "reduced_relative_eta_mod1": "1/2",
+        "test": "L(4,1) x S2, primitive D_R on the lens factor"
+      }
+    },
+    "gauge_background": "Pure tangent spin, arbitrary G bundle pulled back from the base, flat C4_D_R bundle, with other independent finite holonomies trivial. The weak and color vector bundles E_w and E_c are honest quotient representations. L_2 is the external charge-two line, h=c1(L_2), e=c1(E_w), and h mod 2 equals (e+c1(E_c)) mod 2.",
+    "gauge_group": "G=(C_Spin11(qhat,what)^0 x U(1)_8)/<(-1,-1)>",
+    "integral_K_reduction": "x=[L_2]-1, y=[rho^-1]-1, z=[E_w]-2. After multiplication by the flat line difference the rank-zero, determinant-one factor is 6*x^2+6*x*y-2*x*z.",
+    "integral_minus_c2_of_reduced_factor": "-6*beta*h - 2*e*h + 6*h^2",
+    "inverse_split_response": "The same characteristic sign is its own inverse. The frozen tensor and inflow sectors have not been matched to this sign.",
+    "relative_definition": "Compare the fermion anomaly at D_R holonomy a_D with trivial D_R holonomy at fixed base gauge and metric.",
+    "remaining_K_class_with_wall_line": "(rho^-1-1) [E_w] ([L_2]^-2-1)",
+    "wall_completed_order_on_general_split_quotient": 2,
+    "wall_completed_relative_character_on_trivial_external_line": 1,
+    "wall_completed_relative_character_with_everywhere_nonzero_B0": 1,
+    "wall_completed_relative_sign": "(-1)^<a_bar h_bar (h_bar+e_bar+beta_bar),[Y]> = (-1)^<a_bar h_bar (c1(E_c)_bar+beta_bar),[Y]>"
+  },
+  "schema": "susy_v114_compensated_kk_anomaly_v1",
+  "smooth_zero_mode_holonomy": {
+    "D_R_neutral_H267_modes": 11,
+    "D_R_neutral_Spin11_vector_gaugino_components": 13,
+    "D_R_neutral_external_abelian_gaugino": true,
+    "charged_bulk_fields": {
+      "A0": {
+        "D_R_Weyl_charge_mod4_signed": -1,
+        "external_charge": -6,
+        "gauge_bundle_without_external_line": "1",
+        "multiplicity": 1,
+        "orbifold_representation": "(1,1)",
+        "origin": "H3 A minus"
+      },
+      "B0": {
+        "D_R_Weyl_charge_mod4_signed": 0,
+        "external_charge": 4,
+        "gauge_bundle_without_external_line": "1",
+        "multiplicity": 1,
+        "orbifold_representation": "(1,1)",
+        "origin": "H3 B plus"
+      },
+      "H_dC": {
+        "D_R_Weyl_charge_mod4_signed": 0,
+        "external_charge": 6,
+        "gauge_bundle_without_external_line": "E_w^dual",
+        "multiplicity": 2,
+        "orbifold_representation": "(2bar,1)",
+        "origin": "H3 C plus"
+      },
+      "H_dSigma": {
+        "D_R_Weyl_charge_mod4_signed": 1,
+        "external_charge": 0,
+        "gauge_bundle_without_external_line": "E_w^dual",
+        "multiplicity": 2,
+        "orbifold_representation": "(2bar,1), conjugate to the active-11 (2,1)",
+        "origin": "Spin11 Sigma"
+      },
+      "H_uA": {
+        "D_R_Weyl_charge_mod4_signed": 0,
+        "external_charge": 6,
+        "gauge_bundle_without_external_line": "E_w",
+        "multiplicity": 2,
+        "orbifold_representation": "(2,1)",
+        "origin": "H3 A plus"
+      },
+      "H_uB": {
+        "D_R_Weyl_charge_mod4_signed": -1,
+        "external_charge": -4,
+        "gauge_bundle_without_external_line": "E_w",
+        "multiplicity": 2,
+        "orbifold_representation": "(2,1)",
+        "origin": "H3 B minus"
+      }
+    },
+    "nontrivial_smooth_D_R_charges": {
+      "A0": -1,
+      "H_dSigma": 1,
+      "H_uB": -1
+    }
+  },
+  "split_spectral_reduction": {
+    "eigenvalues": [
+      "sqrt(lambda^2+mu^2)",
+      "-sqrt(lambda^2+mu^2)"
+    ],
+    "kernel_from_positive_vertical_modes": 0,
+    "normalization": "Pairing holds in the convergent eta series for the complex operator, with no kernel on a positive vertical mode. In a six-dimensional symplectic Majorana-Weyl sector, conjugate vertical zero modes give two identical horizontal spectra when the chirality sign is included. The Pfaffian half therefore recovers one per physical left Weyl mode.",
+    "paired_block": [
+      [
+        "lambda",
+        "mu"
+      ],
+      [
+        "mu",
+        "-lambda"
+      ]
+    ],
+    "positive_mode_eta_contribution": 0,
+    "projected_operators": "Use the invariant subspace of the smooth torus cover with the frozen lifts. The orientation-preserving rotation and translations preserve the vertical grading and commute with the vertical Dirac operator. D_R is internal and commutes with both.",
+    "scope": "The free frozen smooth spinor operators on split Y5 x (T2/C4) backgrounds, with a product metric, no vertical curvature, base gauge transitions in the common centralizer, and flat D_R holonomy.",
+    "vertical_kernel": "Flat vertical covariant Laplacian on the compact cover forces the vertical Dirac zero modes to be parallel. The actual rotation and translation projections then give the saved constant-mode kernel."
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "displayed_relative_fermion_phase_trivial_in_B0_reduction": true,
+    "existing_wall_line_cancels_bare_singlet_anomaly": true,
+    "local_or_quotient_inflow_constructed": false,
+    "massive_smooth_KK_eta_cancels_on_split_backgrounds": true,
+    "relative_fermion_obstruction_on_general_split_quotient": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "version": "V114"
+}

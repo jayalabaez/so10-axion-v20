@@ -1,0 +1,707 @@
+{
+  "artifact_hashes": {
+    "susy_v133_square_repair_and_hexagonal_vacuum_audit.py": "03478645351a1702992bc315d38a4051e0e52d4de0db794516763afa9e24d041",
+    "test_susy_v133_square_repair_and_hexagonal_vacuum_audit.py": "163e2b96ec0213611dc0ff62f6c074fdd9f3b5a11017c7a254528f8e400f4ad9",
+    "test_v133_c3_local_anomaly.py": "f23b6f673e7d0c3ff6586d56b875e2eb9cf9ac3a9cc7d6b3484f8c6815e4990b",
+    "test_v133_central_source.py": "4b226577e3b323f7d57b550d727c2aac80751f51107162be4a9b5d49e52fa953",
+    "test_v133_chiral_family.py": "31917f932fc5944a74598e89e4d92d6c8499a90daa9ba845925e086be1f7a86a",
+    "test_v133_finite_lift.py": "4cdaa4042cc210a41fbd621bde7cde7c84aa1c03af6099a59c7f3e9bb0fb689d",
+    "test_v133_vacuum_alternative.py": "4b81c76fcb2715365b84f9a019af732876f3b5f40b8243cce268395a241cf082",
+    "test_v133_vacuum_equations.py": "3e836314426b2271d6509394a81bd686c9acad52efedc8c5ce728e594a7c8c05",
+    "v133_c3_local_anomaly.py": "f74ecb52d1f90faab7f02e00e0d490fd1e5a5c82be57d237c682c8d35d6a4919",
+    "v133_central_source.py": "df1a4dc226afd4eaecaed5d118eedb7aaf398b1592bc410ec4afe29831b59430",
+    "v133_chiral_family.py": "a235a2ed65809719474ba3801c4124a199158427fda2d088bfea8022e06fe77f",
+    "v133_finite_lift.py": "03f3dd6ca625fc853f7c4c719f87b0492c07231b69201a96fac5dba90f5b3982",
+    "v133_vacuum_alternative.py": "926fcda03b35023ffe561acce8ade0418311dd86f6fa057f44e9a8426744781d",
+    "v133_vacuum_equations.py": "a51d718a54b42b3318d8a2f1ae36972dd4f20c2e6df3afe14be94eab10b68e4b"
+  },
+  "bound_ancestor_cores": {
+    "V112": "95f57c1874913de5b82e144f1211ff827ec8e4d3ca867e523f876c2e7d174ff6",
+    "V113": "b3763f3e8430243d707649a3d34e97b700f7111fac1dc6095c7a812de80023d7",
+    "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+    "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+    "V132": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+    "V83": "a2133df04b79a28d87dc9248aa5fac52c9392137e21ce1099034a6cba2048456",
+    "V90": "ec095daa641345934d285a56a1916bf701352ee5cb113018296487ade36b966f"
+  },
+  "core_sha256": "f875fcff2192dd232601503e59d54f7c08896bcc539f31315ee05adbb31ac17c",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "hexagonal_local_anomaly": {
+    "color_twists_at_sites": [
+      1,
+      2,
+      0
+    ],
+    "honest_matter_obstruction": "On the local Spin-c(11) centralizer both 2C and 2T_w are integral circle generators. The element exp(2 pi i 2C/3) is an SU3 central element, where C is +1 on the color triplet of the vector. On any color irreducible su(3) representation the determinant of this element is 1. Thus its dimension times its 2C charge is divisible by three. Multiplying by the integer sum of squared 2T_w weights proves divisibility by three for any honest onsite representation. The bulk mixed moments +/-16 violate it. This particular bulk moment comes entirely from the adjoint since no vector hyper weight carries both color and weak-plane charge, so retuning vector flavor characters cannot fix it.",
+    "inflow_scope": "The phases give opposite pure SU3 cubic residues. Connected Spin(11) has no invariant cubic polynomial yielding an ordinary universal five-dimensional Chern-Simons counterterm. Fixed-site bundle reductions or singular curvature can change the inflow analysis and require their own quantization. The calculation is the raw fermion index before such terms.",
+    "moment_order": [
+      "SU3_cubic",
+      "SU3_squared_k",
+      "twice_color_times_twice_weak_squared"
+    ],
+    "primary_source": "https://arxiv.org/abs/hep-th/0612212",
+    "projector": "For each left Weyl component of total phase m, the nonidentity local heat-kernel weight is (3 delta_(m=0)-1)/9. The conjugate hyperchirals have intrinsic weights m and -1-m, and the vector and adjoint chiral superfields have intrinsic weights 0 and 1. Both fundamental cubic and quadratic SU3 indices are normalized to one.",
+    "raw_local_moments": [
+      [
+        -2,
+        2,
+        -16
+      ],
+      [
+        2,
+        -2,
+        16
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "hexagonal_vacuum": {
+    "classification": "A finite orientation-preserving linear isometry of a two-torus has integral trace 2cos(theta), so the nonidentity possibilities have order 2,3,4,6. For each of them 1-R is onto the torus, conjugating away any translation offset and leaving |det(1-R)| fixed points. On BC_(2n), the primitive spin plane has lambda=2v^2 and the -96 h^2 term vanishes. Only C3 has vanishing pure transverse residue. A free orientation-preserving affine quotient has translation holonomy only. With flat SU(2)_R and a spin sign, one invariant supercharge then implies both, and the flat torus Dirac index of every flat bundle is zero.",
+    "cohomology_classes": "On S2 x L3 x (vertical C3 Borel family) put N=u+x for the flat normal, d for the sign-replacement order-three line with translation character omega on each basis vector and trivial deck phases. f is the basic sphere class. The five Spin-c roots are (f,0,N+d,N+d,N+d), the vacuum line k=2N gives charge-two determinant h'=f+N. Gauge/normal lifts exist at odd order. With f^2=0 and 3N=3d=0 the gauge p1 is zero, ell=2 fN+N^2 and lambda=2N^2, hence Y1=Y2=2fN. The untwisted six-dimensional sphere flux is a background probe, not part of the four-dimensional Minkowski vacuum.",
+    "corrected_integral_Y1_Y2": [
+      "2*f*n",
+      "2*f*n"
+    ],
+    "direct_C3_twist_census": {
+      "one_bifundamental": 24,
+      "two_color_triplets": 12,
+      "weak_doublet_and_charged_singlet": 12
+    },
+    "direct_obstruction": "Keep the full original U2 x U3 as a flat centralizer. Its maximal torus forces the gauge holonomies to be Cartan, with weak and color characters w,c in F3^2 nonzero and unequal up to sign. Translation holonomies coincide and have cube one by the hexagonal rotation relations. At site j the corrected Y2 coefficient is 2-(w_A+j w_T)^2+(h_A+j h_T)^2 mod 3. At least two sites are nonzero even allowing every external twist. A smooth invariant embedded real codimension-four sheet has normal containing a trivial summand on a fixed point (only the vertical two-plane rotates); its ordinary oriented Thom restriction at that point is zero by self-intersection. Thus ordinary geometric sheets cannot remove these pure restrictions. Finite isotropy on internal degrees of freedom and more general sources are separate.",
+    "direct_spectrum_obstruction": "For an 11 only weak doublets of Y=+/-1/2, color triplets (3,-1/3) and conjugates, and neutral SM singlets occur. Their cubic anomaly coordinates satisfy D3=A[SU3^2Y]+A[SU3^3]/6=0 and D1=Tr Y-4A[SU2^2Y]-6A[SU3^2Y]=0 for T(fund)=1/2. Complete frozen families and vectorlike localized multiplets have both zero. A Sigma weak branch has |D1|=1 from a single weak determinant, while the color and bifundamental branches have |D3|=1/2. Therefore flavor rephasings of the old 11s cannot give an anomaly-free four-dimensional SM matter census with unchanged anomaly-neutral walls in these direct lifts.",
+    "flat_rotation_tests": {
+      "2": {
+        "chi_on_spin_double": 2,
+        "current_needed_on_spin_double": 2,
+        "fixed_points_of_generator": 4,
+        "ordinary_degree_four_image": [
+          0
+        ]
+      },
+      "3": {
+        "chi_on_spin_double": 0,
+        "current_needed_on_spin_double": 0,
+        "fixed_points_of_generator": 3,
+        "ordinary_degree_four_image": [
+          0,
+          2,
+          4
+        ]
+      },
+      "4": {
+        "chi_on_spin_double": 6,
+        "current_needed_on_spin_double": 2,
+        "fixed_points_of_generator": 2,
+        "ordinary_degree_four_image": [
+          0,
+          4
+        ]
+      },
+      "6": {
+        "chi_on_spin_double": 6,
+        "current_needed_on_spin_double": 6,
+        "fixed_points_of_generator": 1,
+        "ordinary_degree_four_image": [
+          0,
+          4,
+          8
+        ]
+      }
+    },
+    "hyper_projector": "For each full vector 11 choose total intrinsic rotation weights m=0,1,2 on the positive A,B,C chirals respectively, and -1-m on their conjugates, with no flavor translations. Any external phase is included in this assignment. These cube-root flavor actions can be supplied in the diagonal hypermultiplet flavor circles and preserve the bulk Phi_minus Sigma Phi_plus coupling. The translations project out all color components. On the remaining SO5 vector only A+ and C- survive, with external charges +6 and -6. The common vector algebra has dimension 19 before the external U1 and the Sigma kernel is empty.",
+    "minimum_nonzero_pure_Y2_sites_over_all_direct_twists": 2,
+    "ordinary_sheets": "For sections j0,j1,j2 let E_i be the integral Thom class. N=E0+E1-2E2. Indeed the difference has fibre degree zero, and in the universal C3 Borel torus its torsion subgroup is C3_N+C3_d by abelianization and universal coefficients. Restrictions at j0,j1 distinguish N and d; d restricts with weights (0,1,2), and N with (1,1,1). The formula pulls back along the sum of the two C3 monodromies. Thus W_b=2 f(E0+E1-2E2) cancels both sources with b=(2,-1). Each f E_i is an actual invariant codimension-four section over a point of the sphere times the lens. They carry signed integer multiplicities (2,2,-4), with vanishing pure fixed-point restriction. At zero sphere flux no integral magnetic source is needed. String dynamics, electric response and regulator have not been specified.",
+    "parent_core": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+    "primary_sources": [
+      "https://arxiv.org/abs/hep-ph/0201086",
+      "https://arxiv.org/abs/1808.01334"
+    ],
+    "proposed_C3_geometry": "Hexagonal torus C/(Z+omega Z), omega=exp(2 pi i/3). The cyclic group generated by multiplication by omega acts on both the vertical torus and the horizontal primitive L(3,1) test deck, with the corresponding internal rotation in each case. The spin half of the normal character is its square and an inverse SU2_R weight preserves one four-dimensional N=1 supercharge. The torus spin structure is periodic. The two translations both produce omega on the color planes; rotation likewise gives omega there, and both leave all five SO(5) vector coordinates fixed. The orientation-three fixed points form three separate sections. In particular their local gauge algebras include SO5 x U3 at two sites and SO11 at the third. This changes the frozen square vacuum.",
+    "pure_fixed_charges_with_zero_flux": [
+      0,
+      0,
+      0
+    ],
+    "rigid_higgs": {
+      "adjoint_D_zero": true,
+      "adjoint_F_zero": true,
+      "adjoint_hessian_rank_out_of_10": 4,
+      "bilinear_rank_out_of_5": 3,
+      "brane_group": "SO(5) Lie algebra on the fixed stratum with nontrivial color rotation",
+      "broken_generators": 6,
+      "mass_check": "The matrix H-iv kills the +iv eigenspace and is invertible on the -iv and zero eigenspaces. Orthogonal pairing pairs the opposite eigenvalues. This is the exact mass matrix in the rigid zero-mode truncation. The full spectrum requires a regularized boundary problem for the Kaluza-Klein tower.",
+      "massless_charged_vector_hyper_sector": "one weak doublet pair, the U(2) fundamental of external charge -6 and its dual of charge +6, with no colored partner or singlet in these hypers",
+      "new_chiral_field": "one wall adjoint H of SO(5), neutral under color and the external U(1)",
+      "superpotential": "W_H = lambda v^2 Tr(H^2)/2 + lambda Tr(H^4)/4 + lambda v^4. Couple the surviving 5_+6 and 5_-6 by a nonzero mass coupling Phi_A^T (H-i v I) Phi_C at this wall.",
+      "superpotential_at_vacuum": "0",
+      "unbroken_connected_algebra": "u(2) + u(3) + u(1)_external",
+      "vacuum": "H=v diag(J,J,0), J=[[0,-1],[1,0]], with real v nonzero, vanishing other scalars and flat bulk connections. Trivial flat translations on the weak planes make this a compatible wall vev; the localized moment map commutator vanishes."
+    },
+    "scope": "This constructs new rigid geometric gauge/Higgs data, solves their F/D conditions and the ordinary integral two-tensor source test on the specified family. The added wall adjoint and its potential, different torus and holonomies, and replacement wall spectrum are new inputs. Only the vector/Higgs sector is counted. The square-wall chiral families, neutral sector, discrete symmetries, quantum anomaly cancellation, supergravity and empirical vacuum requirements do not transfer."
+  },
+  "hexagonal_wall_family": {
+    "connected_global_anomaly": {
+      "Omega5_Spin_BG": 0,
+      "argument": "In the fibration BSp(2) x BSU(3) -> BG -> BU(1) the integral cohomology of base and fibre is even and free. The Chern classes s=c2(V), e=c2(E), c3(E) lift fibre generators through degree six. Thus l=c1(L) generates H2, l^2,s,e generate H4 and l^3,ls,le,c3(E) generate H6. The roots x,l-x,y,l-y of V give c3(V)=ls-l^3 and c1(V)=2l. The complex-bundle Sq^2 rule yields Sq^2(l)=l^2, Sq^2(l^2)=0, Sq^2(s)=ls+l^3 and Sq^2(e)=le+c3(E) modulo two. In the homological spin AHSS only (4,1) is present at total degree five. The integral incoming and mod-two outgoing d2 maps exhaust it. Thus Omega_5^Spin(BG)=0. Together with the polynomial this cancels the family's connected spin four-dimensional gauge anomaly even on nonliftable G bundles.",
+      "bundles": "Set E=A tensor det(A)^-1, V=S tensor det(A)^-1 and L=det(E). V has a nondegenerate L-valued symplectic form. Conversely a unitary E and compact similitude V with matching multiplier lift pointwise by choosing a square root of det(E)^-1, with precisely the indicated sign ambiguity. The kernel of det(E):G->U(1) is Sp(2) x SU(3).",
+      "group": "G=(Sp(2) x U(3))/<(-1,-I)>. The family factors through the map [S,A,z] -> [S,zA] from the connected Spin-c(11) wall group since p=k. An A block in Spin(6)=SU(4) acts as diag(A,det(A)^-1). The two central relations (-1,-I,1) and (-1,I,-1) map to the identity.",
+      "incoming_d2": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "outgoing_d2": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "external_weights": "p=k on the listed family; two singlet species per type are independent fields. New spinor and axial Higgs pairs are vectorlike. Replicate the chiral family block three times for three generations.",
+    "left_chiral_representations_per_family": [
+      [
+        "Psi_q",
+        4,
+        3,
+        1,
+        1
+      ],
+      [
+        "Psi_l",
+        4,
+        1,
+        -3,
+        1
+      ],
+      [
+        "U",
+        1,
+        -3,
+        -4,
+        2
+      ],
+      [
+        "D",
+        1,
+        -3,
+        2,
+        2
+      ],
+      [
+        "E",
+        1,
+        1,
+        6,
+        2
+      ],
+      [
+        "N",
+        1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "light_chiral_matter_color_weak_sixY_per_family": [
+      [
+        -3,
+        1,
+        -4
+      ],
+      [
+        -3,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        6
+      ],
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ],
+    "light_yukawa_operators": "Let Gamma(Phi) be Clifford multiplication by the SO(5) vector hyper. The surviving Y=+1/2 doublet has p=-6 and Y=-1/2 has p=+6. For up quarks or neutrinos use a+ Omega(h+,Gamma(Phi_u)Psi) U2 or N2. For down quarks or charged leptons use a- Omega(h-,Gamma(Phi_d)Psi) D2 or E2. These higher-dimensional wall superpotential operators have zero continuous charges, and the basic spinor Clifford matrix element from W=0 to W=+/-1 is nonzero. Each species can carry an independent family matrix. No numerical Yukawas or neutrino masses are predicted.",
+    "mirror_mass_terms": "Spinor 4=2_0+1_1+1_-1 in weak dimension and W. Couple Omega(Psi_q,h+) U1, Omega(Psi_q,h-) D1, Omega(Psi_l,h+) N1, Omega(Psi_l,h-) E1. The subscripts denote one copy of each species. These are invariant for k,p and all nonabelian factors. At nonzero spinor VEVs they pair 8+8 components per family. The other four conjugate multiplets and the two weak doublets survive. All matter has zero vacuum value, preserving the computed rigid equations.",
+    "per_family_continuous_anomalies": {
+      "SU3_cubic": 0,
+      "SU3_squared_k": 0,
+      "Sp2_fundamentals": 4,
+      "Sp2_squared_k": 0,
+      "k_cubic": 0,
+      "k_linear": 0
+    },
+    "primary_sources": [
+      "https://arxiv.org/abs/1910.11277",
+      "https://arxiv.org/abs/2011.10102"
+    ],
+    "rigid_Higgs_action": "Use new wall spinors h+ and h- of (k,p)=(3,3),(-3,-3), and external-only spin singlets a+,a- of p=+6,-6. Choose units with adjoint v and spinor and axial scales nonzero. With Omega the invariant skew pairing and T=rho(H)/(iv), add m Omega(h-,(T+I)^3 h+)+S[Omega(h-,h+)-u^2]+D[a+a--b^2]. The compact adjoint chosen in the C3 vacuum gives T eigenvalues (-1,0,0,1). Take h+ in ker(T+I), h- its symplectic dual with equal norm, a+ and a- of equal norm, S=D=0. Each opposite pair cancels its moment map. The selected eigenvectors annihilate the alignment polynomial and its adjoint first variation, preserving F_H=0. Product constraints fix the two scales.",
+    "rigid_Higgs_rank": {
+      "adjoint_plus_new_holomorphic_Hessian_rank_out_of_22": 14,
+      "axial_pair_driver_rank_out_of_3": 2,
+      "broken_generator_count": 8,
+      "spinor_pair_driver_rank_out_of_9": 8,
+      "surviving_six_Y_coefficients_on_W_k_p": [
+        3,
+        1,
+        0
+      ]
+    },
+    "rigid_Higgs_rank_proof": "Fix the six complex adjoint gauge-orbit directions; perturbations of H in its centralizer preserve each eigenspace. The triple root makes the alignment term's adjoint Hessian and mixed derivatives vanish on this slice. The old four-dimensional adjoint block remains invertible. The alignment masses pair the other three spinor components, and the product driver fixes the longitudinal product. The two remaining holomorphic null directions on the slice are broken abelian gauge orbits. The two moment maps fix their real gauge rescalings. The connected stabilizer has algebra su(3)+su(2)+u(1)_Y, with 6Y=3W+k. There can also be a finite gauge remnant.",
+    "scope": "A proposed localized supersymmetric effective action on the redesigned rigid vacuum. A four-dimensional connected-gauge anomaly calculation for its matter cannot determine singular six-dimensional inflow, gravitational or R/finite orbifold anomaly of the full theory, a UV regulator, or supersymmetry breaking. Nonzero flux backgrounds can force extra Higgs defects; the earlier tensor test on the parent family does not prove their full dynamics. No old gates are promoted.",
+    "site_and_lifts": "Use the enhanced j=0 wall with Spin(5) x U(3) preimage in Spin(11) and external circle modulo the common sign. The color 4 of Spin(6) branches as 3_1+1_-3 in k units. Its exterior square contains the vector 3_-2, in agreement with the color-plane Y=-1/3. The j=0 rotation has A=omega I3, det(A)=1 and external z=omega^2 from the charge-two determinant h'=N at zero flux. Thus zA=1. A purely external charge +/-6 is invariant as well. Choose intrinsic wall scalar phases trivial and the preserved four-dimensional supersymmetry."
+  },
+  "parent_core_sha256": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+  "schema": "susy_v133_square_repair_and_hexagonal_vacuum_v1",
+  "square_R_coupling": {
+    "independent_SU2_R_test": {
+      "coefficient_order": [
+        "lambda*r",
+        "p*r",
+        "h'^2*r",
+        "r\u00b2"
+      ],
+      "derivation": "The hypers are R singlets as fermions. The tensorino and gauginos are symplectic Majorana doublets of opposite chirality. The opposite-chirality gravitino contributes ch(T_C)-1. Their signed rank is -60 and gauge ch2 is -9p. Multiplying by the spin Dirac genus gives ch2=-9p+3lambda in the signed R sector. The remaining (ch(R)/2-1)=-r/2+r\u00b2/24 gives the stated four coefficients.",
+      "integral_obstruction": "For a free SU2 clutching instanton c2=1 on S4 the independent magnetic coefficient gamma is integral in U. The p*r term requires -gamma1+2gamma2=9, which forces gamma1 odd. Canceling the quarter-turn transverse charge by gamma*r alone requires gamma1+2gamma2=6 mod 8 since r restricts to -v\u00b2. That forces gamma1 even. Also the required lambda*r coefficient -3/2 cannot equal the integer gamma1+gamma2. This diagnoses the freely gauged pure SU2_R model with fixed fields, not a general prohibition on a global R 't Hooft anomaly or composite R connection.",
+      "one_loop": [
+        "-3/2",
+        "9/2",
+        "0",
+        "-5/2"
+      ],
+      "proposed_GS_extra": [
+        "6",
+        "-3",
+        "-111",
+        "0"
+      ],
+      "unrestricted_pure_R_shift_can_match_all_coefficients": false
+    },
+    "inherited_flavor_cartan_test": {
+      "R_weight_mod_sign": 1,
+      "complete_b_only_solution_for_integral_cartan_extension": false,
+      "effective_possible_residues": [
+        {
+          "gamma_mod8": [
+            6,
+            0
+          ],
+          "remaining_transverse_charge": 4
+        },
+        {
+          "gamma_mod8": [
+            6,
+            4
+          ],
+          "remaining_transverse_charge": 4
+        }
+      ],
+      "positive_charged_hyperino_weights_mod8": [
+        1,
+        7,
+        5
+      ],
+      "proof": "Choose an honest continuous Cartan on the cover, commuting with Spin11, restricting to the charged flavor phases of A and its R doublet. Along the t coordinate the required extra p*t\u00b2 coefficient is (sum m_i\u00b2-9m_R\u00b2)/2. Odd weights have square one mod eight. For a source shift gamma*t\u00b2 (a possible h'*t term vanishes at z00), gauge matching requires b.gamma=2 mod8. Effective degree-four descent at z00 requires gamma2 divisible by four because the inherited Y2=0 there. Consequently chi(gamma)=-b.gamma+4gamma2=6 mod8, so chi_new=4 mod8. Exact b-only balance would require zero. The remaining class is in the pullback image of effective degree-four classes and could be balanced by a separate effective magnetic coupling subject to additional tests.",
+      "scope": "Necessary mixed-index and stabilizer conditions for a continuous lift including the existing charged hyper flavor. Higher flavor traces, neutral singlet permutations and mixed abelian couplings are not claimed matched. The mod-eight squared-weight check uses only the three charged vector hypers and the R gaugino. The later seven-quartet retuning acts on charged-under-U1 but Spin11-singlet spectators and cannot alter this mixed Spin11 term.",
+      "twice_extra_p_t_squared_mod8": 2
+    },
+    "locked_patch": {
+      "added_uv_v_squared": [
+        4,
+        2
+      ],
+      "effective_definition": "Use Chi_new=3*(lambda(T plus R_ad)-p1(R_ad))-96h'^2 and Y1_new=Chi_new-2Y2. The combined Spin lift of T plus the oriented adjoint three-plane exists when w2(T)=w2(R_ad), including this marked square family. On separate lifts p1(R_ad)=-4c2(R), which gives Chi_new=Chi+6c2(R). Y2 is the effective V132 source. This defines the summed source directly even where the bare c2(R) would have no independent effective SU2 lift.",
+      "identity_on_locked_family": "The parallel supercharge identifies the selected R root with the inverse half-normal root, up to a sign. R_ad is a real trivial line plus the normal plane up to complex conjugation. The Spin bundle N_real plus N_real has lambda=c1(N)^2 for the canonical doubled lift, by the weights on the universal U1. Additivity gives lambda(T plus R_ad)-p1(R_ad)=pi*lambda(Tbase). On S2 x L8 both pi*lambda(Tbase) and 96h'^2 vanish integrally. Thus Y_new + (2,-1)Y2=0 already on the effective marked family. A sign change in the individual lift has no effect on 6c2(R).",
+      "new_primitive_period_turns": "3/8",
+      "old_primitive_period_turns": "1/8",
+      "old_transverse_uv_v_squared": [
+        4,
+        6
+      ],
+      "residual_uv_v_squared": [
+        0,
+        0
+      ],
+      "scope": "An additional quantized effective R coupling on flat locked backgrounds. It has zero curvature polynomial there and vanishes for trivial R. The integral Bianchi test alone supplies neither a microscopic coefficient nor an absolute orbifold WCS measure, nor a source-free response for every determinant and normal background.",
+      "smooth_WCS_change": "On the smooth pointed product benchmark the change of the ordinary even-U cross action is the cup of 6c2(R), pulled from the base, with Y2. Its fibre integral vanishes by pi!Y2=0 on the plus branch. The individual degree-four differential source on the primitive lens section does change.",
+      "source_shift_in_units_of_c2_R": [
+        6,
+        0
+      ],
+      "split_period_turns": "3/8"
+    },
+    "ordinary_embedded_currents": "At a pure fixed point the tangent representation has only one nontrivial real plane. An invariant ordinary string worldsheet has rank-four normal containing trivial directions, whose Euler class is zero on the point stabilizer. A finite sum cannot cover a four-dimensional fixed stratum by two-dimensional worldsheets. An integral current obtained by pushing a stabilizer Chern class along an entire fixed plane is a distinct magnetic mechanism requiring defect data.",
+    "sources": [
+      "https://arxiv.org/abs/1408.5572",
+      "https://arxiv.org/abs/2008.04934",
+      "https://arxiv.org/abs/1808.01334"
+    ]
+  },
+  "square_finite_extension": {
+    "central_involution_argument": "If an order-two element is required to project to the fourth power of the original spin lift, it lies outside the cyclic subgroup of any successful generator preimage: the unique involution in that subgroup maps to A^(4k)=1. The direct product C32 x C2 with projection (a,b) -> A^(a+4b) achieves order 64. The new kernel is generated by (4,1); the central involution (0,1) projects to A^4. This condition concerns the inherited spin lift, independently of the action of other centers on individual fields.",
+    "kernel_order": 8,
+    "marked_family": "For horizontal lens root u, C32 root t, and C2 sign s, the pulled-back normal half-root is w=u+4t+s. The lens has u^2=0 integrally. The orders of u,t,s kill every remaining term in 6w^2. Also uN=2u(u+4t+s)=0 with N=2w. Hence the V132 mixed correction 2(1+j)uN vanishes and the remaining b current f(E11-E00) balances both integral sources on this pulled-back family.",
+    "minimum_group_order_if_lifting_central_involution": 64,
+    "minimum_preimage_order": 32,
+    "orders_over_generator": [
+      32
+    ],
+    "original_universal_C8_lifts": false,
+    "proof": "Restrict any finite surjection onto C8 to the cyclic subgroup of a generator preimage. Its order is 8k. The C8 character pulls back to weight k, and an effective C4 character to weight 2k. H^4(BC_(8k),Z) is cyclic of order 8k. For odd k its effective image is {0,4k} and the required residue is neither. For even k the effective image is zero, and 8k divides 6k^2 exactly when four divides k. C32 attains the bound for the pure characteristic.",
+    "scope": "A section of the finite-group surjection would give a preimage of order eight. None exists. Original backgrounds carrying the tautological BC8 stabilizer therefore need not be admitted by the new theory. Pullback of the integral characteristic supplies neither a microscopic action for the new kernel nor a differential tensor trivialization or quantum anomaly cancellation.",
+    "six_w_squared_coefficients_on_extension": {
+      "s*s": 0,
+      "t*s": 0,
+      "t*t": 0,
+      "u*s": 0,
+      "u*t": 0
+    },
+    "small_cyclic_restrictions": [
+      {
+        "effective_image": [
+          0,
+          4
+        ],
+        "order": 8,
+        "ordinary_balance": false,
+        "source": 6
+      },
+      {
+        "effective_image": [
+          0
+        ],
+        "order": 16,
+        "ordinary_balance": false,
+        "source": 8
+      },
+      {
+        "effective_image": [
+          0,
+          12
+        ],
+        "order": 24,
+        "ordinary_balance": false,
+        "source": 6
+      },
+      {
+        "effective_image": [
+          0
+        ],
+        "order": 32,
+        "ordinary_balance": true,
+        "source": 0
+      }
+    ]
+  },
+  "square_vacuum": {
+    "driver_limit_order": [
+      "v8_squared_nonzero",
+      "vB_squared_nonzero",
+      "vX_squared_nonzero"
+    ],
+    "driver_limit_strata": {
+      "000": {
+        "doublet_matrix_rank": 0,
+        "finite_stabilizer_invariant_factors": [],
+        "localized_triplet_mass_nonzero": false,
+        "nine_S_mass_rank": 0,
+        "nonzero_VEVs": [],
+        "unbroken_abelian_dimension": 2
+      },
+      "001": {
+        "doublet_matrix_rank": 0,
+        "finite_stabilizer_invariant_factors": [],
+        "localized_triplet_mass_nonzero": false,
+        "nine_S_mass_rank": 0,
+        "nonzero_VEVs": [
+          "X",
+          "Xbar"
+        ],
+        "unbroken_abelian_dimension": 1
+      },
+      "010": {
+        "doublet_matrix_rank": 2,
+        "finite_stabilizer_invariant_factors": [
+          2
+        ],
+        "localized_triplet_mass_nonzero": true,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_-",
+          "B0"
+        ],
+        "unbroken_abelian_dimension": 1
+      },
+      "011": {
+        "doublet_matrix_rank": 2,
+        "finite_stabilizer_invariant_factors": [
+          2
+        ],
+        "localized_triplet_mass_nonzero": true,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_-",
+          "B0",
+          "X",
+          "Xbar"
+        ],
+        "unbroken_abelian_dimension": 0
+      },
+      "100": {
+        "doublet_matrix_rank": 0,
+        "finite_stabilizer_invariant_factors": [
+          4
+        ],
+        "localized_triplet_mass_nonzero": false,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_+",
+          "Phi_-"
+        ],
+        "unbroken_abelian_dimension": 1
+      },
+      "101": {
+        "doublet_matrix_rank": 0,
+        "finite_stabilizer_invariant_factors": [
+          4
+        ],
+        "localized_triplet_mass_nonzero": false,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_+",
+          "Phi_-",
+          "X",
+          "Xbar"
+        ],
+        "unbroken_abelian_dimension": 0
+      },
+      "110": {
+        "doublet_matrix_rank": 2,
+        "finite_stabilizer_invariant_factors": [
+          2
+        ],
+        "localized_triplet_mass_nonzero": true,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_+",
+          "Phi_-",
+          "B0"
+        ],
+        "unbroken_abelian_dimension": 1
+      },
+      "111": {
+        "doublet_matrix_rank": 2,
+        "finite_stabilizer_invariant_factors": [
+          2
+        ],
+        "localized_triplet_mass_nonzero": true,
+        "nine_S_mass_rank": 9,
+        "nonzero_VEVs": [
+          "Phi_+",
+          "Phi_-",
+          "B0",
+          "X",
+          "Xbar"
+        ],
+        "unbroken_abelian_dimension": 0
+      }
+    },
+    "fixed_point_on_vacuum": "Choose the undeformed flat product square with trivial external horizontal transport and zero sphere flux. B0 and Phi\u00b1 are invariant constant modes; the chosen local X and Xbar have zero z00 phase. Thus the pure vertical spin-cover stabilizer acts in the presence of the five rigid VEVs. Its transverse tensor source is 6v\u00b2 and the required inverse is 2v\u00b2 in Z/8, including at zero horizontal flux. Restricting to these Higgs values therefore does not remove the magnetic test. This local conclusion assumes the project's displayed lifts and does not establish the remaining global wall representations or nonlinear supergravity solution.",
+    "higgs_defect_reference": {
+      "E2_4_1_dimension": 3,
+      "filling": "The spin AHSS for BU(1)^2 has only H4(-;F2) in total degree five. The dual Sq\u00b2 at d2 sends the two diagonal basis elements out and the mixed basis element in. Extend the lines over a spin six-filling and extend B0 smoothly with a transverse zero set D relative to the boundary. Its normal is L\u00b2; D is spin with the specified boundary Z. APS gives half the integral over D of the square of the normalized curvature of N. Since N is flat on Y, this square is a relative form; pairing it with D, whose relative dual is 2c1(L), yields the differential cup on Y. The rank subtraction removes the gravitational term. Connections and collars can be chosen product near the boundary.",
+      "identity": "On a closed spin Y^5 with determinant L, flat plane N and transverse B0 in L\u00b2, let Z be its oriented zero set. The root L gives its real normal rank-two bundle a spin structure, inducing spin on Z. Then xi_Z(N)-xi_Z(1)=integral_Y c(L) c(N)^2 modulo one in differential cohomology.",
+      "incoming_d2_rows": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "on_a_flat_normal_root": "For N=2M, the sheet eta is the ordinary flat cup 2 M\u00b2. Twice the change under M\u2192M+Lambda for a flat sign Lambda is zero by bilinearity. Multiplication by the site level and inversion give a relative counterterm for the raw mixed reference.",
+      "on_the_vacuum": "If B0 never vanishes, Z is empty. On the liftable family there is also a direct proof: c(L) N\u00b2=(4c(L)) M\u00b2 and M\u00b2 is flat, while 4c1(L)=0 as an integral characteristic. The result needs no parallel-connection assumption on B0.",
+      "outgoing_d2_rows": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "The normal reference N is flat and is specified on the marked spin base. A curved or unmarked six-dimensional orbifold requires its own descent and source theory.",
+      "spin_bordism_BU1_squared_degree_five": 0
+    },
+    "holomorphic_wall_patch": {
+      "R_charge_assignment": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "closed_lens_checks": {
+        "A0_T0": {
+          "raw_turns": "0",
+          "sheet_turns": "0"
+        },
+        "A0_T1": {
+          "raw_turns": "0",
+          "sheet_turns": "0"
+        },
+        "A1_T0": {
+          "raw_turns": "1/2",
+          "sheet_turns": "1/2"
+        },
+        "A1_T1": {
+          "raw_turns": "1/2",
+          "sheet_turns": "1/2"
+        }
+      },
+      "construction": "At a chosen marked wall take the four chiral multiplets with the displayed determinant and flat normal weights. The pairs have holomorphic masses proportional to B0 and Phi_- B0/Mstar. The two coefficients carry determinant charges +2 and -2. Both have R charge zero and the chirals have R charge one, so each mass term has R charge two. Setting the new chirals to zero preserves the written Higgs F and D equations and their masses have full rank on the massive branch. Their only degree-six index term is the specified mixed sign level. On continuous U(1)^2 lifts the spin-filling result leaves no extra closed torsion character. Site levels can be added by signed copies; on a C8-liftable normal only their parity affects the flat cup.",
+      "interpretation": "The new multiplets give an optional marked four-dimensional determinant realization of the same inverse represented by the Higgs defect eta. These descriptions count the phase once. Coupling solely to the chosen flat reference line is additional action data. The unchanged original action has not been shown to contain these multiplets, nor has a microscopic lift of these wall couplings been derived.",
+      "new_chirals_multiplicity": 4,
+      "unit_minus": {
+        "degree_six_index": "-c*n**2",
+        "mass_factors_in_pair_order": [
+          "B0",
+          "Phi_- B0/Mstar"
+        ],
+        "weights": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "unit_plus": {
+        "degree_six_index": "c*n**2",
+        "mass_factors_in_pair_order": [
+          "Phi_- B0/Mstar",
+          "B0"
+        ],
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      }
+    },
+    "input_cores": {
+      "V112": "95f57c1874913de5b82e144f1211ff827ec8e4d3ca867e523f876c2e7d174ff6",
+      "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+      "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+      "V132": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+      "V90": "ec095daa641345934d285a56a1916bf701352ee5cb113018296487ade36b966f"
+    },
+    "orbit": {
+      "D_slice": "|X|=|Xbar|=sqrt(|C|). For r=|B0|\u00b2>0 the remaining D equation is 2|A|\u00b2r\u2074+|D|\u00b2r\u00b3\u22122|D|\u2074=0. Its left side is strictly increasing from negative to positive on the positive line, including A=0. Thus there is one real D-flat representative modulo compact gauge phases.",
+      "gauge_preserved_branch_with_same_mass_and_rank": [
+        "011",
+        "111"
+      ],
+      "hessian_argument": "At zero potential the Hessian is the sum of squares of the linearized F and D equations. The rank-three holomorphic product Jacobian constrains three complex charged variations. Its transpose constrains three complex driver variations. The two real D derivatives are independent along the real rescalings of the complex gauge orbit, by positive definiteness of the charge Gram matrix on the nonzero VEVs. Only the two compact gauge directions remain. This covers eight chiral scalars in the rigid truncation.",
+      "parameterization": "For fixed nonzero A=v8\u00b2, D=Mstar vB\u00b2 and C=vX\u00b2 write B0=z and X=x. Then (Phi+,Phi-,B0,X,Xbar)=(Az\u00b2/D,D/z\u00b2,z,x,C/x). The complexified gauge torus acts on (z,x) as (g\u00b2z,g\u00b3 h x), transitively with kernel {(1,1),(-1,-1)}. There is no independent sign choice of square root for B0.",
+      "real_hessian_rank_out_of_16": 14
+    },
+    "primary_sources": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/math/0211216",
+      "https://arxiv.org/abs/2011.10102"
+    ],
+    "slice": "Canonical rigid singlet truncation, three written drivers at zero in the vacuum, no additional scalar condensates, zero FI terms, full-rank singlet Yukawas and nonzero displayed mass couplings. The torus uses charge-two external and determinant-X coordinates. Changing driver constants changes action parameters."
+  },
+  "terminal_decision": {
+    "C3_bulk_local_fermion_anomaly_canceled_by_wall_matter_alone": false,
+    "C3_integral_Bianchi_on_marked_probe": true,
+    "C3_rigid_gauge_Higgs_solution": true,
+    "closed_gates": [],
+    "complete_quantum_vacuum": false,
+    "locked_R_coupling_cancels_tested_integral_charge": true,
+    "square_VEV_only_repair_in_driver_family": false,
+    "square_unrestricted_quantum_completion": false
+  },
+  "version": "V133"
+}

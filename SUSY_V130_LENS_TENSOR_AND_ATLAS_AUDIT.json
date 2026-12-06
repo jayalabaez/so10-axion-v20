@@ -1,0 +1,583 @@
+{
+  "artifact_hashes": {
+    "susy_v130_lens_tensor_and_atlas_audit.py": "da21fa1cc7c7d5159b617151411a33262e8fe0675d6b868994260b22604307b6",
+    "test_susy_v130_lens_tensor_and_atlas_audit.py": "b80ecab7d4976ca6aa7c0aabc7f2fd6839166f4705c92c4c6cdb419546cda72a",
+    "test_v130_atlas_rebasing.py": "fbea4c0902e670194d35642982e1ca242c720909883e29a8e09c6155ad669170",
+    "test_v130_compensated_lens_operator.py": "4c395d74487fe1ca685c3dfd5c2476be9c10109f25304b647ef9d4bf85d5d554",
+    "test_v130_fixed_reference_terms.py": "3c9b1e4d8a7f2e65cfee349a12b0e5ead27ba1a7baf1f33b85c14b5030df7412",
+    "test_v130_lens_tensor_response.py": "70d307b2f589e469be3f20f6d43bdb88afbedbfe02b419b6356d59101d9570a0",
+    "v130_atlas_rebasing.py": "e7442a73d052cb079220a85892aebd99e39511ba5bd519ca713b3eeedca61114",
+    "v130_compensated_lens_operator.py": "5f0e62ae17a6ce44aee3236ee6c451d6bb1aed71addc190789f1e674c8440d9b",
+    "v130_fixed_reference_terms.py": "ea2e012d68c7c6d3bff05847ad92a85fd011c992378e96ff1a2c6d89237b5294",
+    "v130_lens_tensor_response.py": "5b98e539ce8a461ebde08af00350590b35ee7bc8bad18adae3ba1947f0ed2b56"
+  },
+  "bound_ancestor_cores": {
+    "V114": "7d0d02963c11e0d4d30849df657388c418884b2e4034450576fec3dae4c0432d",
+    "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+    "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+    "V120": "07c02e476e216e8b42bf1f7dbb69a050f4675734b3bf5f6612cb9a5c9c24c427",
+    "V122": "165cee3d66789cc9d2cf608474c4dcc334072f6b9a3fc09da719b69c2d536bc9",
+    "V123": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+    "V125": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0",
+    "V126": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386",
+    "V129": "cf0b85d5881d753dec91897cb1081647075be10087006da62548cecc17871a11"
+  },
+  "core_sha256": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "marked_fixed_sections": {
+    "derived_for_prescribed_six_dimensional_action": false,
+    "distinct_sector_patterns_on_lens": 4,
+    "domain": "Closed smooth spin five-manifolds with determinant L and marked flat C4 plane admitting a flat C8 root; c=c1(L), x=2m in differential cohomology.",
+    "fourth_root_obstruction": {
+      "AHSS_order_upper_bound": 32,
+      "bordism_relation": "[RP3, holonomy 4] = 4 [L(8,1), holonomy 1] in spin bordism of BC8",
+      "brown_parity_reason": "For alpha the mod-two part of a C8 character, alpha^2=Sq^1(alpha)=0 since it lifts to C4. ABK(PD alpha) mod two pairs w1^2 on that surface, hence equals the integral of alpha^3. On RP3 with holonomy 4 the mod-two part vanishes identically.",
+      "candidate_c_m_squared_RP3_trivial_and_sign_root_turns": [
+        "0",
+        "1/2"
+      ],
+      "candidate_c_m_squared_turns_L8": "1/8",
+      "eta_turns_L8_RP3_bounding_spins": [
+        "1/16",
+        "1/4"
+      ],
+      "faithfulness_argument": "Eta of sixteen lens multiples distinguishes sixteen residues. Adding S1 times odd-spin T2 leaves eta fixed and changes ABK by four. These 32 pairs attain the AHSS upper bound. Four times the lens therefore equals the RP3 sign-root witness in spin bordism.",
+      "fourth_power_turns_L8": "1/2",
+      "joint_eta_ABK_image_sizes_for_even_lens_ABK": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "proof": "Cross the bordism relation with the unit determinant sphere. On RP3 the sign and trivial roots square to the same trivial plane, and the trivial-root background bounds since Omega_3^Spin(pt)=0. A root-independent bordism character has fourth power +1 on the primitive lens. B has value -1 there. This rules out dividing B by four on these data. An additional field or a change of the prescribed orbifold action requires its own comparison.",
+      "root_independent_fourth_root_of_B_on_spin_lifted_family": false,
+      "spin_bordism_group_under_test": "Omega_3^Spin(BC8)"
+    },
+    "generator": "B = integral_Y c x^2, where x is the flat differential Chern class of the raw marked plane N0",
+    "kernel_levels_on_lens": [
+      "000",
+      "111"
+    ],
+    "levels_reproducing_V129_retained_lens_option": [
+      "011",
+      "100"
+    ],
+    "marked_unit_defect": "Place B at z00 when its packet is active. On the test lens this gives precisely the retained V129 sector signs. The coefficient is new action data. B vanishes at t=0 and cancels from comparisons with fixed (c,t), and it contributes no local curvature polynomial.",
+    "ordinary_integral_cup_subgroup": {
+      "A_B_turns_L8_times_S2": [
+        "0",
+        "1/2"
+      ],
+      "A_B_turns_S1_times_two_S2": [
+        "1/2",
+        "0"
+      ],
+      "S1_test": "Primitive raw quarter-turn along S1; determinant c=sum of the two sphere generators.",
+      "basis": [
+        "A = integral_Y c^2 x",
+        "B = integral_Y c x^2"
+      ],
+      "group": "Z2 x Z2",
+      "proof": "Among degree-six integral monomials containing x, x^3=8m^3=0 and 2 c x^2=8 c m^2=0. Twice A is one half the mod-two number integral r2(t) r2(c)^2. By Cartan and Sq^1 r2(c)=0 this is Sq^2(r2(t) r2(c)), which pairs to zero by the spin Wu formula. Two independent witnesses give the stated orders.",
+      "scope": "Integral cup monomials in c and x on the stated family. Other classes and spin eta operations can supply additional characters."
+    },
+    "pushforward": {
+      "coarse_pullback_turns_at_z00": "0",
+      "marked_Borel": "For a torus fibration over Y x BC4, an independently installed unit equivariant Thom term has p_! j_! = 1. Pulling the base result to Y gives B. The vertical inertia contributes its own generator to the full Borel normal line.",
+      "marked_coarse": "An oriented unit Thom push along the physical z00 section, using the marked plane on its base, evaluates B once.",
+      "uniformizing_normal_degree_at_z00": 4,
+      "weighted_orbifold_WCS_identified": false
+    },
+    "references": [
+      "https://arxiv.org/abs/math/0211216",
+      "https://arxiv.org/abs/1406.7329",
+      "https://arxiv.org/abs/1812.11959"
+    ],
+    "sector_order": [
+      "A0_T0",
+      "A0_T1",
+      "A1_T0",
+      "A1_T1"
+    ],
+    "site_levels_to_sector_turns_on_lens": {
+      "000": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "001": [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "010": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "011": [
+        "0",
+        "0",
+        "1/2",
+        "1/2"
+      ],
+      "100": [
+        "0",
+        "0",
+        "1/2",
+        "1/2"
+      ],
+      "101": [
+        "0",
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "110": [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "111": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "site_order": [
+      "z00",
+      "z11",
+      "z10"
+    ]
+  },
+  "parent_core_sha256": "cf0b85d5881d753dec91897cb1081647075be10087006da62548cecc17871a11",
+  "projected_fermions": {
+    "all_round_lenses_with_primitive_C8_transport": "On round L(8m;1) for every positive integer m, pull the deck and the horizontal characters back from C8. A fermion has charge q=2mR with R=r(a+t)+2p_line(p+alpha*t). The disk formula gives q^2/(16m)=m R^2/4 modulo one, whose weighted sum is zero. The other spin lift adds q/2+m to this quadratic exponent, an integer. Thus the common unit-flux exponent is -28((8m)^2+2)/(192m) modulo one. The primitive geometric plane has character 2m, so its self-linking is m/2. The V129 reference alternatives still differ at the two alpha=1 sectors for odd m and agree for even m, independently of this common fermion phase.",
+    "conditional_historical_z00_wall": {
+      "additional_index": -62,
+      "conditional_L8_turns_mod_one": "11/16",
+      "conditional_total_index": -34,
+      "conditional_zero_deck_reduced_eta": "187/16",
+      "interpretation": "Use V89's three-family z00 placement, V90's corrected D,Dbar pair and trivial net geometric component isotropies, and V114's zero R tags for these ten field types. For W=Ew+Ec of degree one, the local spinor has grades 0,2,4 of W twisted by det(W)^(-1/2); a field of external charge q contributes its rank times q/2. The half twists occur only in their globally integral combination. A surviving zero-R row with only C2 transport has lens charge 0 or 4 and the real eta changes by an integer. The entry assumes all these local fields survive each spatial sector on the ordinary action. The full global local representation and its projection are additional data. For a neutral-tag addition of arbitrary index K the original pure-fermion unit phase condition is K=-28 modulo 32; cancellation of the linear index itself requires K=-28. A tensor or fixed-stratum term can change the phase.",
+      "other_unit_indices": {
+        "D": 16,
+        "Dbar": -6,
+        "S8": 0,
+        "SB": 0,
+        "SX": 0,
+        "X": 4,
+        "Xbar": -4
+      },
+      "source_cores": {
+        "V89": "afece33b67225eb97b4813a643914fe979a744cea5d233e4886c80be59fbf3e7",
+        "V90": "ec095daa641345934d285a56a1916bf701352ee5cb113018296487ade36b966f"
+      },
+      "three_family_index": -72,
+      "unit_indices_per_family": {
+        "1": -2,
+        "10": -16,
+        "5bar": -6
+      }
+    },
+    "massive_KK_and_sphere_reduction": "On the isometric product cover the vertical Dirac operator Dv and its grading commute with all deck and orbifold transport (Dv anticommutes with its grading). At every positive |Dv| eigenvalue mu, Dv/mu identifies the two graded horizontal coefficient bundles, intertwining transport and the horizontal connection. Each horizontal eigenvalue d gives the block [[d,mu],[mu,-d]] with eigenvalues +/-sqrt(d^2+mu^2). The equivariant eta heat trace therefore cancels on all nonzero levels before continuation, at every positive radius. Rotation and fixed-point projection preserve this equality. Nonzero sphere modes likewise pair. The lens kernel vanishes so each sphere index multiplies the real reduced lens eta exactly.",
+    "round_character": "In the positive linking orientation, the real reduced Dirac eta for the bounding disk spin on round L(m;1) with even m is -(m^2+2)/(24m)+dist(q,mZ)^2/(2m). The spherical equivariant sum has weights (-1)^j cos(2 pi j q/m) csc^2(pi j/m) divided by 4m. The identity term vanishes and the flat twists have zero kernel by positive scalar curvature. Tensoring by character m/2 exchanges the spin structures.",
+    "round_lens8_reduced_eta_by_charge": [
+      "-11/32",
+      "-9/32",
+      "-3/32",
+      "7/32",
+      "21/32",
+      "7/32",
+      "-3/32",
+      "-9/32"
+    ],
+    "scope": "This is the absolute round free complex-Dirac subtotal for the stated kernel, P_A and active V123 packets. The centralizer adjoint and Abelian singlet have zero sphere index. The unit-flux probe is off shell for a nowhere-zero L2^2 Higgs. The result leaves other localized fields, the interacting tensor/WCS and absolute fixed-stratum action, and general curved families unresolved. The common phase provides no choice of the two V129 reference normalizations.",
+    "sectors": {
+      "A0_T0": {
+        "R_square_index_mod4": 0,
+        "all_64_transports_turns_mod_one": "3/8",
+        "primitive_deck_reduced_eta": "-77/8",
+        "primitive_deck_reduced_eta_by_block": {
+          "H267": "-83/16",
+          "P_A": "-9/32",
+          "active_packets": "0",
+          "other_charged_smooth": "-133/32"
+        },
+        "primitive_minus_zero_turns_real": "0",
+        "sphere_index_sum": 28,
+        "zero_deck_reduced_eta": "-77/8",
+        "zero_deck_reduced_eta_by_block": {
+          "H267": "-99/16",
+          "P_A": "-33/32",
+          "active_packets": "0",
+          "other_charged_smooth": "-77/32"
+        }
+      },
+      "A0_T1": {
+        "R_square_index_mod4": 0,
+        "all_64_transports_turns_mod_one": "3/8",
+        "primitive_deck_reduced_eta": "-77/8",
+        "primitive_deck_reduced_eta_by_block": {
+          "H267": "0",
+          "P_A": "-9/32",
+          "active_packets": "-83/16",
+          "other_charged_smooth": "-133/32"
+        },
+        "primitive_minus_zero_turns_real": "0",
+        "sphere_index_sum": 28,
+        "zero_deck_reduced_eta": "-77/8",
+        "zero_deck_reduced_eta_by_block": {
+          "H267": "0",
+          "P_A": "-33/32",
+          "active_packets": "-99/16",
+          "other_charged_smooth": "-77/32"
+        }
+      },
+      "A1_T0": {
+        "R_square_index_mod4": 0,
+        "all_64_transports_turns_mod_one": "3/8",
+        "primitive_deck_reduced_eta": "35/8",
+        "primitive_deck_reduced_eta_by_block": {
+          "H267": "0",
+          "P_A": "-9/32",
+          "active_packets": "141/16",
+          "other_charged_smooth": "-133/32"
+        },
+        "primitive_minus_zero_turns_real": "14",
+        "sphere_index_sum": 28,
+        "zero_deck_reduced_eta": "-77/8",
+        "zero_deck_reduced_eta_by_block": {
+          "H267": "0",
+          "P_A": "-33/32",
+          "active_packets": "-99/16",
+          "other_charged_smooth": "-77/32"
+        }
+      },
+      "A1_T1": {
+        "R_square_index_mod4": 0,
+        "all_64_transports_turns_mod_one": "3/8",
+        "primitive_deck_reduced_eta": "35/8",
+        "primitive_deck_reduced_eta_by_block": {
+          "H267": "-21/16",
+          "P_A": "-9/32",
+          "active_packets": "81/8",
+          "other_charged_smooth": "-133/32"
+        },
+        "primitive_minus_zero_turns_real": "14",
+        "sphere_index_sum": 28,
+        "zero_deck_reduced_eta": "-77/8",
+        "zero_deck_reduced_eta_by_block": {
+          "H267": "11/16",
+          "P_A": "-33/32",
+          "active_packets": "-55/8",
+          "other_charged_smooth": "-77/32"
+        }
+      }
+    },
+    "spherical_character_source": "https://www.math.uni-potsdam.de/fileadmin/user_upload/Prof-Geometrie/Dokumente/Publikationen/determinante.pdf",
+    "transport_and_flux": "The sphere bundles are E_w=F+1, E_c=1^3, L2=F, K=1, with deg F=1. The lens character is 2r(a+t)+4p_line(p+alpha*t) mod 8. We exhaust four deck powers, four D_R holonomies, two physical parity holonomies and both lens spin structures. The summed sphere index is 28. All lens charges are even, so modulo one the shift from the neutral bounding-spin value is (a+t)^2 times the summed k*r^2/4. Changing lens spin adds integers on these characters. Replacing F by a line of any integral degree n scales every sphere index and gives exponent 3n/8 modulo one."
+  },
+  "quotient_atlas_comparison": {
+    "descent_criterion": "Any ratio natural under these isomorphisms and equal to one on all split presentations must equal one on each isomorphic presentation. The raw c N^2 ratio violates this on both alpha=1 sectors, including a=-t and p=alpha*t where the target tags vanish. This argument also applies to arbitrary fixed-point ratios with the same split normalization.",
+    "domain": "Quotient equipped with total equivariant bundles, with a removable compensated C8 deck on this flat family. Keeping the chosen smooth covering atlas or independent bare horizontal labels as physical structure changes the category. Additional tensor or defect structure must itself be transported before applying the criterion to that theory.",
+    "geometric_isomorphism": "On the common universal cover use F_b(v,i,j)=(v,i+bj,j). The rotation exponent i+t j is the same for target deck t-b. Thus F_b preserves the semidirect multiplication, translations, the vertical generator and its physical fixed strata. The inverse is F_-b. The base deck and metric are unchanged.",
+    "ordinary_cup_classification": {
+      "coefficient_order_aa_at_tt": [
+        4,
+        2,
+        2
+      ],
+      "distinct_marked_characters_on_three_probes": 16,
+      "generator": "c(R+N)^2, of order four; fixing its split response to one on all split backgrounds kills the entire descended subgroup of this ansatz.",
+      "primitive_split_L4_turns_for_generator": "1/4",
+      "proof": "4R=0 and N=2M with 8M=0 imply 4R^2=2RN=2N^2=0. On L4 and L8 times a unit-flux sphere, the three pairs of lens charges (1,0), (0,2), (2,2) separate all sixteen choices. The difference from the split value is c[(at-2aa)RN+(tt-aa)N^2].",
+      "rebasing_invariant_levels_aa_at_tt": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "sectors": {
+      "A0_T0": {
+        "V129_uncompensated_input_rebased_t_a_p": [
+          0,
+          1,
+          0
+        ],
+        "active_sites": [],
+        "alpha": 0,
+        "raw_Q_turns": "0",
+        "raw_t_a_p": [
+          1,
+          3,
+          0
+        ],
+        "split_Q_turns": "0",
+        "split_t_a_p": [
+          0,
+          0,
+          0
+        ],
+        "sum_Q_levels": 0,
+        "tau": 0
+      },
+      "A0_T1": {
+        "V129_uncompensated_input_rebased_t_a_p": [
+          0,
+          1,
+          0
+        ],
+        "active_sites": [
+          "z11",
+          "z10"
+        ],
+        "alpha": 0,
+        "raw_Q_turns": "0",
+        "raw_t_a_p": [
+          1,
+          3,
+          0
+        ],
+        "split_Q_turns": "0",
+        "split_t_a_p": [
+          0,
+          0,
+          0
+        ],
+        "sum_Q_levels": -44,
+        "tau": 1
+      },
+      "A1_T0": {
+        "V129_uncompensated_input_rebased_t_a_p": [
+          0,
+          1,
+          1
+        ],
+        "active_sites": [
+          "z00",
+          "z11"
+        ],
+        "alpha": 1,
+        "raw_Q_turns": "1/2",
+        "raw_t_a_p": [
+          1,
+          3,
+          1
+        ],
+        "split_Q_turns": "0",
+        "split_t_a_p": [
+          0,
+          0,
+          0
+        ],
+        "sum_Q_levels": -55,
+        "tau": 0
+      },
+      "A1_T1": {
+        "V129_uncompensated_input_rebased_t_a_p": [
+          0,
+          1,
+          1
+        ],
+        "active_sites": [
+          "z00",
+          "z10"
+        ],
+        "alpha": 1,
+        "raw_Q_turns": "1/2",
+        "raw_t_a_p": [
+          1,
+          3,
+          1
+        ],
+        "split_Q_turns": "0",
+        "split_t_a_p": [
+          0,
+          0,
+          0
+        ],
+        "sum_Q_levels": -37,
+        "tau": 1
+      }
+    },
+    "total_bundle_isomorphism": "The commuting deck B_R=A D_R and vertical A P^alpha give horizontal tags (a+b,p+alpha*b) in the new presentation. The equality holds on the common cover before projection and includes the two translation signs P^tau. For the lifted rotation coordinate mod eight the same shear uses a C8 lift of b and fixes the vertical central element 4. This compares the specified lifts transported by that map."
+  },
+  "schema": "susy_v130_lens_tensor_and_atlas_v1",
+  "smooth_tensor": {
+    "base_pairings_for_all_even_characteristics_mod_one": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "conclusion": "Projection formula pairs the basic Y1 with the flat order-two 4m, so the ordinary even-U factor is +1 for each decoration. An absolute equivariant integration prescription on T\u00b2/C4, including its stabilizer contributions, is still required. A smooth-cover unit phase has multiple fourth roots.",
+    "domain": "Smooth pre-orbifold torus family X=S\u00b2 x ((S\u00b3 x T\u00b2)/C8) over Y=L\u00b3(8;1) x S\u00b2, product metric, frozen flat translations, B_R quarter turn and the V129 sphere bundle. The diagonal C8 acts freely.",
+    "fiber_integrated_d_square": "4m",
+    "fiber_integrated_sources_in_units_of_4m": [
+      0,
+      1
+    ],
+    "first_source_even": "The first source is basic as a differential character: both gauge coefficients kill all d terms. Its integral class on Y is even: TY is the spin product tangent of a 3-manifold and S\u00b2, and the normal contributes 2c1(m)\u00b2. Thus q1 has even characteristic and both gauge coefficients are even. Differential divisibility of Y1 is unnecessary.",
+    "flat_lines": "The fixed origin splits pi1(X)=Z\u00b2 semidirect C8. Its abelianization is C8 x C2. Write m for the primitive base lens line and d for the sign on both translations with trivial deck value. Each flat line differs from a pulled-back line by 0 or d; 2d=0 as a differential character.",
+    "gauge_translation_signs": [
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "integral_tadpole": {
+      "consequence": "If an equivariant source has the standard smooth pullback on the quarter-turn atlas, a global source-free integral trivialization would restrict to one there and is obstructed. An extra source which vanishes on forgetting equivariance cannot remove this obstruction. Off-shell evaluation of the ordinary anomaly response is still defined. No compensating microscopic source or class on the full quotient is constructed.",
+      "derivation": "Integration commutes with the integral characteristic map. The Bockstein of 4m is 4u\u22600 in H\u00b2(L\u00b3(8);Z)=Z8 since u=c1(m) is primitive. Therefore the second integral source on the smooth seven-manifold is itself nonzero.",
+      "gauge_and_refinement_freedom": "Any additional basic line in E or K contributes only basic or basic*d terms to a source. A d shift in K is killed by the factors of two in ell and h'. Any flat tensor refinement with unchanged integral characteristic likewise preserves the integral obstruction.",
+      "pi_push_cY_lens_Z8": [
+        0,
+        4
+      ],
+      "representative_for_required_projection": "For the origin section j, J2=j_!(4u) realizes the required projected torsion charge since pi_!j_! is the identity. Its dual is an oriented base three-cycle S\u00b2 times a lens one-cycle of class four placed at the origin. Matching this projection is necessary; the kernel of pi_! and physical string realization remain to check.",
+      "required_pi_push_magnetic_current_lens_Z8": [
+        0,
+        4
+      ],
+      "split_comparison": "With identity torus monodromy the family is Y x T\u00b2. The translation sign on T\u00b2 lifts to a real character, so its c1 and its differential self-cup are zero. Horizontal basic deck twists leave the fibre pushforward zero. These are two smooth-atlas pushforwards, not an invariant of a choice of unmarked presentation.",
+      "split_t0_atlas_pi_push_cY_lens_Z8": [
+        0,
+        0
+      ]
+    },
+    "linking_derivation": "Restrict to the torus mapping three-manifold above the lens generator. Its torsion is C2 by the coinvariant calculation. The flat sign is nontrivial on that generator, so its integral Bockstein is the nonzero torsion class. Its differential self-cup is the linking self-pairing. Positive and negative orientation give the same half turn. This determines the flat pushforward on Y, whose H1 is C8.",
+    "mapping_torus": {
+      "first_translation_order": 2,
+      "linking_turns": "1/2",
+      "monodromy_minus_identity": [
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "swept_integral_cycle": [
+        -1,
+        -1
+      ],
+      "translation_coinvariant_order": 2
+    },
+    "ordinary_action": "exp(2\u03c0i integral_X Y1 Y2), with Yi=q1(TX)-bi ell+tau_i h'\u00b2",
+    "ordinary_smooth_turns_by_sector": {
+      "A0_T0": "0",
+      "A0_T1": "0",
+      "A1_T0": "0",
+      "A1_T1": "0"
+    },
+    "pointed_family_source_free_theorem": {
+      "differential_cup_proof": "With N=2M in differential cohomology, N\u00b2=M*(2N). Since M is flat, its product with 2N is the flat character associated to flat(M) cup c1(2N). Thus c1(2N)=0 implies N\u00b2=0 as a differential character even if 2N has nonzero holonomy. It follows that h*N\u00b2 vanishes for every differential determinant h, also after restriction to any fixed-point covering stratum. The V129 ordinary-Q reference choices agree throughout this subclass. The argument does not fix other fixed-stratum phases.",
+      "domain": "Pullbacks of the flat pointed square-torus family with structure group C4 acting by J, frozen translation Wilson lines (two weak planes even, three color planes odd), the ordinary inherited U sources, and horizontal gauge bundles. Use compatible split tangent connections, spin lifts where required, and no extra vertical tensor-source characteristic. The Q statement assumes a flat C8 lift M of the normal line N=2M.",
+      "magnetic_condition": "Any allowed source current J with c(Y)+J=0 must satisfy pi_!J2=-c1(2N). Vanishing of this projected magnetic charge forces c1(2N)=0. This is necessary for a source-free trivialization; other components may still obstruct it.",
+      "unit_flux_lens_checks": [
+        {
+          "Q_turns": "1/2",
+          "lens_order": 8,
+          "pi_push_second_source_lens_coefficient": 4,
+          "root_C8_weight": 1
+        },
+        {
+          "Q_turns": "0",
+          "lens_order": 8,
+          "pi_push_second_source_lens_coefficient": 0,
+          "root_C8_weight": 2
+        },
+        {
+          "Q_turns": "0",
+          "lens_order": 16,
+          "pi_push_second_source_lens_coefficient": 8,
+          "root_C8_weight": 1
+        },
+        {
+          "Q_turns": "1/2",
+          "lens_order": 24,
+          "pi_push_second_source_lens_coefficient": 12,
+          "root_C8_weight": 1
+        }
+      ],
+      "universal_fibre_integral": "pi_!(d\u00b2) is flat by fibre integration of curvature and natural under pullback. The invariant sign on both translations with trivial J lift descends on the universal flat pointed family. Its pushforward is a character of C4. Restricting to the circle with monodromy J gives the computed half turn, which fixes that character uniquely as 2N. Hence pi_!Y2=2N. The same d\u00b2 coefficient applies for nonsplit horizontal gauge bundles by c2(E_c tensor d)=c2(E_c)+2c1(E_c)d+3d\u00b2."
+    },
+    "references": [
+      "https://arxiv.org/abs/1808.01334",
+      "https://arxiv.org/abs/math/0211216"
+    ],
+    "source_projection": "Locally product tangent and normal connections pull back from TY and the flat normal plane with root m. q1(TX) pulls back. Changing a spin lift by a sign does not change q1 (on Spin(2), 2(m+d)\u00b2=2m\u00b2). In each gauge plane the flat translation part is 0 or d. In ell only -c2(E) contributes to d\u00b2 mod two. Its coefficient is minus choose(3,2). Basic*d terms push to zero by the fibre degree of d. Purely basic degree-four characters also push to zero by the projection formula.",
+    "spin_c_source": "For the five complex planes E and the reduced line K, put s=c1(E), k=c1(K), h'=s+2k. The canonical integral Spin-c half is ell=-c2(E)-2sk-2k\u00b2; this follows on the free universal split torus, before evaluating torsion."
+  },
+  "source_charge_comparison": {
+    "checks": {
+      "primitive_root_and_charge_source_turns": "1/2",
+      "second_root_same_plane_and_current_turns": "1/2"
+    },
+    "coarse_levels_from_normal_line_alone_in_primitive_lens_units": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "coarse_z00_correction_levels_in_primitive_lens_units": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "coarse_z00_with_M_matches_projection": true,
+    "effective_source_response": "At level k, pair k*pi^*(flat(M) cup c1(L)) with the cycle Poincare dual to J2. By the projection formula this cancels k times the raw Q exponent on closed backgrounds satisfying the projected Bianchi identity. Root independence holds for the net balancing current. This constructs an effective coupling for a specified source, with no microscopic string action or boundary extension assumed.",
+    "relative_exponent_with_current": "-<flat(M) cup c1(L) cup pi_!J2,[Y]> if char(Y2)+J2=0. Flat(M) has degree one, both integral factors have degree two. A root shift of order two pairs trivially with the multiple of four pi_!J2.",
+    "required_charge_in_lens_Z8": 4,
+    "scope": "At the origin, a coarse supported integral Thom class restricts with normal degree four. A coefficient y made from c1(N) alone is even and gives zero; c1(M) is a possible odd coefficient. This only constructs the required fibre-integrated class. Different choices can have different residual classes in the kernel of the pushforward and different defect actions.",
+    "unit_smooth_origin_with_2N_matches_projection": true
+  },
+  "terminal_decision": {
+    "absolute_equivariant_tensor_and_source_action_derived": false,
+    "additional_raw_marked_fixed_section_term_exists": true,
+    "closed_gates": [],
+    "raw_extra_Q_descends_with_unit_split_ratio_under_the_specified_shears": false,
+    "smooth_even_U_factor_on_primitive_lens": "+1",
+    "source_free_primitive_lens": false,
+    "two_reference_options_agree_on_the_frozen_source_free_pullback_family": true
+  },
+  "version": "V130"
+}

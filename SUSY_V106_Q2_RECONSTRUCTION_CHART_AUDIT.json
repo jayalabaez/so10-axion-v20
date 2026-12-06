@@ -1,0 +1,359 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "9d06a1c3751f4d52df371a6f9b8c6443f6a4990e308c91145dd6b07d5896b277",
+    "test_sha256": "d65db7cbd8d05788da937eb92990434064be12cc0bf6c9ef63fd01297c5706a5",
+    "test_v106_q2_reconstruction_chart_audit.py": "193aac9164f4c0cb9318f4787cd8a8c31d07ec61c847e1fc571e678aa016eabe",
+    "v106_q2_reconstruction_chart_audit.py": "93e7d54dd9bfa6d706b64596b1a8449ad1e98255ee2dfe459938ddd3691981d9"
+  },
+  "core_sha256": "86725919141794239e1d8bf96bda76897ecb25a09baba325dee1668644b530dc",
+  "cross_sector_scope_checks": {
+    "V105_C43_witnesses_recovered": true,
+    "chart4_confined_by_four_nonzero_h_resultants": true,
+    "ell4_genuine_linear_on_all_of_Q2": true,
+    "identical_original_member_and_rank_torsion_frontier": true,
+    "no_gate_or_physical_parent_accepted": true,
+    "zero_slope_confined_by_fixed_19x19_p_resultant": true
+  },
+  "gate_ledger": {
+    "G1": "OPEN: no complete same-action microscopic parent or physical target geometry; the neutral independent-normal extension and a restricted parity cancellation ansatz now have exact obstructions.",
+    "G2": "OPEN: actual normal-covariant tensors/representations and a nonlinear QK/F/D supersymmetric vacuum remain missing; restricted component lines and a flat-normal mass patch are not that construction.",
+    "G3": "OPEN: the saved quotient, projectors and cover-lift obstruction are preserved; no admissible new global diagonal structure is supplied.",
+    "G4": "OPEN: the ordinary 6D Spin x P bare character is 9 mod 16, not cancelled by tested even-U degree-4 source refinements; full flavor/normal and relative inflow remain unconstructed.",
+    "G5": "OPEN: the restricted RP7 parity scout has not been promoted to the full physical normal-split Gammahat background category, global anomaly trivialization, gluing or regulator.",
+    "G6": "OPEN: no complete same-action mass/soft spectrum, threshold calculation or numerical unification solution is supplied.",
+    "G7": "OPEN: the reduced 4D parity test passes, but quantum status of the full compactification, Higgs-zero matching, actual odd masses, abundance and proton suppression remain unresolved.",
+    "G8": "OPEN: on Q2, ell_4 is genuinely linear in h because its leading coefficient is a unit times t^9 M^2. The zero-slope chart therefore has a unique h and is confined by a nonzero 19x19 p-resultant (witnesses 1,80,6,52 mod101), not excluded. Regular chart 4 is confined to the common zeros of four nonzero h-resultants, recovering the V105 values 81,14,16 for C43. Charts 3,2,1,0, Q1, target37/148 tails and exact rank remain unsolved."
+  },
+  "input_core_hashes": {
+    "v105_master": "fb349158ceae8970bf288921159b793de7a63f290f74499ca9e3c7e1a2e18c8d",
+    "v105_route": "75d6be819200079760202dd9cd4dadf13cb0978717edf677149caa00eb8aa045"
+  },
+  "next_required_action": {
+    "id": "F107_REMAINING_Q2_CHARTS_ZERO_SLOPE_TAILS_Q1_AND_COVARIANT_ACTION_REPAIR",
+    "parallel": "The full physics obligation remains unchanged: construct actual globally normal-covariant tensors or a lifted diagonal structure, then a same-action QK/F/D vacuum, full Gammahat anomaly/inflow and Higgs-zero matching. Solve the height37/148 global tails with primitivity and complete the soft spectrum, unification and cosmology. A formal tensor line or inverse eta character is not a constructed physical repair.",
+    "primary": "Impose the remaining zero-slope conditions ell_2=ell_1=ell_0=0 and mu_3=...=mu_0=0 on the confined (t,p) locus, or compute a fixed-degree resultant chain for the four chart-4 projection polynomials, or open regular charts 3,2,1,0 or Q1 by the same method. Retain t=0 and M=0 as already-excluded Q2 boundaries; a nonconstant t-resultant does not exclude its own roots. No isolated modular no-point search or equation count certifies emptiness."
+  },
+  "parent_obligation": "F106_Q2_RECONSTRUCTION_CHARTS_Q1_TARGETS_AND_COVARIANT_ACTION_REPAIR",
+  "primary_sources": [
+    {
+      "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+      "use": "Chapter4 gives the Sylvester resultant. V106 uses an explicit 19x19 determinant in p for two h-free zero-slope cores of fixed degrees 7 and 12, and explicit h-resultants for the four chart-4 cross-conditions, not a modular affine no-point search."
+    },
+    {
+      "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+      "use": "The V105 ring conversion and sparse monomial ordering are reused unchanged. V106 only extracts h-coefficients and clears already-nonzero t,M powers."
+    },
+    {
+      "url": "https://arxiv.org/pdf/0907.0298",
+      "use": "The inherited elliptic-surface height and globally integral degree framework is retained. This step confines two Q2 reconstruction charts and does not change rank, height targets, or physical gates."
+    }
+  ],
+  "q2_reconstruction_charts": {
+    "bound_reduced_equations_sha256": "3308656f2e58a70ef1f5609687751ff2d4cfd9625c4a9b456a3e60a54e121be2",
+    "bound_v105_helper_core": "feac12b210706c2d64b1a7a280f38b13412d45128864be4d31070557b185806c",
+    "core_sha256": "51435df94ec7c961c5945bf90491bb017046d902d1d74bff48d36aa2a4803745",
+    "ell4_genuine_linear_on_Q2": {
+      "a4_never_zero_on_Q2": true,
+      "a4_sparse_sha256": "ecaf44e6bc001b09a8180222b669276fd14d850ec9c123deea699f3ed6de27e6",
+      "removed_t_M_powers": [
+        9,
+        2
+      ],
+      "statement": "a4 = 4353564672 * t^9 * M^2",
+      "unit": 4353564672,
+      "verified_exactly": true
+    },
+    "input_core_hashes": {
+      "v105_master": "fb349158ceae8970bf288921159b793de7a63f290f74499ca9e3c7e1a2e18c8d",
+      "v105_route": "75d6be819200079760202dd9cd4dadf13cb0978717edf677149caa00eb8aa045"
+    },
+    "linear_resultant_identities": {
+      "checked_abstract_identity_residuals": [
+        "0",
+        "0"
+      ],
+      "linear_linear": "Res_h(a h+b, c h+d)=a d-c b",
+      "linear_quadratic": "Res_h(a h+b, c h^2+d h+e)=a^2 e-a b d+b^2 c"
+    },
+    "preserved_frontier": {
+      "all_cubic_polynomial_x_sections_excluded": true,
+      "all_rational_sections_excluded": false,
+      "closed_gates": [],
+      "doubled_charge_conditional_section_height_S_F": [
+        37,
+        192
+      ],
+      "exact_original_rank_computed": false,
+      "nonzero_original_section_constructed": false,
+      "original_MW_torsion_order": 1,
+      "original_coefficient_member_changed": false,
+      "original_free_rank_lower_bound": 0,
+      "original_free_rank_upper_bound": 11,
+      "same_action_parent_accepted": false,
+      "target_height_or_primitive_generator_constructed": false,
+      "unit_charge_conditional_section_height_S_F": [
+        148,
+        768
+      ]
+    },
+    "primary_sources": [
+      {
+        "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+        "use": "Chapter4 gives the Sylvester resultant. V106 uses an explicit 19x19 determinant in p for two h-free zero-slope cores of fixed degrees 7 and 12, and explicit h-resultants for the four chart-4 cross-conditions, not a modular affine no-point search."
+      },
+      {
+        "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+        "use": "The V105 ring conversion and sparse monomial ordering are reused unchanged. V106 only extracts h-coefficients and clears already-nonzero t,M powers."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0907.0298",
+        "use": "The inherited elliptic-surface height and globally integral degree framework is retained. This step confines two Q2 reconstruction charts and does not change rank, height targets, or physical gates."
+      }
+    ],
+    "regular_chart_4": {
+      "chart_excluded": false,
+      "chart_solved": false,
+      "confined_to_common_zeros_of_four_projection_polynomials": true,
+      "cores": [
+        {
+          "core_sparse_sha256": "d2fd50ffbf8ee4b536b0e05ce48026172c227d97d47c6dd61431ebff5af07b02",
+          "h_degree": 4,
+          "id": "R4",
+          "p_degree": 15,
+          "removed_t_M_powers": [
+            6,
+            2
+          ],
+          "t_degree": 30,
+          "term_count": 1815
+        },
+        {
+          "core_sparse_sha256": "85bb04f0305d42be31ae981b4c52215ed4f49a9703a4b3b8e75d1673da9a87be",
+          "h_degree": 3,
+          "id": "C43",
+          "p_degree": 12,
+          "removed_t_M_powers": [
+            3,
+            2
+          ],
+          "t_degree": 24,
+          "term_count": 930
+        },
+        {
+          "core_sparse_sha256": "610d2390c8e90c64b85f36a1ec8b00caa8b99da2cb7c1a4a99c106e44edfd9a7",
+          "h_degree": 4,
+          "id": "C42",
+          "p_degree": 15,
+          "removed_t_M_powers": [
+            3,
+            2
+          ],
+          "t_degree": 30,
+          "term_count": 1824
+        },
+        {
+          "core_sparse_sha256": "58ae15ef706989d2678b7518bfbf6f73a7c24606f89da7914860892530ad95c2",
+          "h_degree": 4,
+          "id": "C41",
+          "p_degree": 16,
+          "removed_t_M_powers": [
+            3,
+            2
+          ],
+          "t_degree": 31,
+          "term_count": 2329
+        },
+        {
+          "core_sparse_sha256": "fe9347b0274ae2704d79671be2a25ceb29b5d18e0f20983d6ad7628c8a988276",
+          "h_degree": 4,
+          "id": "C40",
+          "p_degree": 18,
+          "removed_t_M_powers": [
+            3,
+            2
+          ],
+          "t_degree": 36,
+          "term_count": 4385
+        }
+      ],
+      "four_h_resultants_are_nonzero_polynomials": true,
+      "necessary_equations": [
+        "R4=0",
+        "C43=0",
+        "C42=0",
+        "C41=0",
+        "C40=0"
+      ],
+      "pivot": "ell_4 != 0",
+      "proof": "The M-cleared cores of R4 and C4j, j=3,2,1,0, retain universal h-degrees 4,3,4,4,4 at the three X=1 witnesses with M nonzero. Each pairwise h-resultant with R4 is a nonzero specialized fixed Sylvester determinant, so each is a nonzero polynomial in t,p. Chart 4 therefore lies in their common zero locus. That locus is not proved empty, and charts 3,2,1,0 remain untouched.",
+      "q_reconstruction": "q=-mu_4/ell_4",
+      "witnesses": [
+        {
+          "C40_Res_h_mod101": 9,
+          "C40_h_degree": 4,
+          "C41_Res_h_mod101": 56,
+          "C41_h_degree": 4,
+          "C42_Res_h_mod101": 25,
+          "C42_h_degree": 4,
+          "C43_Res_h_mod101": 81,
+          "C43_h_degree": 3,
+          "M_mod101": 64,
+          "R4_h_degree": 4,
+          "p": 1,
+          "t": 2
+        },
+        {
+          "C40_Res_h_mod101": 49,
+          "C40_h_degree": 4,
+          "C41_Res_h_mod101": 89,
+          "C41_h_degree": 4,
+          "C42_Res_h_mod101": 24,
+          "C42_h_degree": 4,
+          "C43_Res_h_mod101": 14,
+          "C43_h_degree": 3,
+          "M_mod101": 58,
+          "R4_h_degree": 4,
+          "p": 1,
+          "t": 3
+        },
+        {
+          "C40_Res_h_mod101": 48,
+          "C40_h_degree": 4,
+          "C41_Res_h_mod101": 74,
+          "C41_h_degree": 4,
+          "C42_Res_h_mod101": 3,
+          "C42_h_degree": 4,
+          "C43_Res_h_mod101": 16,
+          "C43_h_degree": 3,
+          "M_mod101": 80,
+          "R4_h_degree": 4,
+          "p": 3,
+          "t": 2
+        }
+      ]
+    },
+    "schema": "v106_q2_reconstruction_charts_v1",
+    "status": "Q2_ELL4_GENUINE_LINEAR__ZERO_SLOPE_AND_CHART4_CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+    "terminal_decision": {
+      "Q1_or_target_systems_solved": false,
+      "Q2_excluded": false,
+      "Q2_solved": false,
+      "actual_nonzero_original_section_constructed": false,
+      "bounded_F106_reconstruction_chart_step_completed": true,
+      "closed_gates": [],
+      "covariant_action_repair_constructed": false,
+      "original_exact_MW_rank_computed": false,
+      "same_action_microscopic_parent_accepted": false,
+      "theory_complete": false
+    },
+    "untouched_charts": {
+      "Q1_advanced": false,
+      "height_37_148_target_systems_solved": false,
+      "regular_charts_3_2_1_0_solved_or_excluded": false
+    },
+    "zero_slope_chart": {
+      "a4_equals_zero_degeneracy_empty_on_Q2": true,
+      "all_ell_and_mu_must_vanish": true,
+      "cores": {
+        "Res_h_ell4_ell3": {
+          "core_sparse_sha256": "e20c41c1ccf06af83d55b0d55906f7f07d741513861c039370b0cbe0907020e5",
+          "h_degree": 0,
+          "p_degree": 7,
+          "removed_t_M_powers": [
+            12,
+            2
+          ],
+          "t_degree": 14,
+          "term_count": 94
+        },
+        "Res_h_ell4_mu4": {
+          "core_sparse_sha256": "e6a3f0fb19271c1b0542cb73dcf68b212549cd2b43b2707a8d74f1b63bbaec35",
+          "h_degree": 0,
+          "p_degree": 12,
+          "removed_t_M_powers": [
+            18,
+            2
+          ],
+          "t_degree": 24,
+          "term_count": 582
+        },
+        "p_resultant_witnesses": [
+          {
+            "fixed_Sylvester_determinant_mod101": 1,
+            "fixed_Sylvester_size": 19,
+            "p_degrees": [
+              7,
+              12
+            ],
+            "t": 2
+          },
+          {
+            "fixed_Sylvester_determinant_mod101": 80,
+            "fixed_Sylvester_size": 19,
+            "p_degrees": [
+              7,
+              12
+            ],
+            "t": 3
+          },
+          {
+            "fixed_Sylvester_determinant_mod101": 6,
+            "fixed_Sylvester_size": 19,
+            "p_degrees": [
+              7,
+              12
+            ],
+            "t": 5
+          },
+          {
+            "fixed_Sylvester_determinant_mod101": 52,
+            "fixed_Sylvester_size": 19,
+            "p_degrees": [
+              7,
+              12
+            ],
+            "t": 7
+          }
+        ]
+      },
+      "ell4_zero_fixes_a_unique_h_on_Q2": true,
+      "fixed_Sylvester_size": 19,
+      "fixed_p_degrees": [
+        7,
+        12
+      ],
+      "necessary_after_unique_h": [
+        "Res_h(ell_4,ell_3)=0",
+        "Res_h(ell_4,mu_4)=0"
+      ],
+      "p_resultant_is_nonzero_polynomial_in_t": true,
+      "proof": "On Q2, t and M are nonzero, so a4=unit*t^9*M^2 never vanishes and ell_4 is a genuine linear polynomial in h. The zero-slope chart therefore determines a unique h from ell_4=0. Vanishing of ell_3 and mu_4 is then equivalent to two h-free polynomial conditions. Those cores have universal p-degrees 7 and 12, attained at t=2,3,5,7. Their explicitly assembled 19x19 Sylvester determinants are 1,80,6,52 modulo 101, hence the determinant polynomial in t is not identically zero. Distinct nonzero values show it is not a constant; they do not exclude its own roots. Remaining ell_2,ell_1,ell_0 and mu_3,...,mu_0 are not imposed here.",
+      "remaining_ell2_ell1_ell0_and_mu3_through_mu0_imposed": false,
+      "t_resultant_is_constant_or_monomial_in_t": false,
+      "witnesses_mod101": [
+        1,
+        80,
+        6,
+        52
+      ],
+      "zero_slope_confined_to_proper_subvariety": true,
+      "zero_slope_excluded": false
+    }
+  },
+  "schema": "susy_v106_q2_reconstruction_chart_route_v1",
+  "scope": "Separate SUSY/C8 branch. Canonical V21 physical evidence, frozen historical files and all open gates are preserved. Correctness is not inferred from canonical hashes or self-consistent snapshots.",
+  "status": "V106_Q2_ELL4_LINEAR__ZERO_SLOPE_AND_CHART4_CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+  "terminal_decision": {
+    "Q1_or_target_systems_solved": false,
+    "Q2_excluded": false,
+    "Q2_solved": false,
+    "actual_nonzero_original_section_constructed": false,
+    "bounded_F106_reconstruction_chart_step_completed": true,
+    "closed_gates": [],
+    "covariant_action_repair_constructed": false,
+    "original_exact_MW_rank_computed": false,
+    "same_action_microscopic_parent_accepted": false,
+    "theory_complete": false
+  },
+  "version": "V106"
+}

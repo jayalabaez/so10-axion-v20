@@ -1,0 +1,545 @@
+{
+  "artifact_hashes": {
+    "susy_v127_tensor_and_wall_mass_audit.py": "b4a22f5ea27e5cb173718b778937de633ace45d8bba9a6c1c8793cbdbe175200",
+    "test_susy_v127_tensor_and_wall_mass_audit.py": "32d927e3724a68d4ae66508cc42ed0df8c621268da1925e0a93ea161f35e5ba8",
+    "v127_wall_sources.py": "c8f4be5aef3804e30b1e459ad5e2910a54b0e23989c40ea0978fbb8f80251665"
+  },
+  "bilinear_mass_obstruction": {
+    "V123_odd_blocks": {
+      "z00": {
+        "mass_determinant_degree": -4,
+        "odd_block_c1_degree_on_sphere": 2
+      },
+      "z10": {
+        "mass_determinant_degree": -4,
+        "odd_block_c1_degree_on_sphere": 2
+      },
+      "z11": {
+        "mass_determinant_degree": -4,
+        "odd_block_c1_degree_on_sphere": 2
+      }
+    },
+    "all_charge_residues": [
+      {
+        "K_mod4": 0,
+        "mass_determinant_degree_mod8": 0,
+        "turns_mod_one": "0"
+      },
+      {
+        "K_mod4": 1,
+        "mass_determinant_degree_mod8": 6,
+        "turns_mod_one": "1/4"
+      },
+      {
+        "K_mod4": 2,
+        "mass_determinant_degree_mod8": 4,
+        "turns_mod_one": "1/2"
+      },
+      {
+        "K_mod4": 3,
+        "mass_determinant_degree_mod8": 2,
+        "turns_mod_one": "3/4"
+      }
+    ],
+    "category": "finite complex 4d Weyl blocks; scalar bilinear masses even under the comparison sign; arbitrary integer weights and mixing within each sign block",
+    "everywhere_nonsingular_mass_and_probe_minus_sign_compatible": false,
+    "mass_determinant_bundle": "(det E_odd^*)^2",
+    "test": "RP\u00b3 x S\u00b2; other finite twists trivial; unit determinant flux on S\u00b2",
+    "turns_per_unit_of_odd_block_first_chern_number": "1/4"
+  },
+  "bound_ancestor_cores": {
+    "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+    "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+    "V123": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+    "V125": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0",
+    "V126": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386"
+  },
+  "composite_mass_divisor": {
+    "Euler_factor": "L^-1 - L",
+    "V_determinant_weight": -2,
+    "comparison_eta_identity": "xi_Y(change) = -xi_Zs((Lambda-1) V) mod 1",
+    "divisor_eta_in_turns": "-1/2",
+    "dynamical_defect_spectrum_derived": false,
+    "mass_line_degree": -2,
+    "normal_spin_root": "L^-1",
+    "pushed_relative_exponent_mod_one": "1/2",
+    "sphere_simple_zero_orientations": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ]
+  },
+  "core_sha256": "7754e94f2dd8a0c10a34edc5cc4886c5dda814f0cc7b33efdd3299e1091855ed",
+  "free_massive_amplitude": {
+    "analytic_upper_bound_on_whole_pair_ratio": "tanh(beta |m|/2)^8 < 1",
+    "background": "flat T\u00b3 x S\u00b9; temporal antiperiodic spin; trivial L,rho,p_eff; constant nonzero mass",
+    "cube_cutoff": 3,
+    "log_fermion_ratio": "-4 sum_n log coth(beta E_n/2)",
+    "log_two_chiral_multiplets_ratio": "-8 sum_n log coth(beta E_n/2)",
+    "omitted_absolute_log_ratio_upper_bound_estimate": "7.5329e-08",
+    "scope": "free Gaussian pair at fixed spectators; equal supersymmetric scalar masses for the whole-pair ratio",
+    "target_invertible_phase_on_this_wall": 1,
+    "unit_benchmark_sides_beta_mass": [
+      1,
+      1,
+      1
+    ],
+    "whole_pair_ratio_truncated": "0.001713448265"
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "ordinary_tensor_comparison": {
+    "all_ordered_source_characteristic_shifts": [
+      {
+        "left": [
+          0,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          1
+        ]
+      },
+      {
+        "left": [
+          0,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          1,
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": [
+          0,
+          1
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          1
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          1
+        ]
+      },
+      {
+        "left": [
+          0,
+          1
+        ],
+        "phase": -1,
+        "right": [
+          1,
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          1
+        ],
+        "phase": -1,
+        "right": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          0
+        ],
+        "phase": -1,
+        "right": [
+          0,
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          0
+        ],
+        "phase": 1,
+        "right": [
+          1,
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          0
+        ],
+        "phase": -1,
+        "right": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          1
+        ],
+        "phase": 1,
+        "right": [
+          0,
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          1
+        ],
+        "phase": -1,
+        "right": [
+          0,
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          1
+        ],
+        "phase": -1,
+        "right": [
+          1,
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          1
+        ],
+        "phase": 1,
+        "right": [
+          1,
+          1
+        ]
+      }
+    ],
+    "candidate_flat_source_shifts": [
+      "d h m",
+      "d t m"
+    ],
+    "domain": "ordinary oriented coarse product X=Y x S\u00b2 with unit point Thom class t; marked sectors",
+    "frozen_connected_sources": [
+      "-2*ell - 60*h**2 + lambda",
+      "ell - 18*h**2 + lambda"
+    ],
+    "linking_matrix_in_turns": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "0"
+      ]
+    ],
+    "negative_phases": 6,
+    "orbifold_tensor_action_derived": false,
+    "original_integral_characteristic_classes": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "probe": "RP\u00b3 x S\u00b2_h x S\u00b2_t; primitive b on RP\u00b3, unit h,t; E_w=L+1, E_c=1\u00b3",
+    "pulled_back_flat_Thom_shift_coefficient_mod2": 0,
+    "relative_exponent_mod_one": "d/2 integral_Y lambda (H r2(pi_!Y2) + r2(j*Y1) + H lambda^2)",
+    "sectors_unit_flux": {
+      "A0_T0": 1,
+      "A0_T1": -1,
+      "A1_T0": -1,
+      "A1_T1": 1
+    },
+    "supported_coarse_Thom_pullback_degree": 4,
+    "symbols": "m is the flat differential sign line, u=beta_2(lambda); H=r2(h); d is z11 activation",
+    "torsion_basis": [
+      "u h",
+      "u t"
+    ]
+  },
+  "parent_core_sha256": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386",
+  "schema": "susy_v127_tensor_and_wall_mass_v1",
+  "tagged_wall_pair": {
+    "active_packets": {
+      "A0_T0": [],
+      "A0_T1": [
+        "z10",
+        "z11"
+      ],
+      "A1_T0": [
+        "z00",
+        "z11"
+      ],
+      "A1_T1": [
+        "z00",
+        "z10"
+      ]
+    },
+    "determinant_exponents_of_coefficient": [
+      -4,
+      2
+    ],
+    "domain": "V123 conditional independent-spin packets, flat marked normal geometry",
+    "mass_coefficient": "Phi_- B0 / M_* on z11",
+    "pairs": {
+      "z00": {
+        "Euler_coefficient_L_exponent": 0,
+        "probe_exponents_at_both_common_signs": [
+          "1/2",
+          "1/2"
+        ],
+        "weights_k_r_p": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ]
+      },
+      "z10": {
+        "Euler_coefficient_L_exponent": 0,
+        "probe_exponents_at_both_common_signs": [
+          "1/2",
+          "1/2"
+        ],
+        "weights_k_r_p": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ]
+      },
+      "z11": {
+        "Euler_coefficient_L_exponent": -2,
+        "probe_exponents_at_both_common_signs": [
+          "1/2",
+          "1/2"
+        ],
+        "weights_k_r_p": [
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "selective_comparison_sign_derived_from_original_lift": false,
+    "site_assignments": [
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 0,
+          "A1_T0": 0,
+          "A1_T1": 0
+        },
+        "twisted_sites": []
+      },
+      {
+        "matches": true,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 1,
+          "A1_T0": 1,
+          "A1_T1": 0
+        },
+        "twisted_sites": [
+          "z11"
+        ]
+      },
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 1,
+          "A1_T0": 0,
+          "A1_T1": 1
+        },
+        "twisted_sites": [
+          "z10"
+        ]
+      },
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 0,
+          "A1_T0": 1,
+          "A1_T1": 1
+        },
+        "twisted_sites": [
+          "z10",
+          "z11"
+        ]
+      },
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 0,
+          "A1_T0": 1,
+          "A1_T1": 1
+        },
+        "twisted_sites": [
+          "z00"
+        ]
+      },
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 1,
+          "A1_T0": 0,
+          "A1_T1": 1
+        },
+        "twisted_sites": [
+          "z00",
+          "z11"
+        ]
+      },
+      {
+        "matches": true,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 1,
+          "A1_T0": 1,
+          "A1_T1": 0
+        },
+        "twisted_sites": [
+          "z00",
+          "z10"
+        ]
+      },
+      {
+        "matches": false,
+        "sector_bits": {
+          "A0_T0": 0,
+          "A0_T1": 0,
+          "A1_T0": 0,
+          "A1_T1": 0
+        },
+        "twisted_sites": [
+          "z00",
+          "z10",
+          "z11"
+        ]
+      }
+    ],
+    "site_order": [
+      "z00",
+      "z10",
+      "z11"
+    ],
+    "solutions": [
+      [
+        "z11"
+      ],
+      [
+        "z00",
+        "z10"
+      ]
+    ],
+    "target_bits": {
+      "A0_T0": 0,
+      "A0_T1": 1,
+      "A1_T0": 1,
+      "A1_T1": 0
+    },
+    "unit_vortex_winding_of_coefficient": -1
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "coarse_tensor_source_with_changed_characteristics_supplies_sign_on_basic_products": true,
+    "free_massive_wall_pair_alone_preserves_amplitude": false,
+    "original_action_or_full_orbifold_regulator_established": false,
+    "same_characteristics_flat_shift_of_original_U_cup_can_supply_probe_sign": false,
+    "selective_wall_pair_has_correct_relative_closed_eta": true,
+    "uniformly_invertible_sign_preserving_Weyl_bilinear_suffices_on_unit_flux_probe": false
+  },
+  "version": "V127"
+}

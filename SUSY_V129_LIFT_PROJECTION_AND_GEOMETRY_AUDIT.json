@@ -1,0 +1,1103 @@
+{
+  "artifact_hashes": {
+    "susy_v129_lift_projection_and_geometry_audit.py": "b273c1d35a2687fe4d694465db97c88856f780fb74767634a75e66db65b05463",
+    "test_susy_v129_lift_projection_and_geometry_audit.py": "cc6b259c1a679e2665a0b0bed84c061e108d1c5f3cd6fa6d71c3d649873e7f58",
+    "test_v129_determinant_root_charge.py": "05607cf45e1572af5de8b363ddb066187df94a0d7d1fb55495217924ffac616b",
+    "test_v129_geometric_normal_reference.py": "c81d4a8ad9d98b021c63af08cb0bb5a0f8830606d0d22e1754c39f32d86d5b15",
+    "test_v129_higgsed_gauge_sign.py": "d056588985c74f3c78acf4cfaa5f11a01c36b6475099f93cece33388355d775e",
+    "test_v129_quantized_normal_repair.py": "912c028be4e6a1d54b208061af6f1a38392aef3cb6ed0b9adb83f75297869bd5",
+    "test_v129_relative_sign_projection.py": "eb7f1475d7f22d762823e617f135f14c7c66afbfece661b2d6fa0b6b2ecc7326",
+    "v129_determinant_root_charge.py": "0d77c7a256bfafc61ca6dd32539039db820f9c3f62c8d797b948ca6e0360801d",
+    "v129_geometric_normal_reference.py": "708ad44bac520e473d8bce16992804e982e14483e789bdd0a36cc115e2559b3c",
+    "v129_higgsed_gauge_sign.py": "8562b215c2ff6dc4d3ed312a0d56e8f2ad82c825d336d2147ab8b72cc61c6013",
+    "v129_quantized_normal_repair.py": "8aa4e2b821cecdf7035a6bc99bb9e9fd2db3e69ffef6b4e4c0bbd99f091562d6",
+    "v129_relative_sign_projection.py": "d22719ade393d2d2134453cfeb2663557dbdfb3b4dbad8669c7387f38b041714"
+  },
+  "bound_ancestor_cores": {
+    "V122": "165cee3d66789cc9d2cf608474c4dcc334072f6b9a3fc09da719b69c2d536bc9",
+    "V123": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+    "V124": "971e183a6c7f932c0f5f74562e9f49bb485fc811481093d5138ee7703d3c5757",
+    "V126": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386",
+    "V127": "7754e94f2dd8a0c10a34edc5cc4886c5dda814f0cc7b33efdd3299e1091855ed",
+    "V128": "ebf895aaf6fa7f9f0da634ce6400e89f3c941a3019feae6e053a8a4a0ce68517"
+  },
+  "combined_spin_refinement": {
+    "absolute_phase_with_flat_reference": "Give the same normal plane a chosen flat reference connection N0. Put alpha=i(nabla_N-nabla_N0)/(4 pi), with d alpha=u-u0 for the normalized half-plane curvature forms. Subtract from the absolute P+C phase the transgression alpha [a c(u+u0)+b(u\u00b2+u u0+u0\u00b2)]. Its derivative is C(u)-C(u0). The resulting closed effective model has curvature P+C(u0)=P on families where the specified reference is flat. The remaining reference phase is specified by the genuine spin-c refinement and can carry torsion. Holding both connections and the same combined structure fixed avoids a choice of any half-normal line. On general curved-normal families without such reference the corrected local polynomial is P+C, leaving C as a local difference from the inherited matter cancellation. This construction does not produce an original-action derivation or an extension to all orbifold stabilizers.",
+    "ansatz": "On an ordinary spin presentation use m=c1(M)=x/2 and add a c m\u00b2 + b m\u00b3 to the frozen ordinary inverse P, c=c1(L), x=c1(N).",
+    "comparison": "A flat sign delta has order two as a differential character. The change of a c m\u00b2 under m -> m+delta is a c delta\u00b2. Its closed exponent is (a/2) integral H lambda\u00b3. The even b normal cubes have no variation. The forced a parities at z00,z11,z10 are 1,0,1. The old g(L,lambda) comparison therefore cancels site by site. At fixed tangent spin the remaining g(M,lambda) terms vanish for a rebased sign-only M, since the coefficients are real sign lines. At arbitrary M this change can change the spin-c structure. On the V123 order-eight disk M primitive, lambda=M^4, the mixed generator is one half. A simultaneous spin and M shift describes the same spin-c structure and cancels identically, also on that disk.",
+    "domain": "smooth combined Spin(T plus N) = Spin-c(T) with determinant N, independent gauge line L",
+    "lifted_equivalence_and_torsion": "On independent spin backgrounds with ordinary lines L,M the old APS inverse times the displayed differential cup and the pulled-back combined refinement have equal index density. Their flat ratio is trivial: in degree five of spin bordism of BU(1)^2 the sole entry is H4 with mod-two coefficients. Its outgoing d2, dual to Sq\u00b2 of each degree-two variable, removes both square directions. The incoming d2 from integral H6 removes the cross term since Sq\u00b2(c m)=c\u00b2m+c m\u00b2. The relative phases thus agree on all closed such backgrounds.",
+    "normal_reference_lens8_times_sphere": {
+      "Q_reference_turns_by_site": {
+        "z00": "0",
+        "z10": "1/2",
+        "z11": "1/2"
+      },
+      "geometry": "Use L\u00b3(8;1) x S\u00b2 with the lens spin structure induced by its Euler-eight line disk, unit determinant flux on S\u00b2, and the positive linking convention 1/8. A primitive flat smooth root M0 squares to an order-four plane N0. The flat Q=c x\u00b2 evaluation is 2\u00b2/8=1/2. The reference is raw smooth-cover quarter-turn data.",
+      "projected_fermion_method": "Use the particular V122/V123 compensated deck generator B_R=A D_R, with t=M0\u00b2, a=p=0. The rebased effective tag exponent on the lens is q=2r+4 alpha p_line. Subtract zero effective finite holonomy at the same projected spectrum, determinant, metric and spin. A line of determinant weight k has sphere index k. The reduced lens eta minus its neutral value is q\u00b2/16 by the spin disk index with relative self-intersection 1/8. This diagnostic differs from subtracting the same-geometry effective reference (t,alpha*r2(t)) used for the inherited normalized finite variation.",
+      "scope": "The calculation uses the specified projected H267 and active V123 fields with trivial extra horizontal spin/R factor. It does not include every field, a six-dimensional tensor response, or a gluing law identifying unmarked orbifolds. An optional normal-reference term is not fixed by this subset of fermions.",
+      "sectors": {
+        "A0_T0": {
+          "H267_plus_active_packets_turns": "0",
+          "H267_turns": "0",
+          "active_packet_turns_by_site": {},
+          "option_retaining_Q_reference_turns": "0",
+          "option_subtracting_entire_reference_turns": "0"
+        },
+        "A0_T1": {
+          "H267_plus_active_packets_turns": "0",
+          "H267_turns": "0",
+          "active_packet_turns_by_site": {
+            "z10": "1/2",
+            "z11": "1/2"
+          },
+          "option_retaining_Q_reference_turns": "0",
+          "option_subtracting_entire_reference_turns": "0"
+        },
+        "A1_T0": {
+          "H267_plus_active_packets_turns": "0",
+          "H267_turns": "0",
+          "active_packet_turns_by_site": {
+            "z00": "1/2",
+            "z11": "1/2"
+          },
+          "option_retaining_Q_reference_turns": "1/2",
+          "option_subtracting_entire_reference_turns": "0"
+        },
+        "A1_T1": {
+          "H267_plus_active_packets_turns": "0",
+          "H267_turns": "0",
+          "active_packet_turns_by_site": {
+            "z00": "1/2",
+            "z10": "1/2"
+          },
+          "option_retaining_Q_reference_turns": "1/2",
+          "option_subtracting_entire_reference_turns": "0"
+        }
+      }
+    },
+    "normalization_retaining_ordinary_Q": "Subtract at N0 all the genuine index factors A,B,I of the corrected absolute response, retaining its integer ordinary Q=c x\u00b2 factor. Comparing the two index connections on a cylinder gives the original geometric transgression of P times the exponentiated ordinary Q term at N0, with coefficient from the chosen integral basis. This expression is independent of the spin-c presentation even on a non-spin tangent bundle admitting the stated combined structure. It fixes a different absolute torsion value from subtracting the entire reference; both choices have the same local curvature on flat-reference families. The retained term can be shifted by an ordinary integer normal-plane cup. The microscopic theory has not selected the coefficient.",
+    "optional_reference_spin_c_subtraction": "On a family with a flat reference N0, further subtract i_s times the reduced reference spin-c Dirac eta with trivial gauge twist. Here i_s is the integer coefficient of I in the corrected basis. Its local six-form J(x0/2) is zero because x0=0 as a curvature form. On independent spin presentations with a root M0 at the reference connection, a change of M0 by Lambda at fixed tangent changes that eta by g(M0,lambda): the pure eta of the real virtual sign Lambda-1 vanishes. The mixed eta g(M,lambda) agrees with g(M0,lambda) since the roots differ only in connection and its virtual flat factor has zero Chern-character form. The integers i_s reduce modulo four to the remaining g(M,lambda) coefficients. Thus the modified model is invariant even under a fixed-tangent sign change on these lifted tests, including the primitive order-eight disk. Simultaneous tangent/root changes also preserve the reference operator as the spin-c structure is unchanged. This is an added flat normalization chosen here. Absolute torsion phases independent of that comparison, and variation on general non-spin backgrounds with no separate spin presentation, are not determined by this test.",
+    "quantization": "The two spin-c CP\u00b2 x S\u00b2 periods constrain (a,b) modulo four. Their solution is sufficient since P+C is an integer combination of the V126 indices A,B,I and the ordinary integral cup Q. These give an absolute exponentiated eta/cup response on closed manifolds carrying the combined spin-c data without a separately specified equivariant square root. The chosen cup corrections sum to zero in the formal all-three-strata combination. Only the activated strata enter a physical sector.",
+    "references": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/math/0211216"
+    ],
+    "sectors": {
+      "A0_T0": {
+        "C8_disk_L_trivial_M_primitive_lambda_M4_fixed_tangent_turns": "0",
+        "C8_disk_after_additional_flat_reference_spin_c_subtraction": "0",
+        "C8_disk_same_combined_Spin_c_turns": "0",
+        "corrected_integral_A_Q_B_I": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          0
+        ]
+      },
+      "A0_T1": {
+        "C8_disk_L_trivial_M_primitive_lambda_M4_fixed_tangent_turns": "0",
+        "C8_disk_after_additional_flat_reference_spin_c_subtraction": "0",
+        "C8_disk_same_combined_Spin_c_turns": "0",
+        "corrected_integral_A_Q_B_I": [
+          108,
+          -44,
+          9,
+          26
+        ],
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          2
+        ]
+      },
+      "A1_T0": {
+        "C8_disk_L_trivial_M_primitive_lambda_M4_fixed_tangent_turns": "1/2",
+        "C8_disk_after_additional_flat_reference_spin_c_subtraction": "0",
+        "C8_disk_same_combined_Spin_c_turns": "0",
+        "corrected_integral_A_Q_B_I": [
+          33,
+          -55,
+          -12,
+          -3
+        ],
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          1
+        ]
+      },
+      "A1_T1": {
+        "C8_disk_L_trivial_M_primitive_lambda_M4_fixed_tangent_turns": "1/2",
+        "C8_disk_after_additional_flat_reference_spin_c_subtraction": "0",
+        "C8_disk_same_combined_Spin_c_turns": "0",
+        "corrected_integral_A_Q_B_I": [
+          -3,
+          -37,
+          -11,
+          -13
+        ],
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          3
+        ]
+      }
+    },
+    "sites": {
+      "z00": {
+        "after_reference_spin_c_subtraction_at_fixed_tangent": [
+          0,
+          0
+        ],
+        "chosen_coefficients": [
+          -1,
+          2
+        ],
+        "coefficient_of_alpha_in_new_cup_transgression": "-c*u - c*u0 + 2*u**2 + 2*u*u0 + 2*u0**2",
+        "corrected_Spin_c_basis_A_Q_B_I": [
+          -39,
+          -24,
+          -16,
+          -21
+        ],
+        "corrected_density": "-39*c**2*x/2 - 24*c*x**2 + 7*p1*x/16 - 135*x**3/16",
+        "new_periods_on_two_V126_witnesses": [
+          "-24",
+          "-48"
+        ],
+        "reference_spin_c_eta_copies_to_subtract": -21,
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          3
+        ],
+        "residual_gL_gM_for_two_presentations_of_same_Spin_c": [
+          0,
+          0
+        ],
+        "unique_coefficients_mod4": [
+          3,
+          2
+        ]
+      },
+      "z10": {
+        "after_reference_spin_c_subtraction_at_fixed_tangent": [
+          0,
+          0
+        ],
+        "chosen_coefficients": [
+          1,
+          0
+        ],
+        "coefficient_of_alpha_in_new_cup_transgression": "c*u + c*u0",
+        "corrected_Spin_c_basis_A_Q_B_I": [
+          36,
+          -13,
+          5,
+          8
+        ],
+        "corrected_density": "18*c**2*x - 13*c*x**2 - p1*x/6 + 8*x**3/3",
+        "new_periods_on_two_V126_witnesses": [
+          "-13",
+          "15"
+        ],
+        "reference_spin_c_eta_copies_to_subtract": 8,
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          0
+        ],
+        "residual_gL_gM_for_two_presentations_of_same_Spin_c": [
+          0,
+          0
+        ],
+        "unique_coefficients_mod4": [
+          1,
+          0
+        ]
+      },
+      "z11": {
+        "after_reference_spin_c_subtraction_at_fixed_tangent": [
+          0,
+          0
+        ],
+        "chosen_coefficients": [
+          0,
+          -2
+        ],
+        "coefficient_of_alpha_in_new_cup_transgression": "-2*u**2 - 2*u*u0 - 2*u0**2",
+        "corrected_Spin_c_basis_A_Q_B_I": [
+          72,
+          -31,
+          4,
+          18
+        ],
+        "corrected_density": "36*c**2*x - 31*c*x**2 - 3*p1*x/8 + 19*x**3/8",
+        "new_periods_on_two_V126_witnesses": [
+          "-31",
+          "12"
+        ],
+        "reference_spin_c_eta_copies_to_subtract": 18,
+        "residual_gL_gM_at_fixed_tangent_spin": [
+          0,
+          2
+        ],
+        "residual_gL_gM_for_two_presentations_of_same_Spin_c": [
+          0,
+          0
+        ],
+        "unique_coefficients_mod4": [
+          0,
+          2
+        ]
+      }
+    }
+  },
+  "core_sha256": "cf0b85d5881d753dec91897cb1081647075be10087006da62548cecc17871a11",
+  "existing_root_or_charge_retune": {
+    "actual_packets": {
+      "z00": {
+        "actual_cover_moments": [
+          20,
+          464
+        ],
+        "actual_physical_moments": [
+          10,
+          58
+        ],
+        "fixed_cubic_mod8": 0,
+        "full_packet_new_cubic_mod8_with_arbitrary_even_spectators": 4,
+        "tagged_pair_at_j_one": {
+          "induced_CP3_period_in_unit_h_mod_one": "1/4",
+          "induced_cubic_level_in_r": 2,
+          "new_cover_weights": [
+            3,
+            1
+          ],
+          "new_linear_cubic": [
+            4,
+            28
+          ],
+          "old_and_new_finite_coordinates": [
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "old_cover_weights": [
+            2,
+            2
+          ],
+          "old_linear_cubic": [
+            4,
+            16
+          ],
+          "physical_determinant_weights": [
+            "3/2",
+            "1/2"
+          ],
+          "required_inverse_level_in_r": -2,
+          "root_kernel_acts_nontrivially": true,
+          "shift": 1
+        }
+      },
+      "z10": {
+        "actual_cover_moments": [
+          20,
+          464
+        ],
+        "actual_physical_moments": [
+          10,
+          58
+        ],
+        "fixed_cubic_mod8": 0,
+        "full_packet_new_cubic_mod8_with_arbitrary_even_spectators": 4,
+        "tagged_pair_at_j_one": {
+          "induced_CP3_period_in_unit_h_mod_one": "1/4",
+          "induced_cubic_level_in_r": 2,
+          "new_cover_weights": [
+            3,
+            1
+          ],
+          "new_linear_cubic": [
+            4,
+            28
+          ],
+          "old_and_new_finite_coordinates": [
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "old_cover_weights": [
+            2,
+            2
+          ],
+          "old_linear_cubic": [
+            4,
+            16
+          ],
+          "physical_determinant_weights": [
+            "3/2",
+            "1/2"
+          ],
+          "required_inverse_level_in_r": -2,
+          "root_kernel_acts_nontrivially": true,
+          "shift": 1
+        }
+      },
+      "z11": {
+        "actual_cover_moments": [
+          16,
+          400
+        ],
+        "actual_physical_moments": [
+          8,
+          50
+        ],
+        "fixed_cubic_mod8": 0,
+        "full_packet_new_cubic_mod8_with_arbitrary_even_spectators": 4,
+        "tagged_pair_at_j_one": {
+          "induced_CP3_period_in_unit_h_mod_one": "1/4",
+          "induced_cubic_level_in_r": -14,
+          "new_cover_weights": [
+            -1,
+            5
+          ],
+          "new_linear_cubic": [
+            4,
+            124
+          ],
+          "old_and_new_finite_coordinates": [
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "old_cover_weights": [
+            -2,
+            6
+          ],
+          "old_linear_cubic": [
+            4,
+            208
+          ],
+          "physical_determinant_weights": [
+            "-1/2",
+            "5/2"
+          ],
+          "required_inverse_level_in_r": 14,
+          "root_kernel_acts_nontrivially": true,
+          "shift": 1
+        }
+      }
+    },
+    "bare_root_action_supplies_selective_sign_with_original_charges": false,
+    "category": "Ordinary common determinant line on the marked branch, other connected directions held at the V120 reference embedding. Its square root R maps by z -> z\u00b2. Original line of weight k pulls back to weight 2k, so the automorphism -1 acts trivially. A field of odd root charge changes the connected Lie algebra charge.",
+    "cover_inverse_restores_changed_pair_local_and_normalized_finite_anomalies_on_lifts": true,
+    "cube_residue_table": [
+      0,
+      1,
+      0,
+      3,
+      0,
+      5,
+      0,
+      7
+    ],
+    "integer_no_go": "The fixed Higgs coefficient has weight -4 on R. An odd pair admitting its cross mass has q1+q2=4. Each odd q obeys q\u00b3=q modulo 8, while every even cube vanishes modulo 8. The whole pair contributes cubic residue four on the cover. Arbitrarily retuned even spectators, signed multiplicities of even lines, and odd vectorlike additions cannot supply residue four. With a single such pair in either singly decorated sector, preserving the inherited local cubic by these retunes alone is impossible.",
+    "microscopic_equivariant_descent_or_gates_closed": false,
+    "odd_spectator_constraint": "Cancellation by additional kernel-odd matter requires its signed sum of root weights to be 4 modulo 8. This is its net sphere index at unit root flux. A separate ordinary sign-preserving mass purporting to gap that new chiral sector everywhere is obstructed there. Mixing it with the original odd fields changes the block tested in V128.",
+    "pure_cubic_descent_test": "With h=2r the induced density has physical coefficient j(j+2(k1-k2))/4. The pair differences at the three sites are 0 or -4, so every odd retune has fractional period 1/4 on spin CP\u00b3 with unit h and all auxiliary finite and normal data trivial. That determinant does not lift there. An independent ordinary spin response on all physical lines with this same curvature polynomial cannot realize the cover term.",
+    "quantized_cover_inverse": "At arbitrary odd j the cover shifts are +j,-j. All six normalized V122 coordinates are unchanged. The induced local density is 2j(j+2(k1-k2)) r\u00b3, where r=c1(R), and there is no linear mixed gravitational change. Its negative is an integral differential cup Chern-Simons theory on the root cover. Every term in (rhat+mhat)^3-rhat^3 contains the flat sign mhat of order two. The even level annihilates this difference as a differential character on closed products and general lifted backgrounds with an actual flat sign comparison. This establishes a candidate response on the cover; boundary transport still requires a line law.",
+    "sector_choices": [
+      {
+        "sectors": {
+          "A0_T0": {
+            "cubic_residue_mod8": 0,
+            "fixed_cubic_obstructed_by_mod8": false,
+            "selected_active_sites": []
+          },
+          "A0_T1": {
+            "cubic_residue_mod8": 4,
+            "fixed_cubic_obstructed_by_mod8": true,
+            "selected_active_sites": [
+              "z11"
+            ]
+          },
+          "A1_T0": {
+            "cubic_residue_mod8": 4,
+            "fixed_cubic_obstructed_by_mod8": true,
+            "selected_active_sites": [
+              "z11"
+            ]
+          },
+          "A1_T1": {
+            "cubic_residue_mod8": 0,
+            "fixed_cubic_obstructed_by_mod8": false,
+            "selected_active_sites": []
+          }
+        },
+        "selected_sites": [
+          "z11"
+        ]
+      },
+      {
+        "sectors": {
+          "A0_T0": {
+            "cubic_residue_mod8": 0,
+            "fixed_cubic_obstructed_by_mod8": false,
+            "selected_active_sites": []
+          },
+          "A0_T1": {
+            "cubic_residue_mod8": 4,
+            "fixed_cubic_obstructed_by_mod8": true,
+            "selected_active_sites": [
+              "z10"
+            ]
+          },
+          "A1_T0": {
+            "cubic_residue_mod8": 4,
+            "fixed_cubic_obstructed_by_mod8": true,
+            "selected_active_sites": [
+              "z00"
+            ]
+          },
+          "A1_T1": {
+            "cubic_residue_mod8": 0,
+            "fixed_cubic_obstructed_by_mod8": false,
+            "selected_active_sites": [
+              "z00",
+              "z10"
+            ]
+          }
+        },
+        "selected_sites": [
+          "z00",
+          "z10"
+        ]
+      }
+    ],
+    "spatial_Gauss_test": {
+      "finite_Fock_illustration": {
+        "oscillator_weights_in_two_spatial_sectors": [
+          [
+            "1/2",
+            "1/3"
+          ],
+          [
+            "1/4",
+            "1/5"
+          ]
+        ],
+        "spatial_comparison_by_reindexing": "133/60",
+        "spatial_comparison_with_literal_inflow": "77/60",
+        "zero_comparison": "133/60"
+      },
+      "literal_inflow_primitive": "On the four-wall including the V125 weight (-1)^integral ell lambda\u00b3 supplies the residual H lambda\u00b3 inflow. At lambda=b the factor is (-1)^t, since integral c b\u00b3=1. After reindexing the spatial root, integration over temporal holonomy selects the odd kernel-charge states. At lambda=0 it selects the even states. This is a change in the Gauss constraint with fixed physical parity.",
+      "massive_thermal_result": "With an ordinary even vacuum in each spatial sector, the isolated positive-mass vectorlike Dirac Fock trace with kernel involution inserted equals a positive vacuum weight times product_j(1-exp(-beta E_j)). The compact smooth spatial Dirac spectrum grows with finite heat trace; m>0 excludes a factor zero and the product converges to a strictly positive value. One-particle states also give strictly positive odd thermal weight. Thus sum_s Z_even,s > sum_s Z_odd,s > 0 at finite temperature. Free positive-mass odd scalars add factors (1+exp(-beta E_j))^-1 to the inserted trace and preserve its sign. This is a fixed-spectator thermal test; it presupposes the displayed vacuum phases and no other projection, invertible response, or inflow giving an additional charge.",
+      "root_reindex_only": "Assume compatible lines for the determinant amplitudes F(R) so the added comparison sign replaces F(R) by F(R+lambda). The V121 weight (-1)^integral ell K, with K=AC+p_eff\u00b3 fixed, changes by the common sign (-1)^integral lambda K when the roots are permuted by lambda. Its absolute four-wall compensator is the same sign. This gives an exact equality of weighted sums under those identifications and composes by additivity in lambda. It does not identify the residual anomaly on nonliftable physical backgrounds.",
+      "test_background": "RP\u00b3_space x S\u00b9_thermal, trivial determinant with fixed trivialization and constant mass, p_eff=0 and rho trivial, a singly decorated sector. The four roots are s b + t c for primitive spatial b and temporal c. The spatial comparison is lambda=b."
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "independent_relative_gauging": {
+    "closed_character": {
+      "Wu_relation": "H(b\u00b2lambda+b lambda\u00b2)=Sq\u00b9(H b lambda) for integral H mod 2; closed oriented integral is zero",
+      "activation_bits": {
+        "A0_T0": 0,
+        "A0_T1": 1,
+        "A1_T0": 1,
+        "A1_T1": 0
+      },
+      "checks_over_Wu_allowed_binary_coefficients": 32,
+      "chi": "chi(x)=(-1)^(d integral H x\u00b3)",
+      "combined_character_including_external_inverse": "1",
+      "definitions": "x=b+lambda, b an independently dynamical flat C2, p_eff fixed",
+      "ordinary_curvature_unchanged": true,
+      "pair_only_after_external_inverse": "chi(b)",
+      "reason": "For V=L^-2 rho sigma the physical pair is LV plus LV^-1. Its common sign twist has the V127 character for every ordinary complex V: conjugation gives (x-1)(L-L^-1)V in eta. On the L\u00b2 Higgs divisor the V-dependent excess is the mixed differential first-Chern cup, 1/2 integral_Z x r2(c1(V)), zero by the pushforward of the divisor 2h. The relative ordinary normal inverse has the same order-two character. All x twists are flat.",
+      "relative_inflow": "J(b,lambda)=I(x)/I(lambda), I the V124 relative ordinary normal inverse with I(0)=1",
+      "selected_pair_times_J_external_character": "chi(lambda)"
+    },
+    "even_flux_four_wall": {
+      "V121_unchanged_root_weights": [
+        2,
+        2
+      ],
+      "formula": "Keep all original V121 weights and p_eff. In a fixed marked sector use the normalized endpoint line to compare each full tagged determinant section A(x) to its reference line. Integrate A(b+lambda) over flat b with 1/|H^0(X;C2)|. Tensor the resulting sum with the original root sector wherever the latter decouples. Translation b->b+kappa identifies lambda and lambda+kappa pointwise on the groupoid; this does not assume equal individual A. Eight is only the even zero-oscillator subspace in the original spatial sector, with the Fock vacuum chosen even. The gauged theory also sums the spatially twisted sector.",
+      "four_holonomy_coefficients_inside_connected_groupoid_sum": {
+        "00": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "01": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "10": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "11": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      "free_zero_mode_trace_unprojected_then_with_temporal_sign": [
+        16,
+        0
+      ],
+      "sum_requires_both_spatial_holonomies": true,
+      "time_only_fixed_spatial_sector_zero_mode_even_states": 8
+    },
+    "normalized_endpoint": {
+      "argument": "The ratio line has zero curvature, even degree by equality of ordinary indices under the flat twist, unit closed holonomy and the tautological unit at x=0. The relative bordism group vanishes with L,V extended as ordinary lines. Transport from the reference over a spin five-bordism gives an even unit independent of the bordism by gluing. It pulls back to any physical rho and effective parity through V=L^-2 rho sigma. This identifies lines, including when an individual determinant section vanishes. Sections themselves are never divided.",
+      "bordism": {
+        "onto_2_2_minor": [
+          [
+            1
+          ]
+        ],
+        "onto_3_1_minor": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "reason": "Reduced integral homology of BC2 is in positive odd degrees; BU1\u00b2 has torsion-free even homology. The only remaining total-four groups on E2 are (3,1) and (2,2). The displayed d2 minors are dual to Sq\u00b2 on x\u00b3,xH,xv and x\u00b2. Integral probes are RP5 and RP1 times either CP\u00b2, and the last mod-two probe is RP4. These are homology cycles at the E2 page.",
+        "relative_integral_H4": "0",
+        "relative_spin_bordism_degree_four": "0",
+        "space_pair": "(BU1_L x BU1_V x BC2_x, BU1_L x BU1_V)"
+      },
+      "line": "I(x) tensor DF((x-1)(LV + LV^-1))"
+    },
+    "ordinary_root": {
+      "cubic_shift_in_L_units": "3 j (j-8)/2",
+      "obstruction": "An honest character of the connected circle R with R\u00b2=L has integral root power m. At fixed original continuous weights m=2k and the kernel is trivial. Opposite odd shifts j,-j are necessary to preserve the mass and charge both Weyls under the kernel. Their cubic shift is then half-integral; other unchanged or integrally retuned kernel-neutral fields cannot compensate it. The V121 root is shared across its strip. Extracting a flat sign from one root at fixed continuous charge requires a second reference root.",
+      "old_kernel_bits": [
+        0,
+        0
+      ],
+      "old_pullback_weights": [
+        -2,
+        6
+      ],
+      "retune_examples": {
+        "-1": {
+          "kernel_bits": [
+            1,
+            1
+          ],
+          "original_unit_cubic_shift": "27/2",
+          "root_weights": [
+            -3,
+            7
+          ]
+        },
+        "0": {
+          "kernel_bits": [
+            0,
+            0
+          ],
+          "original_unit_cubic_shift": "0",
+          "root_weights": [
+            -2,
+            6
+          ]
+        },
+        "1": {
+          "kernel_bits": [
+            1,
+            1
+          ],
+          "original_unit_cubic_shift": "-21/2",
+          "root_weights": [
+            -1,
+            5
+          ]
+        }
+      }
+    },
+    "primary_sources": [
+      "https://arxiv.org/abs/1905.05391",
+      "https://arxiv.org/abs/2209.07471",
+      "https://arxiv.org/abs/hep-th/9405012"
+    ],
+    "scope": "An effective finite-gauge construction on closed four-walls and spin five-bordisms of the fixed marked branch. The independent gauge field and its relative coupling J are new data. Without J there is a dynamical gauge anomaly on odd-flux closed tests. The absolute gauged amplitude includes the magnitudes and phases of the full determinants and can differ from the ungauged theory. The microscopic bulk origin, absence of a deconfined extra gauge sector, equivariant gluing across changes of stabilizer and any induced absolute dynamics remain unproved."
+  },
+  "normal_connection_geometry": {
+    "category": "smooth marked oriented elliptic torus families with named fibrewise holomorphic quarter-turn, fixed origin and individual order-four strata, smooth metrics, no singular fibres",
+    "example": "S\u00b9 x S\u00b2 x S\u00b2, c=x+y and p1=0, with square fibre and a rotation of the horizontal connection supported near z11; its physical normal differs from its flat reference by 1/32 turn",
+    "flat_normal_reference": "evaluation of the Gauss-Manin Hodge eigenline identifies the vertical tangent at each marked point with its dual; polar identification transfers the flat unitary connection to the metric normal",
+    "line_ratio_with_a_smooth_root": "APS on a cylinder gives I(nabla_M)/I(nabla_M0), using the same smooth root and spinor convention at both ends; tensoring both ends by a flat sign preserves the ratio",
+    "normalization": "phase one at the geometric reference connection, with physical determinant, tangential connection and horizontal bundles fixed",
+    "point_formulas": {
+      "z00": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          2,
+          3
+        ],
+        "density_P": "-39*c**2*u - 95*c*u**2 + 7*p1*u/8 - 139*u**3/2",
+        "flat_reference_transgression_per_root_difference": "-39*c**2 - 95*c*u + 7*p1/8 - 139*u**2/2",
+        "four_manifold_index_slope_per_plane_turn": -39,
+        "general_transgression_per_root_difference": "-39*c**2 - 95*c*u - 95*c*u0 + 7*p1/8 - 139*u**2/2 - 139*u*u0/2 - 139*u0**2/2",
+        "local_relative_eta_mod_one": "0",
+        "localized_plane_connection_turns": "0",
+        "tetrahedron_per_a01_wedge_a12_wedge_a23": "-139/2",
+        "triangle_per_a01_wedge_a12": "-95*c - 139*u0/2 - 139*u1/2 - 139*u2/2"
+      },
+      "z10": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          2,
+          0
+        ],
+        "density_P": "36*c**2*u - 53*c*u**2 - p1*u/3 + 64*u**3/3",
+        "flat_reference_transgression_per_root_difference": "36*c**2 - 53*c*u - p1/3 + 64*u**2/3",
+        "four_manifold_index_slope_per_plane_turn": 36,
+        "general_transgression_per_root_difference": "36*c**2 - 53*c*u - 53*c*u0 - p1/3 + 64*u**2/3 + 64*u*u0/3 + 64*u0**2/3",
+        "local_relative_eta_mod_one": "0",
+        "localized_plane_connection_turns": "0",
+        "tetrahedron_per_a01_wedge_a12_wedge_a23": "64/3",
+        "triangle_per_a01_wedge_a12": "-53*c + 64*u0/3 + 64*u1/3 + 64*u2/3"
+      },
+      "z11": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          0,
+          2
+        ],
+        "density_P": "72*c**2*u - 124*c*u**2 - 3*p1*u/4 + 21*u**3",
+        "flat_reference_transgression_per_root_difference": "72*c**2 - 124*c*u - 3*p1/4 + 21*u**2",
+        "four_manifold_index_slope_per_plane_turn": 72,
+        "general_transgression_per_root_difference": "72*c**2 - 124*c*u - 124*c*u0 - 3*p1/4 + 21*u**2 + 21*u*u0 + 21*u0**2",
+        "local_relative_eta_mod_one": "1/4",
+        "localized_plane_connection_turns": "1/32",
+        "tetrahedron_per_a01_wedge_a12_wedge_a23": "21",
+        "triangle_per_a01_wedge_a12": "-124*c + 21*u0 + 21*u1 + 21*u2"
+      }
+    },
+    "reference_limit": "ordinary curvature and relative transport only; an absolute reference determinant on the full family and a microscopic regulator are additional data",
+    "root_difference_form": "alpha=i(nabla_N-nabla_N0)/(4 pi), so d alpha = u-u0 for u=c1(N)_dR/2",
+    "sector_tests": {
+      "A0_T0": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          0,
+          0
+        ],
+        "normalized_flat_reference_turns_for_either_lift": [
+          "0",
+          "0"
+        ],
+        "old_absolute_RP3_x_S2_sign_removed_at_reference": 1,
+        "outside_flat_family_L_trivial_unit_root_flux_RP3_S2_turns": "0",
+        "smooth_metric_shear_relative_turns": "0",
+        "z11_activated": 0
+      },
+      "A0_T1": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          2,
+          2
+        ],
+        "normalized_flat_reference_turns_for_either_lift": [
+          "0",
+          "0"
+        ],
+        "old_absolute_RP3_x_S2_sign_removed_at_reference": -1,
+        "outside_flat_family_L_trivial_unit_root_flux_RP3_S2_turns": "1/2",
+        "smooth_metric_shear_relative_turns": "1/4",
+        "z11_activated": 1
+      },
+      "A1_T0": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          2,
+          1
+        ],
+        "normalized_flat_reference_turns_for_either_lift": [
+          "0",
+          "0"
+        ],
+        "old_absolute_RP3_x_S2_sign_removed_at_reference": -1,
+        "outside_flat_family_L_trivial_unit_root_flux_RP3_S2_turns": "1/4",
+        "smooth_metric_shear_relative_turns": "1/4",
+        "z11_activated": 1
+      },
+      "A1_T1": {
+        "absolute_root_sign_change_coefficients_g_L_g_M_mod4": [
+          0,
+          3
+        ],
+        "normalized_flat_reference_turns_for_either_lift": [
+          "0",
+          "0"
+        ],
+        "old_absolute_RP3_x_S2_sign_removed_at_reference": 1,
+        "outside_flat_family_L_trivial_unit_root_flux_RP3_S2_turns": "3/4",
+        "smooth_metric_shear_relative_turns": "0",
+        "z11_activated": 0
+      }
+    },
+    "simplex_transport": {
+      "meaning": "fixed stratum and common determinant/tangent connections; aij are successive normalized half-plane connection differences; the formula regulates their changes at boundaries",
+      "pentagon": "the alternating sum of V on a four-simplex is zero by trilinearity",
+      "tetrahedron": "S123-S023+S013-S012=d V0123, with V0123=C a01 a12 a23",
+      "triangle": "T01+T12-T02=d S012, with S012=a01 a12 [B c + C(u0+u1+u2)]",
+      "z11_T3_tetrahedron_turns": "21/64",
+      "z11_even_flux_T4_triangle_turns": "1/8"
+    }
+  },
+  "original_gauge_action": {
+    "V114_round_spectators": {
+      "exponent_in_quarter_turns": 0,
+      "scope": "Trivial spectator finite backgrounds on RP\u00b3 x S\u00b2 with E_w=L+1, E_c=1\u00b3. The V125 nonsinglets and P_A have trivial physical P. Adjoint centralizer gauginos have zero first Chern number.",
+      "selected_indices": {
+        "A0": -3,
+        "H_dC": 5,
+        "H_uA": 7,
+        "P_A": 3
+      }
+    },
+    "ancestor_cores": {
+      "102": "3d3f664328d8e92b069ff75f2f9599287e65703fa37c565e998351e07ea6e79e",
+      "114": "7d0d02963c11e0d4d30849df657388c418884b2e4034450576fec3dae4c0432d",
+      "116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+      "118": "678c48521b029869dd7b9038ae215538fbabf16c84caf8908691041251dc0542",
+      "122": "165cee3d66789cc9d2cf608474c4dcc334072f6b9a3fc09da719b69c2d536bc9",
+      "123": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+      "125": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0"
+    },
+    "four_sectors": {
+      "A0_T0": {
+        "H267_Hlambda3_bit": 1,
+        "H267_selected_K": 6,
+        "combined_Hlambda3_bit": 1,
+        "wall_Hlambda3_bit": 0,
+        "wall_selected_K": 0
+      },
+      "A0_T1": {
+        "H267_Hlambda3_bit": 0,
+        "H267_selected_K": 0,
+        "combined_Hlambda3_bit": 1,
+        "wall_Hlambda3_bit": 1,
+        "wall_selected_K": 6
+      },
+      "A1_T0": {
+        "H267_Hlambda3_bit": 0,
+        "H267_selected_K": 0,
+        "combined_Hlambda3_bit": 1,
+        "wall_Hlambda3_bit": 1,
+        "wall_selected_K": 6
+      },
+      "A1_T1": {
+        "H267_Hlambda3_bit": 1,
+        "H267_selected_K": -2,
+        "combined_Hlambda3_bit": 1,
+        "wall_Hlambda3_bit": 0,
+        "wall_selected_K": 0
+      }
+    },
+    "gauge_involution": {
+      "E": "(I_2,-I_3,1)",
+      "L_value": -1,
+      "det_color_value": -1,
+      "group": "U(2)_w x U(3)_c x U(1)_K, with L=K\u00b2 det(E_w)det(E_c)",
+      "order": 2,
+      "vacuum_character_argument": "The rank-five vector determinant is odd at this element. The SU5 singlets of X charge +/-10 carry the determinant or inverse determinant in the vector polarization (each complex vector plane has X charge +/-2). Either polarization has determinant -1 on the three color planes. On the V116 VEV slice this gives the two signs (-1,-1) on the external determinant and X determinant. Their combined action fixes the two X VEVs, both Phi VEVs and B0. The supercharge is gauge neutral. A gauge involution is different from an identification of two distinct flat background connections.",
+      "vacuum_signs": {
+        "B0": 1,
+        "Phi_minus": 1,
+        "Phi_plus": 1,
+        "X": 1,
+        "Xbar": 1
+      }
+    },
+    "neutral_operator_test": {
+      "coordinates": [
+        "L weight",
+        "D_R mod4",
+        "P mod2",
+        "scalar Rtilde mod4",
+        "selected tagged sign mod2"
+      ],
+      "field_coordinates": {
+        "A0": [
+          -3,
+          3,
+          0,
+          2,
+          0
+        ],
+        "B0": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "c": [
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "x": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "local_composite_at_active_z11": "x c A0 B0",
+      "meaning": "The two active scalar line multiplets and the smooth singlet modes can be multiplied at z11. All their gauge, D_R, P and reduced Rtilde characters cancel. This operator is odd under the selective tagged-pair sign. Ordinary projection by the displayed gauge and finite symmetries permits a charged operator for that selective sign. A0 has a written mass; this is a test of the displayed local field algebra, with no claim of a massless particle or a nonzero VEV. For the different PE action, c B0\u2020 has zero connected gauge and D_R charge but is P-odd. Gauging P would change which such operators are admissible.",
+      "total_coordinates": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "sector_order": [
+      "A0_T0",
+      "A0_T1",
+      "A1_T0",
+      "A1_T1"
+    ],
+    "uniform_signs_E_Dsquare_P": {
+      "000": {
+        "H267_plus_wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "001": {
+        "H267_plus_wall_quarter_turns": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "wall_quarter_turns": [
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      "010": {
+        "H267_plus_wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "011": {
+        "H267_plus_wall_quarter_turns": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "wall_quarter_turns": [
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      "100": {
+        "H267_plus_wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "101": {
+        "H267_plus_wall_quarter_turns": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "wall_quarter_turns": [
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      "110": {
+        "H267_plus_wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wall_quarter_turns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "111": {
+        "H267_plus_wall_quarter_turns": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "wall_quarter_turns": [
+          0,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    "uniform_substitution": "Precompose L,rho,Sigma with Lambda^e,Lambda^b,Lambda^c respectively, retaining their original factors. V123 restores the same ordinary connected moments and six relative finite eta coordinates in every sector. This identity holds at both the original arguments and the shifted arguments on marked product backgrounds. Their ratio is therefore sector independent for every uniform choice in this subgroup. Of the displayed determinant-singlet sectors, the PE wall block alone gives the required sector-dependent sign.",
+    "wall_PE": {
+      "relative_closed_eta": "For each selected k=+/-2, r=0, p=1 line, xi(L^k Sigma Lambda)-xi(L^k Sigma) equals one half the integral of H[(p+lambda)^3-p^3] mod one by the V122 order-four mixed eta coordinate. The cross terms H(p\u00b2 lambda+p lambda\u00b2) are Sq\u00b9(H p lambda). H lifts integrally and the closed spin manifold is oriented, so their integral vanishes. This gives H lambda\u00b3/2 even at nontrivial p and arbitrary independent D_R. Three z11 lines retain the sign.",
+      "selected_lines_k_r_p_count": {
+        "z00": [],
+        "z10": [],
+        "z11": [
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "parent_core_sha256": "ebf895aaf6fa7f9f0da634ce6400e89f3c941a3019feae6e053a8a4a0ce68517",
+  "remaining_projected_lens_modes": {
+    "V114_core": "7d0d02963c11e0d4d30849df657388c418884b2e4034450576fec3dae4c0432d",
+    "V121_closed_finite_character": "1: color class C=0 and r2(t)\u00b2=0 since t is C4-valued",
+    "V125_core": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0",
+    "fixed_gauge_background": "L has degree one on S\u00b2, E_w=L+1, E_c=1\u00b3; all pulled from the sphere",
+    "named_fermions_deck_changes_mod_one": {
+      "A0": "1/4",
+      "B0": "0",
+      "H_dC": "0",
+      "H_dSigma": "3/4",
+      "H_uA": "0",
+      "H_uB": "1/4",
+      "P_A": "3/4"
+    },
+    "scope": "change from zero effective finite holonomy on the given projected spectrum; gauge-neutral adjoint pairs carry no net determinant index; absolute six-dimensional tensor and fixed-point phases uncomputed",
+    "sum_mod_one": "0"
+  },
+  "schema": "susy_v129_lift_projection_and_geometry_v1",
+  "terminal_decision": {
+    "absolute_microscopic_regulator_or_stabilizer_changing_interfaces_established": false,
+    "closed_gates": [],
+    "corrected_periods_integral_for_one_copy_with_combined_spin_data": true,
+    "geometrically_normalized_single_copy_curvature_transport_on_smooth_marked_family": true,
+    "independent_C2_with_relative_inflow_restores_marked_amplitude_equality": true,
+    "old_determinant_root_projects_selected_pair_with_unchanged_charges": false,
+    "uniform_original_sign_reproduces_sector_dependent_probe_on_bulk_and_packets": false
+  },
+  "version": "V129"
+}

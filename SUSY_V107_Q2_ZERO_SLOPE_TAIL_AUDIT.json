@@ -1,0 +1,499 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "93b9d74f024c02f80bf665c860505881d5994901dc5f773a94618052d64a19eb",
+    "test_sha256": "10233d7af4f8ea9079978330e4853b9dcfabf33269e3625ba307b375de9463be",
+    "test_v107_q2_zero_slope_tail_audit.py": "308a63d64bbf23b70cc966b98198eb4c12763cb1e9b1e0d407277b46f052e0e8",
+    "v107_q2_zero_slope_tail_audit.py": "0083dee64a5060e30c0ff764e1c41c49e9bed260f8ccf002b95645d6e7d221b5"
+  },
+  "core_sha256": "dbfd4c96e66ac7db7e27bd28699aa8137d041b1f76463d56e139d24d7e98b26c",
+  "cross_sector_scope_checks": {
+    "eight_nonzero_p_resultants_against_ell3": true,
+    "identical_original_member_and_rank_torsion_frontier": true,
+    "nine_h_free_zero_slope_cores": true,
+    "no_gate_or_physical_parent_accepted": true,
+    "v106_ell3_mu4_cores_recovered": true
+  },
+  "gate_ledger": {
+    "G1": "OPEN: no complete same-action microscopic parent or physical target geometry; the neutral independent-normal extension and a restricted parity cancellation ansatz now have exact obstructions.",
+    "G2": "OPEN: actual normal-covariant tensors/representations and a nonlinear QK/F/D supersymmetric vacuum remain missing; restricted component lines and a flat-normal mass patch are not that construction.",
+    "G3": "OPEN: the saved quotient, projectors and cover-lift obstruction are preserved; no admissible new global diagonal structure is supplied.",
+    "G4": "OPEN: the ordinary 6D Spin x P bare character is 9 mod 16, not cancelled by tested even-U degree-4 source refinements; full flavor/normal and relative inflow remain unconstructed.",
+    "G5": "OPEN: the restricted RP7 parity scout has not been promoted to the full physical normal-split Gammahat background category, global anomaly trivialization, gluing or regulator.",
+    "G6": "OPEN: no complete same-action mass/soft spectrum, threshold calculation or numerical unification solution is supplied.",
+    "G7": "OPEN: the reduced 4D parity test passes, but quantum status of the full compactification, Higgs-zero matching, actual odd masses, abundance and proton suppression remain unresolved.",
+    "G8": "OPEN: the V106 ell_4 linear identity is retained. The zero-slope chart now has all nine h-free Res_h(ell_4, ell_i/mu_j) cores; none is a unit on Q2. Each of the eight new cores has a nonzero p-resultant against the ell_3 core, recovering the V106 mu4 witnesses 1,80,6,52. Zero-slope is confined to the common zeros of nine polynomials, not excluded. Chart 4, charts 3,2,1,0, Q1, target37/148 tails and exact rank remain unsolved."
+  },
+  "input_core_hashes": {
+    "v106_master": "e1788f1d857ecf256bdde64b31e0ed4f1ee78431e35ee7e80111cdfd361526be",
+    "v106_route": "86725919141794239e1d8bf96bda76897ecb25a09baba325dee1668644b530dc"
+  },
+  "next_required_action": {
+    "id": "F108_CHART4_COMMON_ZEROS_REGULAR_CHARTS_Q1_AND_COVARIANT_ACTION_REPAIR",
+    "parallel": "The full physics obligation remains unchanged: construct actual globally normal-covariant tensors or a lifted diagonal structure, then a same-action QK/F/D vacuum, full Gammahat anomaly/inflow and Higgs-zero matching. Solve the height37/148 global tails with primitivity and complete the soft spectrum, unification and cosmology. A formal tensor line or inverse eta character is not a constructed physical repair.",
+    "primary": "Compute a fixed-degree resultant chain for the common zeros of the four chart-4 projection polynomials, or open regular charts 3,2,1,0 or Q1 by the same method. A further resultant of two already-nonconstant t-resultants may confine or exclude zero-slope only with universal degrees; an X=1 emptiness inference is not a generic certificate. No isolated modular no-point search or equation count certifies emptiness."
+  },
+  "parent_obligation": "F107_REMAINING_Q2_CHARTS_ZERO_SLOPE_TAILS_Q1_AND_COVARIANT_ACTION_REPAIR",
+  "primary_sources": [
+    {
+      "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+      "use": "Chapter4 gives the Sylvester resultant. V107 uses explicit p-resultants of the ell_3 core against each remaining h-free tail, with fixed degrees attained, not a modular affine no-point search."
+    },
+    {
+      "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+      "use": "The V105 ring conversion is reused. V107 only evaluates the linear power-resultant in that ring and clears already-nonzero t,M powers."
+    },
+    {
+      "url": "https://arxiv.org/pdf/0907.0298",
+      "use": "The inherited elliptic-surface height framework is retained. This step confines the zero-slope Q2 chart further and does not change rank, height targets, or physical gates."
+    }
+  ],
+  "q2_zero_slope_tails": {
+    "bound_v105_helper_core": "feac12b210706c2d64b1a7a280f38b13412d45128864be4d31070557b185806c",
+    "bound_v106_helper_core": "51435df94ec7c961c5945bf90491bb017046d902d1d74bff48d36aa2a4803745",
+    "core_sha256": "80e951bc068dc94530b56863ed12c00d6e90d0f3165cabcce26ab3e42eb0fe50",
+    "input_core_hashes": {
+      "v106_master": "e1788f1d857ecf256bdde64b31e0ed4f1ee78431e35ee7e80111cdfd361526be",
+      "v106_route": "86725919141794239e1d8bf96bda76897ecb25a09baba325dee1668644b530dc"
+    },
+    "linear_power_resultant_identities": {
+      "checked_abstract_identity_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "checked_degrees": [
+        1,
+        2,
+        3
+      ],
+      "formula": "a^n f(-b/a)=sum c_k a^{n-k} (-b)^k for f=sum c_k h^k; this vanishes iff Res_h(a h+b, f)=0 when a!=0",
+      "sylvester_sign_is_not_used_for_vanishing": true
+    },
+    "preserved_frontier": {
+      "all_cubic_polynomial_x_sections_excluded": true,
+      "all_rational_sections_excluded": false,
+      "closed_gates": [],
+      "doubled_charge_conditional_section_height_S_F": [
+        37,
+        192
+      ],
+      "exact_original_rank_computed": false,
+      "nonzero_original_section_constructed": false,
+      "original_MW_torsion_order": 1,
+      "original_coefficient_member_changed": false,
+      "original_free_rank_lower_bound": 0,
+      "original_free_rank_upper_bound": 11,
+      "same_action_parent_accepted": false,
+      "target_height_or_primitive_generator_constructed": false,
+      "unit_charge_conditional_section_height_S_F": [
+        148,
+        768
+      ]
+    },
+    "primary_sources": [
+      {
+        "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+        "use": "Chapter4 gives the Sylvester resultant. V107 uses explicit p-resultants of the ell_3 core against each remaining h-free tail, with fixed degrees attained, not a modular affine no-point search."
+      },
+      {
+        "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+        "use": "The V105 ring conversion is reused. V107 only evaluates the linear power-resultant in that ring and clears already-nonzero t,M powers."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0907.0298",
+        "use": "The inherited elliptic-surface height framework is retained. This step confines the zero-slope Q2 chart further and does not change rank, height targets, or physical gates."
+      }
+    ],
+    "schema": "v107_q2_zero_slope_tails_v1",
+    "status": "Q2_ZERO_SLOPE_NINE_CORES_AND_EIGHT_P_RESULTANTS__CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+    "terminal_decision": {
+      "Q1_or_target_systems_solved": false,
+      "Q2_excluded": false,
+      "Q2_solved": false,
+      "actual_nonzero_original_section_constructed": false,
+      "bounded_F107_zero_slope_tail_step_completed": true,
+      "closed_gates": [],
+      "covariant_action_repair_constructed": false,
+      "original_exact_MW_rank_computed": false,
+      "same_action_microscopic_parent_accepted": false,
+      "theory_complete": false
+    },
+    "untouched_charts": {
+      "Q1_advanced": false,
+      "height_37_148_target_systems_solved": false,
+      "regular_chart_4_common_zeros_decided": false,
+      "regular_charts_3_2_1_0_solved_or_excluded": false
+    },
+    "zero_slope_tails": {
+      "all_eight_p_resultants_nonzero": true,
+      "any_tail_core_a_unit_on_Q2": false,
+      "necessary_h_free_cores": [
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "e20c41c1ccf06af83d55b0d55906f7f07d741513861c039370b0cbe0907020e5",
+          "h_degree": 0,
+          "h_input_degree": 1,
+          "id": "ell3",
+          "p_degree": 7,
+          "removed_t_M_powers": [
+            12,
+            2
+          ],
+          "t_degree": 14,
+          "term_count": 94
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "9074ad132e4a9db11ec0d1387ba2224b7e78d0c30a277d3ad1ff3cc87ca0178d",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "ell2",
+          "p_degree": 12,
+          "removed_t_M_powers": [
+            21,
+            3
+          ],
+          "t_degree": 24,
+          "term_count": 580
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "dfd5f13b7b330eb7c0beaae91fb49ab58af019fd16cfb6155771254799716844",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "ell1",
+          "p_degree": 13,
+          "removed_t_M_powers": [
+            21,
+            3
+          ],
+          "t_degree": 25,
+          "term_count": 691
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "9f081feb4f9ed0d0e98ce6812c707b8a65b7dcd01401a432529b6a1347cdd117",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "ell0",
+          "p_degree": 15,
+          "removed_t_M_powers": [
+            21,
+            3
+          ],
+          "t_degree": 30,
+          "term_count": 1360
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "e6a3f0fb19271c1b0542cb73dcf68b212549cd2b43b2707a8d74f1b63bbaec35",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "mu4",
+          "p_degree": 12,
+          "removed_t_M_powers": [
+            18,
+            2
+          ],
+          "t_degree": 24,
+          "term_count": 582
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "b6282acab9c9204216d6b4bcf62bc402a4aa242a1be55219f841b33d781cf934",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "mu3",
+          "p_degree": 13,
+          "removed_t_M_powers": [
+            18,
+            2
+          ],
+          "t_degree": 25,
+          "term_count": 705
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "7609602844ec70987d89db4261cd487e23b3ba03054f94f574aa344dd0b98ac1",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "mu2",
+          "p_degree": 14,
+          "removed_t_M_powers": [
+            18,
+            3
+          ],
+          "t_degree": 26,
+          "term_count": 844
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "138532a636fa772a72a0538ffa4892e13e2c8db297746e17566191a0bf663b03",
+          "h_degree": 0,
+          "h_input_degree": 2,
+          "id": "mu1",
+          "p_degree": 13,
+          "removed_t_M_powers": [
+            18,
+            3
+          ],
+          "t_degree": 26,
+          "term_count": 809
+        },
+        {
+          "constant_on_Q2": false,
+          "core_sparse_sha256": "d18b3272068d706f040e3ed8dd535c697cfcf8daf486b4c9a2410747031c57a3",
+          "h_degree": 0,
+          "h_input_degree": 3,
+          "id": "mu0",
+          "p_degree": 18,
+          "removed_t_M_powers": [
+            27,
+            4
+          ],
+          "t_degree": 36,
+          "term_count": 2978
+        }
+      ],
+      "p_resultants_against_ell3": [
+        {
+          "against": "ell3",
+          "core": "ell2",
+          "fixed_Sylvester_size": 19,
+          "p_degrees": [
+            7,
+            12
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 62,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 80,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 19,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 85,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "ell1",
+          "fixed_Sylvester_size": 20,
+          "p_degrees": [
+            7,
+            13
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 63,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 41,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 100,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 58,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "ell0",
+          "fixed_Sylvester_size": 22,
+          "p_degrees": [
+            7,
+            15
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 54,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 44,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 20,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 13,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "mu4",
+          "fixed_Sylvester_size": 19,
+          "p_degrees": [
+            7,
+            12
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 1,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 80,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 6,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 52,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "mu3",
+          "fixed_Sylvester_size": 20,
+          "p_degrees": [
+            7,
+            13
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 27,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 39,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 13,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 58,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "mu2",
+          "fixed_Sylvester_size": 21,
+          "p_degrees": [
+            7,
+            14
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 64,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 39,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 57,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 85,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "mu1",
+          "fixed_Sylvester_size": 20,
+          "p_degrees": [
+            7,
+            13
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 39,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 3,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 58,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 68,
+              "t": 7
+            }
+          ]
+        },
+        {
+          "against": "ell3",
+          "core": "mu0",
+          "fixed_Sylvester_size": 25,
+          "p_degrees": [
+            7,
+            18
+          ],
+          "values_mod101": [
+            {
+              "fixed_Sylvester_determinant_mod101": 2,
+              "t": 2
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 40,
+              "t": 3
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 92,
+              "t": 5
+            },
+            {
+              "fixed_Sylvester_determinant_mod101": 32,
+              "t": 7
+            }
+          ]
+        }
+      ],
+      "proof": "On Q2, ell_4 is genuinely linear, so each remaining ell_i or mu_j vanishes at the unique h iff Res_h(ell_4, that polynomial) vanishes. The nine h-free cores are obtained by the exact linear power-resultant formula and clearing already-nonzero t,M powers. None is a unit on Q2. The V106 ell_3 and mu_4 cores are recovered by hash. Each of the other eight cores has its listed universal p-degree, attained at t=2,3,5,7, and a nonzero specialized Sylvester determinant against the ell_3 core. Distinct values show each t-resultant is nonconstant. The zero-slope chart therefore lies in the common zero of nine nonzero (t,p) polynomials; that locus is not proved empty. Regular charts 4,3,2,1,0 and Q1 are not solved here.",
+      "recovered_v106_ell3_and_mu4_cores": true,
+      "unique_h_from_ell4_retained": true,
+      "zero_slope_confined_to_common_zeros_of_nine_polynomials": true,
+      "zero_slope_excluded": false
+    }
+  },
+  "schema": "susy_v107_q2_zero_slope_tail_route_v1",
+  "scope": "Separate SUSY/C8 branch. Canonical V21 physical evidence, frozen historical files and all open gates are preserved. Correctness is not inferred from canonical hashes or self-consistent snapshots.",
+  "status": "V107_ZERO_SLOPE_NINE_CORES_AND_EIGHT_P_RESULTANTS__CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+  "terminal_decision": {
+    "Q1_or_target_systems_solved": false,
+    "Q2_excluded": false,
+    "Q2_solved": false,
+    "actual_nonzero_original_section_constructed": false,
+    "bounded_F107_zero_slope_tail_step_completed": true,
+    "closed_gates": [],
+    "covariant_action_repair_constructed": false,
+    "original_exact_MW_rank_computed": false,
+    "same_action_microscopic_parent_accepted": false,
+    "theory_complete": false
+  },
+  "version": "V107"
+}

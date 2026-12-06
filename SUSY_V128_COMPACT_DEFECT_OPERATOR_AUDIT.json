@@ -1,0 +1,540 @@
+{
+  "V116_core_sha256": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+  "V126_core_sha256": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386",
+  "artifact_hashes": {
+    "susy_v128_compact_defect_operator_audit.py": "daa5831c23cff29f18ffcf9ba0a4ce1d9dc3af37007b11232f87938c692905ec",
+    "test_susy_v128_compact_defect_operator_audit.py": "cc066998a6cdd1e507bae59e6a0cf327e48921e786ea0ea54a0da1bf9347ee97",
+    "test_v128_disjoint_mass_profile.py": "f9b0549d06b0b4a45272bde8ba6be3eb2c411d4111a305809c8150a9259d5ce0",
+    "test_v128_flux_symmetry_extension.py": "9ed6503c9f59b4265d2381a0ea7dd19909fd9fc06abb9b303dddf1ada1a20440",
+    "test_v128_flux_wall_operator.py": "ec8a6bfbcb98eae190196184bddf1ef3dd697b974c74d158540574479a9f1148",
+    "test_v128_radial_wavefunction.py": "a713b74792841565ed2ab61787e9e877d191b3b8be52095958a16af5e7eaa3af",
+    "test_v128_straight_string.py": "3d672e9cc3439c71a8e25f43a4c2d3647076980b274adf6a23549931a69ca6b0",
+    "v128_disjoint_mass_profile.py": "1da3447aeaa49b8781644e73aee64516ab60ce68613e4a9c7122a1a02584434b",
+    "v128_flux_symmetry_extension.py": "6b055353121363f3020074310f2b0ac817568aba2dacac2e5fa7b779ac3332b5",
+    "v128_flux_wall_operator.py": "eb0f6aa2dae1ec373b7eab6fbd34de6b4da50a1d5c95a69ac85b254e3ab81613",
+    "v128_radial_wavefunction.py": "5ba1dd102e8ff4801a4b7cb8bdeef08cecc41b93f77c46f9604a88ef175c8713",
+    "v128_straight_string.py": "d68936a0613be89b5f1fcc55857aac83c269eaa1bf66355d75d446d767c1d32d"
+  },
+  "canonical_radial_wavefunction": {
+    "canonical_radial_equations": "u'=a u/r-M v; v'=-3a v/r-M u; M=f_minus f_B0",
+    "charge_two_external_angular_gauge": "a is the first V116 gauge coordinate",
+    "finite_outer_boundary": "u(R)=1, v(R)=1+1/(M_inf R); vacuum field continuation beyond R has u proportional to exp(-M_inf r)/sqrt(r)",
+    "normalization": "rms\u00b2=int r\u00b3(u\u00b2+v\u00b2) dr / int r(u\u00b2+v\u00b2) dr; common 2 pi cancels",
+    "outer_ratio_perturbation_factors": [
+      0.9,
+      1.1
+    ],
+    "runs": [
+      {
+        "core_ratio_change_under_outer_ratio_perturbation_upper_bound": 1e-07,
+        "inner_component_ratio_v_over_u": 3.3478414,
+        "inner_radius": 0.0001,
+        "outer_radius": 8.0,
+        "reconstructed_dimensionless_tension": 23.49151,
+        "rms_change_under_outer_ratio_perturbation_upper_bound": 1e-07,
+        "rms_radius_on_annulus": 0.9964836,
+        "rms_radius_with_vacuum_exterior": 0.9964867,
+        "vacuum_tail_probability": 8.713e-08
+      },
+      {
+        "core_ratio_change_under_outer_ratio_perturbation_upper_bound": 1e-09,
+        "inner_component_ratio_v_over_u": 3.3478413,
+        "inner_radius": 0.0001,
+        "outer_radius": 12.0,
+        "reconstructed_dimensionless_tension": 23.49151,
+        "rms_change_under_outer_ratio_perturbation_upper_bound": 1e-09,
+        "rms_radius_on_annulus": 0.9964867,
+        "rms_radius_with_vacuum_exterior": 0.9964867,
+        "vacuum_tail_probability": 1.787e-11
+      },
+      {
+        "core_ratio_change_under_outer_ratio_perturbation_upper_bound": 1e-09,
+        "inner_component_ratio_v_over_u": 3.3478414,
+        "inner_radius": 1e-05,
+        "outer_radius": 16.0,
+        "reconstructed_dimensionless_tension": 23.49151,
+        "rms_change_under_outer_ratio_perturbation_upper_bound": 1e-09,
+        "rms_radius_on_annulus": 0.9964867,
+        "rms_radius_with_vacuum_exterior": 0.9964867,
+        "vacuum_tail_probability": 3.728e-15
+      }
+    ],
+    "scope": "Dimensionless normalized V116 rigid couplings and annuli. The exterior continuation freezes its fields at the vacuum. The inner disk is omitted. Cutoff comparisons diagnose numerical sensitivity without establishing an infinite-domain solution or a six-dimensional action.",
+    "vacuum_amplitude_decay_length": 0.94603144,
+    "vacuum_mass": 1.05704732,
+    "yukawa_coupling": 1
+  },
+  "compact_operator": {
+    "adjoint_vanishing_at_every_positive_scale": "Write s\u2020=fB with f=t|B|\u00b2. A cokernel vector (u,v) obeys D_F^-u=-fBv and D_G^+v=f B\u2020u. Holomorphicity implies D_F^+(Bv)=B D_G^+v. Pair the first equation with Bv and integrate by parts on the closed sphere. This gives the sum of integrals of f|B\u2020u|\u00b2 and f|Bv|\u00b2 equal to zero. Both spinors vanish on the dense open where B is nonzero and hence everywhere. Exactly 2n chiral zero modes survive for any t>0.",
+    "assumptions": "Reduced z11 Weyl pair only, sign on both coefficients, product spin with trivial other finite holonomies, hermitian Chern line L=O(n) on CP1, n>0; fixed background quadratic fermion operator. VEV magnitudes and an overall phase can be absorbed into t.",
+    "boundary_diagnostic_scope": "On T\u00b2 x S\u00b2 with degree L=2, take the first circle antiperiodic and the second periodic. At fixed effective parity zero an extra temporal comparison sign makes both periodic. On this product the chiral operator squared in norm splits into squared torus momentum and a nonnegative transverse square. Only zero momentum in a transverse zero channel contributes. The zero/nonzero unsaturated free fermion determinant is a test at fixed spectators and supplies no full interacting partition function.",
+    "closed_product_eta": {
+      "activated_sector_exponents": {
+        "A0_T0": "0",
+        "A0_T1": "1/2",
+        "A1_T0": "1/2",
+        "A1_T1": "0"
+      },
+      "geometry": "round RP\u00b3 with trivial or primitive sign x sphere at unit flux",
+      "proof": "The product extension is D_RP3 tensor transverse grading + H_t. Every nonzero transverse singular value pairs into eigenvalues of opposite signs. The round lens Dirac is invertible for each flat sign, so the reduced eta left by the kernel is the transverse index times the lens reduced eta.",
+      "relative_eta_mod_one_at_every_scale": "1/2"
+    },
+    "even_flux_torus_rows": [
+      {
+        "V121_finite_root_sum": "2",
+        "comparison_bits": [
+          0,
+          0
+        ],
+        "complex_zero_modes_of_chiral_wall_operator": 0,
+        "free_fermion_partition_vanishes": false,
+        "torus_spin_bits_with_sign": [
+          1,
+          0
+        ]
+      },
+      {
+        "V121_finite_root_sum": "2",
+        "comparison_bits": [
+          1,
+          0
+        ],
+        "complex_zero_modes_of_chiral_wall_operator": 4,
+        "free_fermion_partition_vanishes": true,
+        "torus_spin_bits_with_sign": [
+          0,
+          0
+        ]
+      }
+    ],
+    "flat_single_core": {
+      "normalizable_zero_spinor": "(1,1) exp(-g r^4/4)",
+      "operator": "D+=2 d/dzbar, D-=-2 d/dz, s=g |z|\u00b2 zbar on the plane, g>0",
+      "rms_radius": "(2/(pi g))^(1/4)",
+      "scope": "Exact flat model with polynomial mass; no compact gauge connection or finite-energy vortex equation."
+    },
+    "large_mass_localization": "Write s=t s0 and form the selfadjoint doubled H_t with off-diagonal T_t and T_t\u2020. H_t\u00b2=H_0\u00b2+t W+t\u00b2|s0|\u00b2, where W is a bounded zeroth-order endomorphism of the covariant first derivatives of s0; the opposite Dirac signs cancel the first-order parts. For a normalized zero mode, integral |s0|\u00b2 |psi|\u00b2 <= ||W||\u221e/t. Outside any neighborhood U of the union of the zeros the norm squared there is <= ||W||\u221e/(t inf_complement(U)|s0|\u00b2). This bounds concentration on the union, without assigning a separate eigenfunction to each core.",
+    "locked_profile": {
+      "B0": "B a nonzero holomorphic section of L^2 with simple zeros",
+      "Phi_minus": "(B\u2020)^2",
+      "dynamical_background_proved": false,
+      "local_windings_B0_Phi_minus_s": [
+        1,
+        -2,
+        -1
+      ],
+      "mass": "s=t |B|\u00b2 B\u2020 : F -> G, t>0",
+      "mass_vanishes_to_radial_order": 3,
+      "unit_flux_joint_cores": 2
+    },
+    "operator_and_index": "F=L^-1, G=L^-3 with common rho sigma after conjugating the second Weyl. Domain S+F \u2295 S-G and target S-F \u2295 S+G. T_s has diagonal D_F^+, -D_G^- and upper-right s\u2020, lower-left s. Its compact index is deg F - deg G = 2n; a smooth order-zero mass preserves its symbol. This counts complex chiral modes in a single Dirac description, without a second copy for its conjugate.",
+    "sphere_even_flux": {
+      "D_zero_ker_coker": [
+        6,
+        2
+      ],
+      "complex_index": 4,
+      "degrees_F_G": [
+        -2,
+        -6
+      ],
+      "flux": 2,
+      "locked_positive_scale_ker_coker": [
+        4,
+        0
+      ]
+    },
+    "sphere_unit_flux": {
+      "D_zero_ker_coker": [
+        3,
+        1
+      ],
+      "complex_index": 2,
+      "degrees_F_G": [
+        -1,
+        -3
+      ],
+      "flux": 1,
+      "locked_positive_scale_ker_coker": [
+        2,
+        0
+      ]
+    }
+  },
+  "core_sha256": "ebf895aaf6fa7f9f0da634ce6400e89f3c941a3019feae6e053a8a4a0ce68517",
+  "finite_symmetry_extension": {
+    "RP3_C4_possible_images_of_generator": [
+      0,
+      2
+    ],
+    "RP3_primitive_C2_lifts_to_C4": false,
+    "RP3_primitive_sign_by_flux_n_0_1_2": [
+      1,
+      -1,
+      1
+    ],
+    "RP3_test": "H*(RP\u00b3;F2)=F2[b]/b^4 and integral b\u00b3=1. The odd-flux response is nontrivial on a closed spin three-manifold and has order two.",
+    "absolute_spin_counterterms": "The total-degree-two spin bordism spectral sequence for BC4 has at most two order-two factors, H0(BC4;Omega2^Spin) and H1(BC4;Omega1^Spin), since H2(BC4;Z)=0. Arf(s) and Arf(s+lambda)-Arf(s) are independent bordism numbers already on tori with liftable lambda. Hence all normalized absolute spin surface characters of BC4 depend only on spin and the low bit. They multiply all lifts of a fixed lambda by the same sign and preserve every zero of the finite sum.",
+    "bar_coboundary_triples_checked": 64,
+    "carry_pairs_checked": 16,
+    "compactification": "On M\u00b3 x S\u00b2_n with lambda pulled back from M and d=1, (-1)^integral H lambda\u00b3 reduces to (-1)^(n integral_M lambda\u00b3).",
+    "finite_sum": "Fix the original C2 bundle and divide by the order two of the kernel automorphism group on each connected torus. All lifts are counted. Representatives of the fundamental bar cycle give weight (-1)^(phi(g,h)-phi(h,g)).",
+    "inherited_V121_four_wall_root_on_T2_x_S2_by_flux": {
+      "0": "2",
+      "1": "0",
+      "2": "2"
+    },
+    "primary_sources": [
+      {
+        "topic": "symmetry-extension boundaries",
+        "url": "https://arxiv.org/abs/1705.06728"
+      },
+      {
+        "topic": "finite integration for spin boundaries",
+        "url": "https://arxiv.org/abs/1905.05391"
+      },
+      {
+        "topic": "finite-group spin bordism and surface invariants",
+        "url": "https://arxiv.org/abs/1812.11959"
+      }
+    ],
+    "primitive": "For a C4 connection g=lambda+2b with binary coordinates, delta b=lambda cup lambda. The normalized 2-cochain phi(g,h)=(g mod 2) floor(h/2) mod 2 has delta phi=lambda\u00b3.",
+    "scope": "The C4 construction is a possible new symmetry extension of the odd-flux two-dimensional defect. Its kernel-gauged boundary can have several states. It fails as an isolated invertible wall comparison, which must have a nonzero amplitude on equivalent lifts. This does not exclude a boundary coupled to additional anomalous fields or higher-dimensional inflow. At even flux the compactified anomaly is trivial, and the C4 construction is unnecessary. The four-dimensional free-fermion countertest uses even degree to retain the original V121 root factor. That original factor is independent of lambda at fixed trivial effective parity, color and order-four background.",
+    "torus": {
+      "00": {
+        "C4_lifts": [
+          {
+            "C4_holonomies": [
+              0,
+              0
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              0,
+              2
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              2,
+              0
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              2,
+              2
+            ],
+            "sign": 1
+          }
+        ],
+        "partition": "2"
+      },
+      "01": {
+        "C4_lifts": [
+          {
+            "C4_holonomies": [
+              0,
+              1
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              0,
+              3
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              2,
+              1
+            ],
+            "sign": -1
+          },
+          {
+            "C4_holonomies": [
+              2,
+              3
+            ],
+            "sign": -1
+          }
+        ],
+        "partition": "0"
+      },
+      "10": {
+        "C4_lifts": [
+          {
+            "C4_holonomies": [
+              1,
+              0
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              1,
+              2
+            ],
+            "sign": -1
+          },
+          {
+            "C4_holonomies": [
+              3,
+              0
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              3,
+              2
+            ],
+            "sign": -1
+          }
+        ],
+        "partition": "0"
+      },
+      "11": {
+        "C4_lifts": [
+          {
+            "C4_holonomies": [
+              1,
+              1
+            ],
+            "sign": 1
+          },
+          {
+            "C4_holonomies": [
+              1,
+              3
+            ],
+            "sign": -1
+          },
+          {
+            "C4_holonomies": [
+              3,
+              1
+            ],
+            "sign": -1
+          },
+          {
+            "C4_holonomies": [
+              3,
+              3
+            ],
+            "sign": 1
+          }
+        ],
+        "partition": "0"
+      }
+    }
+  },
+  "flux_crosschecks": {
+    "1": {
+      "net_complex_chiral_modes": 2,
+      "original_T2_wall_root_weight": "0",
+      "round_closed_relative_eta_mod_one": "1/2"
+    },
+    "2": {
+      "net_complex_chiral_modes": 4,
+      "original_T2_wall_root_weight": "2",
+      "round_closed_relative_eta_mod_one": "0"
+    }
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "7754e94f2dd8a0c10a34edc5cc4886c5dda814f0cc7b33efdd3299e1091855ed",
+  "schema": "susy_v128_compact_defect_operator_v1",
+  "separated_zeros": {
+    "compression": "At zero mass, negative-weight harmonic spinors identify the kernel with the conjugate of H0(O(3n-1)), and the cokernel with the conjugate of H0(O(n-1)). The Hermitian matrix element of the unscaled mass between these spaces is <Q v_i,B q_j> up to conjugation, with v_i and q_j monomials in the two spaces. Order each basis by increasing exponent of y. In the first n columns, the exponents i and i+4n on the first side can coincide with j and j+2n on the second side only at i=j. Each diagonal overlap is the strictly positive squared norm of x^(4n) v_i. This gives a surjective compressed matrix for every n.",
+    "flux_examples": {
+      "1": {
+        "epsilon": "1/16",
+        "exact_kernel_cokernel": [
+          2,
+          0
+        ],
+        "flux": 1,
+        "minor_diagonal_squared": [
+          "3/25"
+        ],
+        "schur_remainder_after_dividing_by_epsilon": "1/15",
+        "unperturbed_kernel_cokernel": [
+          3,
+          1
+        ],
+        "zero_divisor_orientations": {
+          "negative_Q_dagger": 4,
+          "positive_B": 2
+        }
+      },
+      "2": {
+        "epsilon": "1/16",
+        "exact_kernel_cokernel": [
+          4,
+          0
+        ],
+        "flux": 2,
+        "minor_diagonal_squared": [
+          "3/25",
+          "1/135"
+        ],
+        "schur_remainder_after_dividing_by_epsilon": "1/15",
+        "unperturbed_kernel_cokernel": [
+          6,
+          2
+        ],
+        "zero_divisor_orientations": {
+          "negative_Q_dagger": 8,
+          "positive_B": 4
+        }
+      }
+    },
+    "gap_and_schur": "The nonzero squared Dirac energies for monopole degree k are a(a+|k|), a=1,2,... . On both unperturbed complements the smallest singular value is at least one. For 0<epsilon<1 the inverse complementary block of the perturbed operator has norm at most 1/(1-epsilon). After dividing the finite Schur map by epsilon its correction has norm at most epsilon/(1-epsilon). If this is below the least diagonal entry of the normalized minor, that minor remains invertible. Surjectivity removes the cokernel and leaves 2n complex kernel dimensions by index. Every positive n admits a sufficiently small nonzero epsilon; the explicit uniform coupling below is tested at n=1,2.",
+    "mass_operator_norm_bound": "With |x|\u00b2+|y|\u00b2=1 the triangle inequality gives |B|,|Q| <= 1 for n>=1. The unscaled off-diagonal Yukawa operator has norm at most one.",
+    "normalized_minor_diagonal_squared": "3 n\u00b2 binom(n-1,i) binom(3n-1,i) / [5 n binom(5n-1,i)]\u00b2, 0 <= i < n",
+    "primary_source_sphere_spectrum": "https://arxiv.org/pdf/hep-th/0304037#page=8",
+    "profile": "B=x^(2n)+y^(2n), Q=x^(4n)+y^(4n), Phi_-=Q_dagger, s=epsilon B Q_dagger.",
+    "round_background": "Unit-radius CP1 with its spin structure, homogeneous monopole connections, Haar probability area for all L2 inner products, L=O(n), positive integer n.",
+    "scope": "Smooth off-shell compact product profile for the specified Yukawa block. The kernel count is global on the sphere. No localization at every simple zero or solution of the Higgs field equations is inferred.",
+    "transversality": "In the affine chart each polynomial z^k+1 has nonzero derivative at every root. Neither vanishes at infinity. A B root has z^(2n)=-1 and hence Q=2. The Hermitian dual of Q reverses each local real orientation."
+  },
+  "straight_string": {
+    "V116_numerical_annuli": [
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0001,
+        12.0
+      ],
+      [
+        1e-05,
+        16.0
+      ]
+    ],
+    "explicit_complete_plane_witness": {
+      "Riccati_test": "w'= -4 a w/r + M(w\u00b2-1)",
+      "exact_mode": "u(r)=exp integral_0^r (a(x)/x - M(x) w(x)) dx, v=w u",
+      "gauge": "a=(2-4h\u00b2+h\u00b3+h\u2074)/4, a_X=-3a",
+      "integration_limits": "a=r\u00b2/8+O(r\u2074) at zero and 1/2+O(r^-2) at infinity. The spinor is smooth at zero and its logarithmic derivative tends to -1 at infinity. The driver and D densities fall as O(r^-4), the scalar gradient terms as O(r^-6), and the magnetic energy as O(r^-8). These are integrable with area measure r dr. No finite-radius cutoff is used.",
+      "mass_and_component_ratio": "M=g\u00b3, w=v/u=1+h, unit dimensionless vacuum mass",
+      "profile": "h=(1+r\u00b2)^(-1/2), g=r h; scalar magnitudes v_i g^|n_i| in the exact V116 vacuum",
+      "stationary_solution_proved": false
+    },
+    "geometry": "The transverse plane lies inside the four-dimensional spacetime of the z11 wall, normal to the straight string. The orbifold fibre normal to that wall is a different plane. Use smooth Cartesian spin and regular gauge; the gauge flux of L is 1/2 for one unit B0 vortex on the noncompact plane.",
+    "hypotheses": "Translation invariance along the string; reduced free Weyl pair with no X charge; radial smooth external connection a(r)dtheta, a=O(r\u00b2) at zero and a->1/2; s=M(r) exp(-i theta), M=O(r\u00b3) with smooth Cartesian core and positive real vacuum limit after one constant rephasing. Nonnegative real M for the exact count.",
+    "infinite_domain_stationarity_follows_from_V116": false,
+    "input_asymptotic_angular_gauges": [
+      "1/2",
+      "-3/2"
+    ],
+    "input_field_order": [
+      "Phi_plus",
+      "Phi_minus",
+      "B0",
+      "X",
+      "Xbar"
+    ],
+    "input_scalar_charges": [
+      [
+        4,
+        0
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        -3,
+        -1
+      ]
+    ],
+    "input_windings": [
+      2,
+      -2,
+      1,
+      0,
+      0
+    ],
+    "mass_winding_and_core_order": [
+      -1,
+      3
+    ],
+    "positive_mass_angular_count": {
+      "I": "exp integral_0^r 2 a(x)/x dx",
+      "T_adjoint_angular_labels": [
+        "l+1",
+        "l-1"
+      ],
+      "T_identity": "(I Re(u* v))' = -I M (|u|\u00b2 + |v|\u00b2)",
+      "T_mode_angular_labels": [
+        "l",
+        "l"
+      ],
+      "adjoint_identity": "((r\u00b2/I) Re(u* v))' = (r\u00b2/I) M (|u|\u00b2 + |v|\u00b2)",
+      "boundary_terms": "I tends to 1 at zero. In each nonzero T angular channel smooth components vanish at zero. Every regular adjoint channel has zero boundary term because r\u00b2/I vanishes there. At infinity the integrating factors are polynomially bounded and the normalizable solutions decay exponentially. If M>=0, positive near infinity, each zero integral forces both components to vanish there and then everywhere by uniqueness.",
+      "complex_ker_and_coker": [
+        1,
+        0
+      ]
+    },
+    "regular_radial_channel": "With nabla=d-i k a dtheta, k_F=-1 and k_G=-3, the equal-angular-momentum zero channel obeys u'=a u/r - M v, v'=-3a v/r - M u. The coefficient matrix is regular at zero and tends to [[0,-m],[-m,0]] with m>0 at infinity. Its one-dimensional complex stable space yields an exponentially decreasing solution which extends regularly to the origin and has finite norm in r dr.",
+    "unit_core_fluxes_F_G": [
+      "-1/2",
+      "-3/2"
+    ]
+  },
+  "terminal_decision": {
+    "candidate_free_wall_fermions_preserve_relative_amplitude": false,
+    "closed_gates": [],
+    "exact_kernel_on_two_profile_families": true,
+    "interacting_temporal_sign_with_both_physical_eigenspaces_preserves_magnitude": false,
+    "original_spin_lift_or_full_microscopic_action_derived": false,
+    "protected_complex_index_computed_for_candidate": true
+  },
+  "thermal_trace": {
+    "domain": "finite-volume positive thermal trace where U is an internal involution commuting with H",
+    "equal_magnitudes_iff": "one U eigenspace has zero thermal weight",
+    "free_zero_mode_subspace": {
+      "even": "8",
+      "odd": "8",
+      "ordinary": "16",
+      "with_sign": "0"
+    },
+    "full_gauge_projected_Hilbert_space_computed": false,
+    "interacting_example_H": "U_int N(N-1)/2, beta U_int=log(2) in the illustrative zero-mode Hamiltonian",
+    "interacting_occupancy_example": {
+      "even": "257/64",
+      "odd": "9/2",
+      "ordinary": "545/64",
+      "with_sign": "-31/64"
+    },
+    "magnitude_deficit": "Z(1) - |Z(U)| = 2 min(Z_even, Z_odd)",
+    "number_of_complex_zero_oscillators": 4
+  },
+  "version": "V128"
+}

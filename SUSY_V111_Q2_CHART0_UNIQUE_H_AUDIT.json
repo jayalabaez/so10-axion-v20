@@ -1,0 +1,202 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "a5732c8042a544de378727414ae323092cfa38eb7c9780f2f4ff29eb2c406465",
+    "test_sha256": "8cd9f2d982a2f57fb3cf665bbf30e1e12e1f0cf7848a4c1dc3f16c9368c4a9f0",
+    "test_v111_q2_chart0_unique_h_audit.py": "8d9b02aa4163188eab9d926710489d514c21ee348e480c4169b7b18b92329404",
+    "v111_q2_chart0_unique_h_audit.py": "9190454a5b9277385411dcc59d39978bd927f154f495b8c10fa5428ccf9eb936"
+  },
+  "core_sha256": "e005d99e228a3b1c79cdf42b7f089891ce82efa1eb50c6f8b5f5618146b7c6e9",
+  "cross_sector_scope_checks": {
+    "chart0_reduced_to_seven_parent_cores_plus_R0": true,
+    "identical_original_member_and_rank_torsion_frontier": true,
+    "no_gate_or_physical_parent_accepted": true,
+    "one_nonzero_p_resultant_against_ell3": true,
+    "v107_ell3_ell2_ell1_mu4_mu3_mu2_mu1_cores_recovered": true
+  },
+  "gate_ledger": {
+    "G1": "OPEN: no complete same-action microscopic parent or physical target geometry; the neutral independent-normal extension and a restricted parity cancellation ansatz now have exact obstructions.",
+    "G2": "OPEN: actual normal-covariant tensors/representations and a nonlinear QK/F/D supersymmetric vacuum remain missing; restricted component lines and a flat-normal mass patch are not that construction.",
+    "G3": "OPEN: the saved quotient, projectors and cover-lift obstruction are preserved; no admissible new global diagonal structure is supplied.",
+    "G4": "OPEN: the ordinary 6D Spin x P bare character is 9 mod 16, not cancelled by tested even-U degree-4 source refinements; full flavor/normal and relative inflow remain unconstructed.",
+    "G5": "OPEN: the restricted RP7 parity scout has not been promoted to the full physical normal-split Gammahat background category, global anomaly trivialization, gluing or regulator.",
+    "G6": "OPEN: no complete same-action mass/soft spectrum, threshold calculation or numerical unification solution is supplied.",
+    "G7": "OPEN: the reduced 4D parity test passes, but quantum status of the full compactification, Higgs-zero matching, actual odd masses, abundance and proton suppression remain unresolved.",
+    "G8": "OPEN: on regular chart 0, ell_4=0 fixes a unique h and ell_3=ell_2=ell_1=0 are required. Then C04,C03,C02,C01 force mu_4=mu_3=mu_2=mu_1=0. The remaining R0 condition at that h has a nonzero p-resultant against the V107 ell_3 core (R0 witnesses 42,23,1,85 mod101). Chart 0 is confined, not excluded. Chart 4, charts 3,2,1, zero-slope, Q1, target37/148 tails and exact rank remain unsolved."
+  },
+  "input_core_hashes": {
+    "v110_master": "3c8a2ef7655f6ed3c080a704467f60eba075c3f42cbc086bb852b0047d2fa33b",
+    "v110_route": "fc1e1616dec6fe21e909a8490fa79b2fc7ea05cfd4084344a981d28cd68b0f3d"
+  },
+  "next_required_action": {
+    "id": "F112_CHART4_COMMON_ZEROS_Q1_AND_COVARIANT_ACTION_REPAIR",
+    "parallel": "The full physics obligation remains unchanged: construct actual globally normal-covariant tensors or a lifted diagonal structure, then a same-action QK/F/D vacuum, full Gammahat anomaly/inflow and Higgs-zero matching. Solve the height37/148 global tails with primitivity and complete the soft spectrum, unification and cosmology. A formal tensor line or inverse eta character is not a constructed physical repair.",
+    "primary": "Compute a fixed-degree resultant chain for the four chart-4 projection polynomials, or advance Q1, or impose the remaining zero-slope tails on their confined (t,p) locus. A further t-resultant may confine or exclude a chart only with universal degrees; an X=1 emptiness inference is not a generic certificate. No isolated modular no-point search or equation count certifies emptiness."
+  },
+  "parent_obligation": "F111_REMAINING_REGULAR_CHARTS_CHART4_Q1_AND_COVARIANT_ACTION_REPAIR",
+  "primary_sources": [
+    {
+      "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+      "use": "Chapter4 gives the Sylvester resultant. V111 uses the explicit p-resultant of unique-h R0 against the V107 ell_3 core, with a fixed degree attained, not a modular affine no-point search."
+    },
+    {
+      "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+      "use": "The V105 ring conversion and V107 linear evaluations are reused. V111 only combines those evaluations at the unique h and slices the p-univariates."
+    },
+    {
+      "url": "https://arxiv.org/pdf/0907.0298",
+      "use": "The inherited elliptic-surface height framework is retained. This step confines regular chart 0 and does not change rank, height targets, or physical gates."
+    }
+  ],
+  "q2_chart0_unique_h": {
+    "bound_v105_helper_core": "feac12b210706c2d64b1a7a280f38b13412d45128864be4d31070557b185806c",
+    "bound_v110_helper_core": "4a7fd20b580633b5f4a323525b5316c29a9daf8b017e90202b566de17e6c26a5",
+    "chart0_reduction_theorem": {
+      "C0j_vanish_iff_mu_j_vanish_when_ell0_nonzero": true,
+      "chart0_requires_ell0_nonzero": true,
+      "checked_abstract_identity_residuals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "cleared_R0_is_a6_R0": true,
+      "on_earlier_ell_zero": "C04=ell0 mu4, C03=ell0 mu3, C02=ell0 mu2, C01=ell0 mu1",
+      "remaining_equations_after_unique_h": [
+        "ell_3=0",
+        "ell_2=0",
+        "ell_1=0",
+        "mu_4=0",
+        "mu_3=0",
+        "mu_2=0",
+        "mu_1=0",
+        "R0=0"
+      ]
+    },
+    "core_sha256": "ec0472011e753926aa3120b8250abe02f3c94d2c6efa7e5925f2ca0055523450",
+    "input_core_hashes": {
+      "v110_master": "3c8a2ef7655f6ed3c080a704467f60eba075c3f42cbc086bb852b0047d2fa33b",
+      "v110_route": "fc1e1616dec6fe21e909a8490fa79b2fc7ea05cfd4084344a981d28cd68b0f3d"
+    },
+    "preserved_frontier": {
+      "all_cubic_polynomial_x_sections_excluded": true,
+      "all_rational_sections_excluded": false,
+      "closed_gates": [],
+      "doubled_charge_conditional_section_height_S_F": [
+        37,
+        192
+      ],
+      "exact_original_rank_computed": false,
+      "nonzero_original_section_constructed": false,
+      "original_MW_torsion_order": 1,
+      "original_coefficient_member_changed": false,
+      "original_free_rank_lower_bound": 0,
+      "original_free_rank_upper_bound": 11,
+      "same_action_parent_accepted": false,
+      "target_height_or_primitive_generator_constructed": false,
+      "unit_charge_conditional_section_height_S_F": [
+        148,
+        768
+      ]
+    },
+    "primary_sources": [
+      {
+        "url": "https://math.berkeley.edu/~bernd/cbms.pdf",
+        "use": "Chapter4 gives the Sylvester resultant. V111 uses the explicit p-resultant of unique-h R0 against the V107 ell_3 core, with a fixed degree attained, not a modular affine no-point search."
+      },
+      {
+        "url": "https://docs.sympy.org/latest/modules/polys/internals.html",
+        "use": "The V105 ring conversion and V107 linear evaluations are reused. V111 only combines those evaluations at the unique h and slices the p-univariates."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0907.0298",
+        "use": "The inherited elliptic-surface height framework is retained. This step confines regular chart 0 and does not change rank, height targets, or physical gates."
+      }
+    ],
+    "regular_chart_0": {
+      "A1_and_A0_are_h_free": true,
+      "chart_excluded": false,
+      "chart_solved": false,
+      "equivalent_to": "ell_3=ell_2=ell_1=mu_4=mu_3=mu_2=mu_1=0, ell_0!=0, then R0=0 at that h",
+      "one_p_resultant_against_ell3_nonzero": true,
+      "pivot": "ell_4=ell_3=ell_2=ell_1=0 and ell_0!=0",
+      "proof": "On Q2, ell_4=0 fixes a unique h. Chart 0 also requires ell_3=ell_2=ell_1=0. Then C04=ell_0 mu_4, C03=ell_0 mu_3, C02=ell_0 mu_2 and C01=ell_0 mu_1, so on ell_0!=0 those vanishings force mu_4=mu_3=mu_2=mu_1=0. The remaining condition is R0 at that h. A1 and A0 are h-free, so R0 is the explicit combination A2 ev(mu_0)^2 - A1 a ev(ell_0) ev(mu_0) + A0 a^2 ev(ell_0)^2, which is a^6 R0. Seven V107 cores are recovered by hash. The uncleared R0 p-degree 45 is attained at t=2,3,5,7; the specialized Sylvester determinants against the ell_3 core are 42,23,1,85, hence nonzero and nonconstant in t. Chart 0 therefore lies in the common zeros of those seven parent cores and one further nonzero (t,p) condition. That locus is not proved empty. Charts 3,2,1, chart 4, zero-slope and Q1 are not decided here.",
+      "recovered_ell1_core_sha256": "dfd5f13b7b330eb7c0beaae91fb49ab58af019fd16cfb6155771254799716844",
+      "recovered_ell2_core_sha256": "9074ad132e4a9db11ec0d1387ba2224b7e78d0c30a277d3ad1ff3cc87ca0178d",
+      "recovered_ell3_core_sha256": "e20c41c1ccf06af83d55b0d55906f7f07d741513861c039370b0cbe0907020e5",
+      "recovered_mu1_core_sha256": "138532a636fa772a72a0538ffa4892e13e2c8db297746e17566191a0bf663b03",
+      "recovered_mu2_core_sha256": "7609602844ec70987d89db4261cd487e23b3ba03054f94f574aa344dd0b98ac1",
+      "recovered_mu3_core_sha256": "b6282acab9c9204216d6b4bcf62bc402a4aa242a1be55219f841b33d781cf934",
+      "recovered_mu4_core_sha256": "e6a3f0fb19271c1b0542cb73dcf68b212549cd2b43b2707a8d74f1b63bbaec35",
+      "recovered_v107_ell3_ell2_ell1_mu4_mu3_mu2_mu1_cores": true,
+      "uncleared_p_degrees": {
+        "R0": 45,
+        "ell3": 7
+      },
+      "unique_h_from_ell4": true,
+      "witnesses": [
+        {
+          "R0_Res_p_against_ell3_mod101": 42,
+          "R0_p_degree": 45,
+          "ell3_p_degree": 7,
+          "t": 2
+        },
+        {
+          "R0_Res_p_against_ell3_mod101": 23,
+          "R0_p_degree": 45,
+          "ell3_p_degree": 7,
+          "t": 3
+        },
+        {
+          "R0_Res_p_against_ell3_mod101": 1,
+          "R0_p_degree": 45,
+          "ell3_p_degree": 7,
+          "t": 5
+        },
+        {
+          "R0_Res_p_against_ell3_mod101": 85,
+          "R0_p_degree": 45,
+          "ell3_p_degree": 7,
+          "t": 7
+        }
+      ]
+    },
+    "schema": "v111_q2_chart0_unique_h_v1",
+    "status": "Q2_CHART0_REDUCED_TO_SEVEN_PARENT_CORES_AND_R0__CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+    "terminal_decision": {
+      "Q1_or_target_systems_solved": false,
+      "Q2_excluded": false,
+      "Q2_solved": false,
+      "actual_nonzero_original_section_constructed": false,
+      "bounded_F111_chart0_unique_h_step_completed": true,
+      "closed_gates": [],
+      "covariant_action_repair_constructed": false,
+      "original_exact_MW_rank_computed": false,
+      "same_action_microscopic_parent_accepted": false,
+      "theory_complete": false
+    },
+    "untouched_charts": {
+      "Q1_advanced": false,
+      "height_37_148_target_systems_solved": false,
+      "regular_chart_4_common_zeros_decided": false,
+      "regular_charts_3_2_1_excluded": false,
+      "zero_slope_excluded": false
+    }
+  },
+  "schema": "susy_v111_q2_chart0_unique_h_route_v1",
+  "scope": "Separate SUSY/C8 branch. Canonical V21 physical evidence, frozen historical files and all open gates are preserved. Correctness is not inferred from canonical hashes or self-consistent snapshots.",
+  "status": "V111_CHART0_UNIQUE_H_CONFINED_NOT_EXCLUDED__ALL_GATES_OPEN",
+  "terminal_decision": {
+    "Q1_or_target_systems_solved": false,
+    "Q2_excluded": false,
+    "Q2_solved": false,
+    "actual_nonzero_original_section_constructed": false,
+    "bounded_F111_chart0_unique_h_step_completed": true,
+    "closed_gates": [],
+    "covariant_action_repair_constructed": false,
+    "original_exact_MW_rank_computed": false,
+    "same_action_microscopic_parent_accepted": false,
+    "theory_complete": false
+  },
+  "version": "V111"
+}

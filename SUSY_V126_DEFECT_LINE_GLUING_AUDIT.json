@@ -1,0 +1,875 @@
+{
+  "H267_connected_defect_transgression": {
+    "four_sectors": {
+      "A0_T0": {
+        "P4_on_filling": "9*h**2 - 3*p1/8",
+        "S5_exponents_d_plus_and_d_minus_pi_i_theta": [
+          "3/4",
+          "1/4"
+        ],
+        "bulk_defect_and_correction_variations_mod_one": [
+          "3/8",
+          "7/8",
+          "1/2"
+        ],
+        "defect_index_on_divisor": "15*h**2/2 - 3*p1d/8"
+      },
+      "A0_T1": {
+        "P4_on_filling": "0",
+        "S5_exponents_d_plus_and_d_minus_pi_i_theta": [
+          "0",
+          "0"
+        ],
+        "bulk_defect_and_correction_variations_mod_one": [
+          "0",
+          "0",
+          "0"
+        ],
+        "defect_index_on_divisor": "0"
+      },
+      "A1_T0": {
+        "P4_on_filling": "0",
+        "S5_exponents_d_plus_and_d_minus_pi_i_theta": [
+          "0",
+          "0"
+        ],
+        "bulk_defect_and_correction_variations_mod_one": [
+          "0",
+          "0",
+          "0"
+        ],
+        "defect_index_on_divisor": "0"
+      },
+      "A1_T1": {
+        "P4_on_filling": "-2*h**2/3 + p1/24",
+        "S5_exponents_d_plus_and_d_minus_pi_i_theta": [
+          "1/6",
+          "5/6"
+        ],
+        "bulk_defect_and_correction_variations_mod_one": [
+          "3/4",
+          "7/8",
+          "7/8"
+        ],
+        "defect_index_on_divisor": "-h**2/2 + p1d/24"
+      }
+    },
+    "full_formula": "Choose a spin six-filling W of the closed base Y over BU(1) extending the determinant line L, with product collars for the boundary connections and metrics. Omega5Spin(BU(1)) vanishes. Extend B0 to a transverse section of L\u00b2 relative to its boundary, giving a four-divisor D with boundary Z. Use the actual finite-tagged packet F on Z and its finite-neutral version F0 on D. Let h be the normalized determinant Chern form, R the virtual rank and S the signed squared-charge sum. With P4=(S/2+R/6)h\u00b2-R p1(TW)/24, the full H267 exponent is xi_Z(F) + integral_W 2h P4 minus integral_D (S h\u00b2/2 - R p1(TD)/24), modulo one. The finite tags do not need to extend flat over W. Their rank-zero contribution is computed by the flat spin pushforward. Apply APS separately to the ordinary eF0 on Y and F0 on Z for the remaining difference. Changing either filling changes the corresponding index integral by an integer. The formula also applies with a transverse perturbation of B0 while keeping the original bulk operator fixed. It gives no physical spectrum for a singular vortex core.",
+    "intrinsic_boundary_transgression": "Away from Z put b=B0/|B0| and Gamma=-(b^-1 nabla_(L\u00b2) b)/(2 pi i). This gauge-invariant angular form is locally integrable at a transverse zero. Its meridian integral tends to -1 around a positively oriented sheet; its distributional derivative is 2h-delta_Z. Extend the same construction over W and its transverse zero divisor D. On D compare the ambient tangent connection with TD plus the complex normal connection induced from L\u00b2. Define d CS_p1=p1(TW)|D-p1(TD)-4h\u00b2. Stokes gives the connected correction integral_Y Gamma P4 - (R/24) integral_Z CS_p1. With product collars this uses only Y, the given Higgs and connection, the intrinsic metric on Z, and the tangent splitting via the normal derivative of the section. Transfer the normal unitary connection using its polar isometry. The two filling integrals fix the orientation and normalization of the expression. For empty Z the current is smooth and equals twice the geometrically normalized gamma.",
+    "nonzero_transgression_witness": "Take Y=S\u00b9 x CP\u00b9 x CP\u00b9 with its product spin structure. L has bidegree (1,1); choose B0 with smooth bidegree (2,2) zero curve, so Z is S\u00b9 times that curve. Hold the intrinsic metrics, spin structures and finite lines fixed and increase the determinant holonomy along the first circle by 1/32 turn in the V125 APS orientation. On the four-dimensional surface the spin index of L^k is k\u00b2. On the curve it is 4k since deg(L|curve)=4. Multiplying each index by its circle shift k/32 computes both variations independently by product Dirac. The bulk-minus-defect correction has exponents 1/2,0,0,7/8 in sector order.",
+    "unitary_connection_convention": "For the positively oriented complex divisor use h=i F_nabla/(2 pi), as in Freed-Lott (2-4). The normalized transgression from a sign-flat reference is therefore -(nabla-nabla0)/(2 pi i). For the literal V125 connection d+2 pi i t theta, the cubic Hopf exponent at t=1/2 is -K3/48. The entries printed in V125 instead apply to d-2 pi i t theta. They are conjugate. The parallel-Higgs result, mod-two signs and the K3 sign witness agree in the two conventions."
+  },
+  "Higgs_defect_fermion_phase": {
+    "H267_quotient_identity": "Write e=L-L^-1. In each marked sector xi_Y(H267)=xi_Y(e F) mod one for fixed connections. Charge conjugation on spin five-manifolds negates eta for a dual line, and the pure real sign lines have trivial exponentiated reduced eta. In sector 00 drop the dual pair L^4,L^-4. Factor out sigma. Replace 2L by L-L^-1, 2L\u00b3 by L\u00b3-L^-3, 3L\u00b2 by 3(L\u00b2-1), and rho L+rho^-1 L\u00b3 by rho(L-L^-3). Their sum is e times 2+3L+L\u00b2+L^-2+rho(1+L^-2). In sector 11 discard the dual pairs and write sigma(L^-2-1)=-e sigma L^-1. Both single-decoration spectra are entirely dual pairs. These are identities of five-dimensional eta phases modulo integers. They specify virtual coefficient bundles and do not assert physical mass terms for the projected fields.",
+    "H267_spin_Thom_packets": {
+      "A0_T0": {
+        "finite_eta_coordinates": [
+          0,
+          0,
+          4,
+          0,
+          2,
+          0
+        ],
+        "rows_k_r_p_count": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            -2,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            -2,
+            1,
+            1,
+            1
+          ]
+        ],
+        "signed_rank": 9,
+        "signed_squared_charge_sum": 15
+      },
+      "A0_T1": {
+        "finite_eta_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rows_k_r_p_count": [],
+        "signed_rank": 0,
+        "signed_squared_charge_sum": 0
+      },
+      "A1_T0": {
+        "finite_eta_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rows_k_r_p_count": [],
+        "signed_rank": 0,
+        "signed_squared_charge_sum": 0
+      },
+      "A1_T1": {
+        "finite_eta_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "rows_k_r_p_count": [
+          [
+            -1,
+            0,
+            1,
+            -1
+          ]
+        ],
+        "signed_rank": -1,
+        "signed_squared_charge_sum": -1
+      }
+    },
+    "comparison_sign": {
+      "boundary_scope": "On a four-dimensional wall a transverse zero locus is a surface. The three-dimensional relative eta is the anomaly of one two-dimensional complex chiral fermion twisted by Lambda and one oppositely chiral neutral fermion. Their gravitational chiral central charges cancel. This identifies an anomaly theory; a chosen microscopic surface operator and gluing on boundaries still require their own construction. Where B0 is nowhere zero the divisor term is the unit, leaving the original finite root sum unchanged. The construction uses a specified comparison sign in both terms and establishes cancellation on closed backgrounds.",
+      "identity": "For Lambda the flat sign of the chosen comparison lift lambda, the exact relative eta of Lambda-1 on Z obeys xi_Z(i*(Lambda-1))=xi_Y(e(Lambda-1)) =2 xi_Y((L-1)(Lambda-1))=<H lambda\u00b3,[Y]>/2 mod one. The middle identity also follows directly by charge conjugation of L^-1 with the real virtual coefficient Lambda-1; its pure spin-five eta vanishes. Thus the activated B0 defect phase supplies precisely the V125 extra sign. A plain mod-two integral of lambda\u00b3 on Z is always zero since its pushforward pairs with 2h mod 2. The induced spin eta retains the missing information.",
+      "pushed_flat_coordinates": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "sector_coefficients": {
+        "A0_T0": {
+          "coefficient_of_lambda_normal_eta_mod4": 0,
+          "z11_activation": 0
+        },
+        "A0_T1": {
+          "coefficient_of_lambda_normal_eta_mod4": 2,
+          "z11_activation": 1
+        },
+        "A1_T0": {
+          "coefficient_of_lambda_normal_eta_mod4": 2,
+          "z11_activation": 1
+        },
+        "A1_T1": {
+          "coefficient_of_lambda_normal_eta_mod4": 0,
+          "z11_activation": 0
+        }
+      },
+      "two_vortex_test": {
+        "both_sheets_eta_relative_mod_one": "1/2",
+        "geometry": "Use Y=RP\u00b3 x S\u00b2, L pulled back with degree one on S\u00b2, and a section of L\u00b2 with two simple positive zeros there. Z is two copies of round RP\u00b3 with the disk-induced spin choice. Lambda pulls back from primitive parity on RP\u00b3. Each sheet gives a fourth root phase i.",
+        "one_sheet_eta_relative_mod_one": "1/4",
+        "ordinary_mod_two_divisor_pairing": 0
+      }
+    },
+    "finite_tag_localization": "Set F0 equal to the packet with rho=sigma=1 at the same L. The flat part of the full H267 phase is exactly xi_Z(i*(F-F0)). Its independence of the chosen transverse representative follows also by a generic homotopy: the zeros in Y x I give a spin bordism between the two three-dimensional defects, the ambient lines extend and the rank-zero relative index density vanishes. This assigns a homotopy-invariant flat response by perturbation when the original section is singular. For the connected part, xi_Y(e F0) and xi_Z(i*F0) differ by a connection and metric transgression in general.",
+    "geometric_index": "For a transverse section B0 of L\u00b2 on a closed spin five-manifold Y, orient Z=B0^-1(0) by the transverse complex line. Its normal L\u00b2 has the specified spin root L. This induces the spin structure on Z. The complex Euler class is 1-L^-2; tensoring with L gives the spin Euler class e=L-L^-1. The Gysin image of a restricted bundle i*F in topological K theory is e F. A degree-zero flat relative differential K class pairs with ordinary spin K-homology, so the projection formula gives xi_Y(e G)=xi_Z(i*G) for any flat difference G, including an ambient flat difference multiplied by an ordinary K class. In the differential index formula the local transgression term for that difference vanishes because its Chern character form vanishes.",
+    "references": [
+      "https://arxiv.org/abs/0907.3508",
+      "https://math.berkeley.edu/~lott/ind.pdf",
+      "https://arxiv.org/abs/hep-th/9405012"
+    ]
+  },
+  "artifact_hashes": {
+    "susy_v126_defect_line_gluing_audit.py": "11a6229c17c423db15d688d681decaee56d4548bc67cf486e35abaad4664135b",
+    "test_susy_v126_defect_line_gluing_audit.py": "f4f16a1895ce8db77869d9c1c0a40574ac6024addaf8492f395c8583bbe63574",
+    "test_v126_combined_spin_periods.py": "682cfb67bf200b01167658f997d2833d4e795f18403b865efefdeed657ec1c07",
+    "test_v126_higgs_defect_eta.py": "ac6bd1c9c006beef24f8edc346d8fec31c5b4146c3b755902d385278a43dd0b1",
+    "test_v126_sign_line_gluing.py": "290a38598d970babebac232465f6420693c6bd7072691608503da78dd2532d4c",
+    "v126_combined_spin_periods.py": "a34fde0485e97ae27de23b518e2835e21fdbdaa65dbc1bbb958346ff004ace2f",
+    "v126_defect_transgression.py": "5121a18acecf4731fe2cf1bdd1c76504a7156b19c41f86aa652651bc0f7efaf5",
+    "v126_higgs_defect_eta.py": "009ce89a625fffe9bfba06b0d13440f4b20c4f8ee0ab41546ec1b68e6734d7e3",
+    "v126_sign_line_gluing.py": "827d231fe2067ade699efe7a15476c623a6dcc5bfa10179178e3eaadc9313263"
+  },
+  "bound_ancestor_cores": {
+    "V115": "1a8854e3216455b3b2e399abe4bfe2305a508ad5b638c45631950fd2540f37e1",
+    "V122": "165cee3d66789cc9d2cf608474c4dcc334072f6b9a3fc09da719b69c2d536bc9",
+    "V123": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+    "V124": "971e183a6c7f932c0f5f74562e9f49bb485fc811481093d5138ee7703d3c5757",
+    "V125": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0"
+  },
+  "combined_tangent_normal_spin_periods": {
+    "classifications": {
+      "V124_actual_inverse": {
+        "A0_T0": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "density": "0",
+          "minimum_positive_stack": 1,
+          "remaining_coefficients_A_Q_B_I": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "A0_T1": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "57/2",
+            "unit_external_flux": "-177/4"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "3/4"
+          },
+          "density": "54*c**2*x - 177*c*x**2/4 - 13*p1*x/24 + 127*x**3/24",
+          "minimum_positive_stack": 4,
+          "remaining_coefficients_A_Q_B_I": [
+            "108",
+            "-177/4",
+            "19/2",
+            "26"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            432,
+            -177,
+            38,
+            104
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "A1_T0": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-36",
+            "unit_external_flux": "-219/4"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "1/4"
+          },
+          "density": "33*c**2*x/2 - 219*c*x**2/4 + p1*x/16 - 97*x**3/16",
+          "minimum_positive_stack": 4,
+          "remaining_coefficients_A_Q_B_I": [
+            "33",
+            "-219/4",
+            "-12",
+            "-3"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            132,
+            -219,
+            -48,
+            -12
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "A1_T1": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-69/2",
+            "unit_external_flux": "-37"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "0"
+          },
+          "density": "-3*c**2*x/2 - 37*c*x**2 + 13*p1*x/48 - 289*x**3/48",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "-3",
+            "-37",
+            "-23/2",
+            "-13"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            -6,
+            -74,
+            -23,
+            -26
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "formal_all_three": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-21",
+            "unit_external_flux": "-68"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "density": "69*c**2*x/2 - 68*c*x**2 - 5*p1*x/48 - 163*x**3/48",
+          "minimum_positive_stack": 1,
+          "remaining_coefficients_A_Q_B_I": [
+            "69",
+            "-68",
+            "-7",
+            "5"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            69,
+            -68,
+            -7,
+            5
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "z00": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-99/2",
+            "unit_external_flux": "-95/4"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "1/4"
+          },
+          "density": "-39*c**2*x/2 - 95*c*x**2/4 + 7*p1*x/16 - 139*x**3/16",
+          "minimum_positive_stack": 4,
+          "remaining_coefficients_A_Q_B_I": [
+            "-39",
+            "-95/4",
+            "-33/2",
+            "-21"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            -156,
+            -95,
+            -66,
+            -84
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "z10": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "15",
+            "unit_external_flux": "-53/4"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "3/4"
+          },
+          "density": "18*c**2*x - 53*c*x**2/4 - p1*x/6 + 8*x**3/3",
+          "minimum_positive_stack": 4,
+          "remaining_coefficients_A_Q_B_I": [
+            "36",
+            "-53/4",
+            "5",
+            "8"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            144,
+            -53,
+            20,
+            32
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "z11": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "27/2",
+            "unit_external_flux": "-31"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "0"
+          },
+          "density": "36*c**2*x - 31*c*x**2 - 3*p1*x/8 + 21*x**3/8",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "72",
+            "-31",
+            "9/2",
+            "18"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            144,
+            -62,
+            9,
+            36
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        }
+      },
+      "bare_H267_inverse": {
+        "A0_T0": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "density": "0",
+          "minimum_positive_stack": 1,
+          "remaining_coefficients_A_Q_B_I": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": []
+        },
+        "A0_T1": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-9",
+            "unit_external_flux": "-13/2"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "1/2"
+          },
+          "density": "18*c**3 + 8*c**2*x - 3*c*p1/4 - 17*c*x**2/4 - p1*x/8 - 11*x**3/8",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "86",
+            "-53/2",
+            "-14",
+            "15"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            172,
+            -53,
+            -28,
+            30
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c",
+            "c",
+            "c",
+            "c",
+            "3*c - 2*x",
+            "3*c - 2*x",
+            "-c + 4*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "3*c - 4*x"
+          ]
+        },
+        "A1_T0": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-27/2",
+            "unit_external_flux": "-9"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "0"
+          },
+          "density": "18*c**3 + 21*c**2*x/2 - 3*c*p1/4 - 27*c*x**2/4 - 3*p1*x/16 - 33*x**3/16",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "11",
+            "-53",
+            "-95/2",
+            "-14"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            22,
+            -106,
+            -95,
+            -28
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "3*c + 2*x",
+            "3*c + 2*x",
+            "-c + 4*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "3*c - 4*x"
+          ]
+        },
+        "A1_T1": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-9/2",
+            "unit_external_flux": "-15/2"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "1/2"
+          },
+          "density": "58*c**3/3 + 5*c**2*x/2 - 5*c*p1/6 - 5*c*x**2 - p1*x/16 - 11*x**3/16",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "-25",
+            "-87/2",
+            "-59/2",
+            "-25"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            -50,
+            -87,
+            -59,
+            -50
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "3*c + 2*x",
+            "3*c + 2*x",
+            "c",
+            "c",
+            "c",
+            "c",
+            "3*c - 2*x",
+            "3*c - 2*x"
+          ]
+        },
+        "formal_all_three": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-27/2",
+            "unit_external_flux": "-23/2"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "1/2"
+          },
+          "density": "83*c**3/3 + 21*c**2*x/2 - 7*c*p1/6 - 8*c*x**2 - 3*p1*x/16 - 33*x**3/16",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "36",
+            "-123/2",
+            "-91/2",
+            "-12"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            72,
+            -123,
+            -91,
+            -24
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "3*c + 2*x",
+            "3*c + 2*x",
+            "c",
+            "c",
+            "c",
+            "c",
+            "3*c - 2*x",
+            "3*c - 2*x",
+            "-c + 4*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "3*c - 4*x"
+          ]
+        },
+        "z00": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-9/2",
+            "unit_external_flux": "-5"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "1/2",
+            "unit_external_flux": "0"
+          },
+          "density": "29*c**3/3 + 5*c**2*x/2 - 5*c*p1/12 - 15*c*x**2/4 - p1*x/16 - 11*x**3/16",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "-50",
+            "-35",
+            "-63/2",
+            "-27"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            -100,
+            -70,
+            -63,
+            -54
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "c + 2*x",
+            "3*c + 2*x",
+            "3*c + 2*x"
+          ]
+        },
+        "z10": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "-5/2"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "1/2"
+          },
+          "density": "29*c**3/3 - 5*c*p1/12 - 5*c*x**2/4",
+          "minimum_positive_stack": 2,
+          "remaining_coefficients_A_Q_B_I": [
+            "25",
+            "-17/2",
+            "2",
+            "2"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            50,
+            -17,
+            4,
+            4
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "c",
+            "c",
+            "c",
+            "c",
+            "3*c - 2*x",
+            "3*c - 2*x"
+          ]
+        },
+        "z11": {
+          "CP2_times_S2_periods": {
+            "topologically_trivial_external_line": "-9",
+            "unit_external_flux": "-4"
+          },
+          "CP2_times_S2_residues_mod_one": {
+            "topologically_trivial_external_line": "0",
+            "unit_external_flux": "0"
+          },
+          "density": "25*c**3/3 + 8*c**2*x - c*p1/3 - 3*c*x**2 - p1*x/8 - 11*x**3/8",
+          "minimum_positive_stack": 1,
+          "remaining_coefficients_A_Q_B_I": [
+            "61",
+            "-18",
+            "-16",
+            "13"
+          ],
+          "scaled_integer_coefficients_A_Q_B_I": [
+            61,
+            -18,
+            -16,
+            13
+          ],
+          "subtracted_genuine_Spin_c_twist_weights": [
+            "-c + 4*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "2*c - 2*x",
+            "3*c - 4*x"
+          ]
+        }
+      }
+    },
+    "domain_limit": "These levels test a proposed extension retaining the given polynomial, with free smooth combined-spin normal data. The marked affine flat normal calculation remains valid on its original backgrounds. New curvature terms from further internal structures or restricted geometry require a new test. The minimal multiples describe quantization of the indicated response and do not authorize changing the matter multiplicities.",
+    "residue_formulae": "Let E=integral x\u00b3 (even), Q=integral c x\u00b2. In the order z00,z11,z10 the actual inverse residues modulo one are (Q-E)/4, E/4, -Q/4. The formal sum over all three is integral. Only the activated pairs occur in the three decorated sectors. The corresponding bare negative H267 residues are E/4, 0, Q/2. Any genuine added Spin-c Weyl representation shifts the bare period by an integer. For the actual inverse all four sector periods are integral on a given W precisely when E and Q both vanish modulo four.",
+    "smooth_test_category": "W is a closed oriented six-manifold with a chosen spin structure on TW plus the real plane N, equivalently a Spin-c structure on TW of determinant N. Here x=c1(N) reduces to w2(TW). The determinant gauge line L is independent with c=c1(L). Substitute u=x/2 only in rational Chern-Weil forms. The common-line sector sums identify L and N at the three sites. This is a smooth test category.",
+    "sources": [
+      "https://web.math.ucsb.edu/~dai/book.pdf",
+      "https://arxiv.org/abs/hep-th/9405012"
+    ],
+    "spin_c_index_and_integral_basis": "Write J(v)=v\u00b3/6-v p1/24 and J_N(t)=J(x/2+t), the genuine Spin-c Dirac index density twisted by the indicated ordinary line. Set A=x c\u00b2/2, Q=c x\u00b2, B=x\u00b3/2, I=J_N(0). Then A=J_N(c)+J_N(-c)-2J_N(0), B=J_N(x)-3J_N(0). Integral periods of all four generators follow. On closed five-manifolds refine J_N by the exponentiated reduced eta of this Spin-c Dirac operator and Q by the integral differential cup of the three corresponding first Chern characters. At the stated multiple, the displayed integer combination (and the same multiple of the subtracted genuine indices) therefore gives an absolute closed response of the prescribed curvature. This construction fixes one refinement; independent flat terms and boundary data require separate checks.",
+    "witness_geometry": "On CP\u00b2 x S\u00b2 take a,b as positive hyperplane and sphere classes, a\u00b3=b\u00b2=0, integral a\u00b2b=1, p1=3a\u00b2 and w2=a mod 2. Both N choices a and a+2b are determinants of Spin-c structures. Indeed the almost complex determinant has class 3a+2b, which differs from either by twice a line class. The indicated c is realized by E_w=L plus 1, E_c trivial of rank three and K trivial in the connected reduced gauge group. The combined tangent-normal sign descends by D_geom and the gauge spin and external signs descend by KS. With other internal bundles trivial these data push to the old connected quotient. The normal is nonflat here. Realization by marked square-orbifold families, their stabilizer lifts, and a vacuum with these bundles is a separate geometric condition.",
+    "witnesses_x_and_c": {
+      "topologically_trivial_external_line": [
+        "a + 2*b",
+        "0"
+      ],
+      "unit_external_flux": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  "core_sha256": "3eafcdf40bfdb7de8674663bb012c2587c1e5c285cba3a76d5f07cbbdd164386",
+  "dynamical_surface_pair_test": {
+    "comparison_trivial_then_primitive": [
+      {
+        "charged_kernel_complex_dimension_all_sheets": 0,
+        "free_surface_partition_vanishes_without_insertions": false,
+        "neutral_kernel_complex_dimension_all_sheets": 0,
+        "unchanged_finite_wall_sum": "2"
+      },
+      {
+        "charged_kernel_complex_dimension_all_sheets": 4,
+        "free_surface_partition_vanishes_without_insertions": true,
+        "neutral_kernel_complex_dimension_all_sheets": 0,
+        "unchanged_finite_wall_sum": "2"
+      }
+    ],
+    "geometry_and_scope": "In a singly decorated sector take X=T\u00b2 x S\u00b2, the determinant line pulled back with degree two on S\u00b2 and a transverse section of its square with four simple positive zeros. The induced spin structure on each flat T\u00b2 sheet is the base one because the normal root is pulled back from the sphere. Choose it antiperiodic on the first circle and periodic on the second. Hold the old effective parity zero and the other finite data trivial. A minimal free realization as a dynamical charged chiral fermion and an opposite neutral one has no kernel at trivial comparison sign. A sign on the first circle makes the charged fermion periodic on both cycles on all four sheets. Its partition with no insertions then vanishes; the uncharged fermion stays invertible. Reversing both chiralities has the same kernel test. The original finite groupoid weight is 2 for both representatives since H=0 and the insertion vanishes. This distinguishes equality of effective anomaly lines from equality of a new dynamical free determinant. It excludes this elementary free addition at fixed backgrounds."
+  },
+  "existing_mass_symbol_test": {
+    "required_two_sheet_exponent": "1/2",
+    "test": "Fix effective parity and take rho trivial on the unit-flux RP\u00b3 x S\u00b2 probe. The pre-existing B0 H_uB H_dSigma mass has one weak doublet defect bundle, E_w L^-1. On each of the two RP\u00b3 sheets it is two trivial complex lines before any extra sign. A sign automorphism natural for the full U(2) weak group is scalar on the fundamental doublet. A uniform sign on both components would give exponent 2*(2/4)=1 in total; leaving both unchanged gives zero. Neither supplies the required half-integer. The original locked P action leaves these two mass partners parity even. A selected weak line or an additional surface sector would require further data. This rules out using this written mass symbol alone with the determinant and gauge bundle fixed.",
+    "two_sheet_doublet_exponents_for_unit_or_scalar_minus_one": [
+      "0",
+      "0"
+    ]
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "normalized_boundary_line_gluing": {
+    "RP3_times_T2_clutching_test": {
+      "four_sectors": {
+        "A0_T0": {
+          "combined_boundary_loop_holonomy": 1,
+          "invertible_cup_transgression_mod_one": "0",
+          "ordinary_inverse_ratio_eta_mod_one": "0"
+        },
+        "A0_T1": {
+          "combined_boundary_loop_holonomy": 1,
+          "invertible_cup_transgression_mod_one": "1/2",
+          "ordinary_inverse_ratio_eta_mod_one": "1/2"
+        },
+        "A1_T0": {
+          "combined_boundary_loop_holonomy": 1,
+          "invertible_cup_transgression_mod_one": "1/2",
+          "ordinary_inverse_ratio_eta_mod_one": "1/2"
+        },
+        "A1_T1": {
+          "combined_boundary_loop_holonomy": 1,
+          "invertible_cup_transgression_mod_one": "0",
+          "ordinary_inverse_ratio_eta_mod_one": "0"
+        }
+      },
+      "geometry": "On X=RP\u00b3 x S\u00b9_y take the RP\u00b3 generator for lambda and a trivial L. Clutch L over a time circle by a unit winding gauge transformation on S\u00b9_y. On the mapping torus RP\u00b3 x T\u00b2 the T\u00b2 Dirac index of L^k is k. The round RP\u00b3 reduced eta of the sign minus the unit is 1/4 in the V125 spin orientation. The actual signed Weyls thus give sum k*n*(nu mod 2)/4, while the cup term pairs y t lambda\u00b3 to one.",
+      "local_Dai_Freed_exponents": {
+        "z00": "1/2",
+        "z10": "1/2",
+        "z11": "0"
+      }
+    },
+    "V121_partition_on_V125_witness_for_two_representatives": [
+      2,
+      2
+    ],
+    "cochain_boundary_line": "Pull back a universal cocycle representative of d H lambda\u00b3. Its transgressed line on X has generators given by fundamental cycles. Shifting a cycle by the boundary of a five-chain multiplies the generator by the cocycle sign on that chain. A bordism acts by evaluating the cocycle on a relative fundamental chain with the prescribed endpoint cycles. Cocycle closure gives independence of representatives with the corresponding line identifications and composition under gluing. This is an invertible background theory; the V121 sum over ell keeps its original weights.",
+    "nonvanishing_Higgs_bridge_test": {
+      "b_a_lambda_t": [
+        1,
+        0
+      ],
+      "b_t_lambda_a": [
+        0,
+        1
+      ],
+      "interpretation": "The unit phase of a nowhere-zero B0 in L\u00b2 determines a sign reduction b of L. The endpoint examples take L to be the sign line b with its flat connection and B0 the parallel unit section of its square. If B0 remains nonzero along a comparison five-bordism, both b and lambda extend. The two displayed characteristic numbers must then be equal at its ends by Stokes' theorem. Each witness has one nonzero number; both vanish at lambda=0. Thus every bridge to the zero-sign reference for either example must leave this everywhere-nonzero Higgs subcategory. A transverse extension allowing interior zeros is still available.",
+      "ordered_pairings": [
+        "integral(b\u00b3 lambda)",
+        "integral(b lambda\u00b3)"
+      ],
+      "spin_wall": "RP\u00b3 x S\u00b9, a the RP\u00b3 generator and t the S\u00b9 generator",
+      "zero_lambda_at_either_reference": [
+        0,
+        0
+      ]
+    },
+    "normalized_section_on_all_closed_four_walls": "Write x=(X,L,lambda) and x0=(X,L,0). Relative degree-four bordism gives a five-bordism W from x0 to x extending L and the flat sign. Interpolate connections and metrics from the prescribed product collars; lambda is a discrete bundle. R(x0) has the canonical comparison unit and its transport along W defines a unit of R(x). For two bordisms with the same boundaries, glue one to the reverse of the other and close the remaining boundary. The trace of the resulting comparison is one from the closed character. Unitary even lines therefore give equal maps. For a morphism x to y, compare its composition with W_x to W_y composed with that morphism at lambda=0; both have the same endpoints. The units are natural under this map, under symmetries and under disjoint union. The normalization at all lambda=0 inputs fixes the section uniquely. For two choices of sign lift the unit-to-unit identifications compose transitively. This supplies a normalized trivialization on this ordinary bordism category, including nonbounding individual X. Physical spectator backgrounds can be pulled back along the forgetful functor because R only involves the spin background, L and lambda; they need not extend across an auxiliary W.",
+    "ratio_functor": "Fix the marked spatial sector d=alpha+tau mod two and a sign reduction of the common horizontal normal root M. Write E(M) for the signed V124 lines of the ordinary inverse, summed over active physical strata. Use the relative Dai\u2013Freed theory DF(E(M))/DF(E(1)). Multiply it by the invertible cochain theory obtained by transgressing the universal cocycle d H lambda\u00b3. The result R is a functor on spin five-bordisms with closed four-dimensional boundaries equipped with L and lambda. On any such closed five-manifold its value is one by the V124 identity. Flat sign twists leave each ordinary Chern-character form unchanged, so the local index density of the ratio vanishes. Their four-dimensional Dirac indices agree as integers, so the ratio determinant lines are even. The cohomological theory is also even.",
+    "relative_degree_four": {
+      "argument": "For (BU(1) x BC2, BU(1)) write s=lambda and h=c1(L) mod two. The relative mod-two cohomology basis consists of monomials with positive s-power. Integral relative H4 vanishes by Kunneth since BC2 has reduced integral homology in positive odd degrees and BU(1) has free even homology. The spin coefficients through degree four are Z,F2,F2,0,Z. The only possible total-four terms are (3,1) dual to s^3,sh and (2,2) dual to s\u00b2. On the first two homology rows d2 is dual to Sq\u00b2 with reduction of an integral source. Sq\u00b2(s\u00b3)=s\u2075 and Sq\u00b2(sh)=sh\u00b2 are detected by integral RP5 and RP1 x CP2 homology. Sq\u00b2(s\u00b2)=s\u2074 is detected by the mod-two RP4 cycle. Each target is exhausted, giving zero relative bordism. The section lambda=0 of the forgetful map therefore induces an isomorphism in degree four. The two free ordinary generators may be detected by signature/16 and c1(L)^2/2.",
+      "d2_into_2_2_from_mod_two_4_1": [
+        [
+          1,
+          0
+        ]
+      ],
+      "d2_into_3_1_from_integral_5_0": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "relative_spin_bordism_group_in_degree_four": "0"
+    },
+    "scope": "The restricted invertible counterterm and its determinant lines are specified as an effective relative theory. The lift-dependent modification of the V121 root sum tested in V125 remains excluded. The construction applies to ordinary five-bordisms between closed four-walls in a fixed marked sector. A theory of corners, a regulator where isotropy changes, an extension to unrestricted normal connections and realization by the original tensor or defect action need additional structure.",
+    "sources": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/html/2311.18023#S3",
+      "https://arxiv.org/abs/1905.05391"
+    ],
+    "three_corner_bridge_test": {
+      "pairing_for_trivial_and_primitive_circle_sign": [
+        0,
+        1
+      ],
+      "reason": "The mod-two characteristic number integral(lambda H) on the closed spin three-corner is invariant under four-bordism of these bundles by Stokes' theorem. A primitive comparison sign along the circle gives one; the zero sign gives zero. Therefore the bridge-to-zero construction used for four-walls cannot be repeated on every three-corner. Other choices of corner data and other extended trivializations require a separate analysis.",
+      "spin_corner": "S\u00b9 x S\u00b2 with determinant degree one on the sphere"
+    },
+    "transverse_section_on_a_comparison_bordism": "If the boundary data include transverse B0 sections of L\u00b2, copy them to the product collars of the comparison five-bordism W. Extend them as a smooth section of the extended L\u00b2 using a cutoff, then perturb in the interior relative to the collars to achieve transversality. Its zero set is a compact oriented three-bordism between the two boundary zero surfaces. The derivative identifies the oriented normal plane with L\u00b2 there; its specified square root L and the ambient spin structure give the induced spin structure on the defect. This extension permits zeros in the interior. Extra defect data or a requirement of a nowhere-zero interpolation would require their own extension tests."
+  },
+  "normalized_combined_defect_rule": "Replace the transgressed cup in the comparison theory by the inverse of the Dai-Freed theory of Lambda-1 on the induced Higgs divisor, with multiplicity d=alpha xor tau. Their closed actions agree by spin Thom pushforward. The surface determinant parity of the flat virtual difference is zero by its two-dimensional index. On lambda=0 the divisor theory has the tautological unit. A transverse boundary section extends over any comparison bordism after relative perturbation, and its zero set glues on product collars. The degree-four relative bordism calculation and the even-line gluing law therefore give the same normalized comparison trivialization for this defect realization, allowing zeros along the bordism. The V121 finite wall sector is evaluated on effective parity with its original weights.",
+  "ordinary_inverse_minus_defect_mapping_torus_exponents": {
+    "A0_T0": "0",
+    "A0_T1": "0",
+    "A1_T0": "0",
+    "A1_T1": "0"
+  },
+  "parent_core_sha256": "986d5f9096bcafd8c4368c606217ec97871e7450b6f579bb2cf38b73737bacc0",
+  "schema": "susy_v126_defect_line_gluing_v1",
+  "terminal_decision": {
+    "closed_gates": [],
+    "effective_comparison_line_glues_over_five_bordisms_of_closed_four_walls": true,
+    "existing_weak_doublet_symbol_alone_supplies_the_extra_sign": false,
+    "full_projected_H267_phase_expressed_on_transverse_Higgs_defect_with_transgression": true,
+    "same_action_regulator_or_arbitrary_stabilizer_gluing_established": false
+  },
+  "version": "V126"
+}

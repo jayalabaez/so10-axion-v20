@@ -1,0 +1,721 @@
+{
+  "artifact_hashes": {
+    "susy_v124_normal_holonomy_audit.py": "59ee0e1a2374ad84e1f67a8cf7c6cb94932bd7cafc34242a86cf2a985c0525a6",
+    "test_susy_v124_normal_holonomy_audit.py": "4edbda20fc6807c09e7b4973923be792b382b725cdda67c4e9185387be7e9815",
+    "test_v124_full_trace_check.py": "f48c1deff3b2d5e076a915c41aea257be620036f52e201ccc4ca1340b80b8ccc",
+    "test_v124_marked_affine_normal.py": "454624f93641f0502ecc0013ef869417a03d2068782c803f11ef66952f4cc066",
+    "test_v124_mixed_normal_character.py": "7ecfe7274560f2be3a38c89b6ead250ef5d1538c895496553f8babd74b3d1ede",
+    "v124_full_trace_check.py": "e7c1cea633b2943b57f3b6ab042a7e786265064e37fd6b9fecad7a43bbc286ca",
+    "v124_marked_affine_normal.py": "da37e2f7c7b74a5aba9eb5f57682579971e75433f51ef83a26ea480570d93740",
+    "v124_mixed_normal_character.py": "71bbd680363cc355e7646ad73935803dc6514d5ab3a170817ae3ee4b605ca833",
+    "v124_parity_normal_response.py": "b062e51d60720070f258d2bb5d6f6f6752be318e1e2d7eec9ed55283417e4445"
+  },
+  "core_sha256": "971e183a6c7f932c0f5f74562e9f49bb485fc811481093d5138ee7703d3c5757",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "independent_full_trace": {
+    "H267_complex_halves_all_and_parity_odd": [
+      267,
+      240
+    ],
+    "conventions": "Use both symplectic halves in the trace of H^j Q^d (P^j-1), with the half-angle H restored from each full V122 stabilizer matrix. Differentiate the reciprocal normal denominator and apply the 1/8 reality and quotient normalization. This bypasses the V123 phase multiplicity calculation.",
+    "full_matrix_cover_shifts": {
+      "z00": {
+        "f3": "-232/3",
+        "f_p1T4": "5/6",
+        "x2_f": "15/2",
+        "x3": "11/16",
+        "x_f2": "-10",
+        "x_p1T4": "1/16"
+      },
+      "z01": {
+        "f3": "-116/3",
+        "f_p1T4": "5/12",
+        "x2_f": "5/4",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z10": {
+        "f3": "-116/3",
+        "f_p1T4": "5/12",
+        "x2_f": "5/4",
+        "x3": "0",
+        "x_f2": "0",
+        "x_p1T4": "0"
+      },
+      "z11": {
+        "f3": "-200/3",
+        "f_p1T4": "2/3",
+        "x2_f": "6",
+        "x3": "11/8",
+        "x_f2": "-32",
+        "x_p1T4": "1/8"
+      }
+    },
+    "normal_linear_moments_by_physical_stratum": {
+      "z00": {
+        "carried_by_actual_packet": 24,
+        "required_additional_Weyls": -21,
+        "required_all_Weyls": 3
+      },
+      "z10": {
+        "carried_by_actual_packet": -8,
+        "required_additional_Weyls": 8,
+        "required_all_Weyls": 0
+      },
+      "z11": {
+        "carried_by_actual_packet": -12,
+        "required_additional_Weyls": 18,
+        "required_all_Weyls": 6
+      }
+    },
+    "scope": "The moments 3, 6, 0 apply to all Weyls in the curvature repair or to extra fields following a normal-neutral packet. With the actual normal dressing the extra fields require -21, 18, 8. The two versions agree modulo four and give the same V123 quarter phases and disk signs."
+  },
+  "marked_affine_normal": {
+    "C8_disk_toggle_exponents_by_root_power": {
+      "0": [
+        "0"
+      ],
+      "1": [
+        "0",
+        "1/2"
+      ],
+      "4": [
+        "0"
+      ]
+    },
+    "all_17_insensitive_to_horizontal_root_choice": true,
+    "derivative_after_rebasing": "An oriented affine marked transition has derivative J^k. Compose it with the inverse vertical J^k gauge identification. The horizontal derivative becomes the identity. At z10 and z01 the two permutations cancel as well. This uses the distinguished product flat connection and the V123 compensated internal deck lift.",
+    "equivariant_square_root_solutions_for_primitive_normal_at_inertia": {
+      "2": [],
+      "4": []
+    },
+    "inertia_root_scope": "An ordinary equivariant line on B C_n cannot square to the primitive normal character for n=2 or 4, since 2r=1 mod n has no solution. A chosen smooth-cover root or the relative horizontal sign is different data. Only an appropriate combined module, such as the separately specified compensated V123 spin/R module, may descend.",
+    "intrinsic_packet_root_weights": {
+      "z00": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "z10": [
+        0,
+        0,
+        0,
+        0,
+        -4,
+        -4
+      ],
+      "z11": [
+        8,
+        -4,
+        -4,
+        -4,
+        -8
+      ]
+    },
+    "ordinary_curvature_inverse_on_horizontal_sign_root": {
+      "calculation": "Use the negative of V123's specified signed line-index decomposition including its intrinsic packet corrections. Each line L^k M^nu contributes k*(nu mod 2) modulo four to xi((L-1)(M-1)). The only other tags in this ordinary inverse are trivial. For T(u,c), ML and ML^-1 are conjugate, and M is real. T(c,u) contributes twice the generator; J(u) and U(u) are real-line terms and the packet powers nu are even. Twice this eta generator gives the V122 sign paired with H*lambda^3. On RP\u00b3 x S\u00b2 choose lambda primitive on RP\u00b3 with the disk-induced spin structure and L of degree one on S\u00b2. The generator has eta 1/4 and the displayed signs are detected.",
+      "four_sectors": {
+        "A0_T0": {
+          "RP3_x_S2_exponent_mod1": "0",
+          "eta_coordinate_mod4": 0
+        },
+        "A0_T1": {
+          "RP3_x_S2_exponent_mod1": "1/2",
+          "eta_coordinate_mod4": 2
+        },
+        "A1_T0": {
+          "RP3_x_S2_exponent_mod1": "1/2",
+          "eta_coordinate_mod4": 2
+        },
+        "A1_T1": {
+          "RP3_x_S2_exponent_mod1": "0",
+          "eta_coordinate_mod4": 0
+        }
+      },
+      "local_eta_coordinate_on_xi_(L-1)(M-1)_mod4": {
+        "z00": 2,
+        "z10": 2,
+        "z11": 0
+      },
+      "normalization": "This compares the isolated ordinary inverse for sign root M to the same inverse at M=1, holding L fixed. In a finite-holonomy ratio that changes only rho and sigma with the same geometry, root, spatial sector and L on both sides, this ordinary factor cancels. An absolute H267 eta invariant with general normal holonomy and microscopic gluing are separate calculations.",
+      "restricted_phase_relative_to_M_trivial": "(-1)^((alpha+tau)*integral(H*lambda^3))"
+    },
+    "oriented_affine_normalizer": {
+      "allowed_translation_numerators_over_two": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "derivation": "For F(x)=Bx+d on the square torus, B is in SL(2,Z) and conjugates J to J or its inverse. The commuting matrices have determinant a\u00b2+b\u00b2 and the anticommuting matrices have determinant minus that square sum. Determinant one forces B=J^k. The translation must satisfy (I-J)d integral. Its two residue classes are zero and (1/2,1/2). The latter exchanges z00 and z11. Their order-four determinant inertias differ, and the marking fixes each. Every allowed geometric transition therefore acts by a vertical rotation.",
+      "fixed_label_subgroup_order": 4,
+      "quarter_turn_matrices": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      ],
+      "unmarked_oriented_affine_normalizer_order": 8
+    },
+    "pure_parity_normal_product_at_trivial_determinant_and_rho": "For any flat sign root M and parity line sigma, the three lines sigma*M, sigma, M are all signs. Each rank-zero pure sign eta vanishes on spin five-manifolds by the V122 character. Additivity then gives xi((sigma-1)(M-1))=0.",
+    "raw_smooth_cover_root": "On the smooth torus cover the normal has C4 character t. When it lifts to a flat C8 character, choose one lift for the compensating rotation. Any second lift projects to the same t, so their ratio is a horizontal sign character classified by H\u00b9(Y;C2). A common lift gives the trivial horizontal root. The actual tangent/R compensation still requires the trivialization of the horizontal Sigma*r product in V123.",
+    "relative_horizontal_root_exponents_mod8": [
+      0,
+      4
+    ],
+    "scope": "This geometric result assumes marked oriented affine transitions, a product flat normal connection and V123's internal and spin/R choices for the packet statement. It does not classify arbitrary lifts or non-affine atlas changes. Independent normal lines and connections can still carry V123's torsion sign on a larger domain."
+  },
+  "parent_core_sha256": "be0cff89f74c3c2d8d103578f15bbd8c6791b93fd0e111a398b64364b4684cf4",
+  "parity_tagged_inverse": {
+    "classification_on_U1_M_times_C2": "Ordinary central C2 covering groups on this two-factor slice have extension classes 0, u mod 2, p^2, u mod 2 + p^2 in H^2(B(U1 x C2);F2). For the normal and diagonal covers use M=Q^2 and M=Q^2 sigma respectively. For p^2 the parity line is the square of a primitive C4 line. Each nontrivial single C2 cover leaves an order-two character from g. Either a fourth root of M or a square root and a simultaneous parity lift kills g on liftable backgrounds. The split extension has a section. This classification concerns the independent spin test group and this one character.",
+    "cover_pullbacks_of_one_generator": {
+      "double_normal": {
+        "lens_times_unit_flux_exponent_mod_one": "1/2",
+        "one_line_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "order": 2
+      },
+      "double_normal_and_lifted_parity": {
+        "lens_times_unit_flux_exponent_mod_one": "0",
+        "one_line_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": 1
+      },
+      "double_normal_diagonal_parity": {
+        "lens_times_unit_flux_exponent_mod_one": "1/2",
+        "one_line_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "order": 2
+      },
+      "fourth_normal": {
+        "lens_times_unit_flux_exponent_mod_one": "0",
+        "one_line_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": 1
+      },
+      "lifted_parity_C4": {
+        "lens_times_unit_flux_exponent_mod_one": "1/2",
+        "one_line_coordinates": [
+          0,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        "order": 2
+      },
+      "split_trivial_extension": {
+        "lens_times_unit_flux_exponent_mod_one": "1/4",
+        "one_line_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": 4
+      }
+    },
+    "exact_flat_inverse": "Let g=xi((sigma-1)(M-1)). For coefficient q the factor exp(-2 pi i q g) removes the finite change due to tagging the inverse, at fixed ordinary connections. The virtual product has zero local index density. This is an explicit spin response on closed five-manifolds; a boundary field realizing it in the original action needs its own construction.",
+    "physical_strata": {
+      "z00": {
+        "additional_signed_normal_linear_moment": -21,
+        "coefficient_of_parity_normal_generator_mod4": 3,
+        "inverse_signed_lines_k_nu_count": [
+          [
+            -1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            -6
+          ],
+          [
+            1,
+            -1,
+            -15
+          ],
+          [
+            1,
+            0,
+            34
+          ],
+          [
+            1,
+            1,
+            -10
+          ],
+          [
+            1,
+            4,
+            -4
+          ],
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            3,
+            4,
+            -2
+          ]
+        ],
+        "mixed_k_squared_nu_moment": -78
+      },
+      "z10": {
+        "additional_signed_normal_linear_moment": 8,
+        "coefficient_of_parity_normal_generator_mod4": 0,
+        "inverse_signed_lines_k_nu_count": [
+          [
+            1,
+            -1,
+            -5
+          ],
+          [
+            1,
+            0,
+            10
+          ],
+          [
+            1,
+            1,
+            -5
+          ],
+          [
+            3,
+            -4,
+            -2
+          ],
+          [
+            3,
+            0,
+            2
+          ]
+        ],
+        "mixed_k_squared_nu_moment": 72
+      },
+      "z11": {
+        "additional_signed_normal_linear_moment": 18,
+        "coefficient_of_parity_normal_generator_mod4": 2,
+        "inverse_signed_lines_k_nu_count": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            16
+          ],
+          [
+            -1,
+            8,
+            -1
+          ],
+          [
+            0,
+            1,
+            -2
+          ],
+          [
+            0,
+            2,
+            -12
+          ],
+          [
+            1,
+            -1,
+            -12
+          ],
+          [
+            1,
+            0,
+            24
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            2,
+            -4,
+            -3
+          ],
+          [
+            2,
+            0,
+            3
+          ],
+          [
+            3,
+            -8,
+            -1
+          ],
+          [
+            3,
+            0,
+            1
+          ]
+        ],
+        "mixed_k_squared_nu_moment": 144
+      }
+    },
+    "remaining_physics": "These phases compare parity-tagged and untagged choices for a curvature inverse. They do not specify the normal-dependent eta of the underlying H267 orbifold operator or its microscopic tensor regulator.",
+    "sectors_for_a_common_independent_M_and_sigma": {
+      "A0_T0": {
+        "C8_disk_eta_mod_one": "0",
+        "RP3_times_S2_eta_mod_one": "0",
+        "common_normal_character_mod4": 0
+      },
+      "A0_T1": {
+        "C8_disk_eta_mod_one": "0",
+        "RP3_times_S2_eta_mod_one": "1/2",
+        "common_normal_character_mod4": 2
+      },
+      "A1_T0": {
+        "C8_disk_eta_mod_one": "1/2",
+        "RP3_times_S2_eta_mod_one": "1/4",
+        "common_normal_character_mod4": 1
+      },
+      "A1_T1": {
+        "C8_disk_eta_mod_one": "1/2",
+        "RP3_times_S2_eta_mod_one": "3/4",
+        "common_normal_character_mod4": 3
+      }
+    },
+    "universal_for_rho_neutral_tagged_line_inverses": "Take any signed Weyl-line inverse of the displayed curvature with trivial rho and uniform parity tag. Its finite-normalized character has coefficients sum(k) mod 4, sum(nu) mod 4, sum(k*nu) mod 2 on yz, yw, yzw. The mixed gravitational coefficients fix both linear moments. The cubic c^2 u coefficient fixes sum(k^2*nu), congruent to sum(k*nu) mod 2. Thus the same single mixed character occurs for every such inverse. If rho tags are allowed, restricting rho to one gives this necessary test."
+  },
+  "schema": "susy_v124_normal_holonomy_v1",
+  "terminal_decision": {
+    "V123_projected_wall_and_local_curvature_reproduced": true,
+    "arbitrary_equivariant_H267_eta_or_microscopic_gluing_established": false,
+    "closed_gates": [],
+    "common_root_parity_tagged_inverse_orders_by_sector": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "finite_effect_of_dressing_the_17_fields_on_independent_spin_tests": "trivial",
+    "primitive_C8_probe_is_a_rebased_marked_horizontal_root": false
+  },
+  "two_line_finite_normalization": {
+    "basis": [
+      "xi(x)",
+      "xi(x*y)",
+      "xi(x*z)",
+      "xi(x*z^2)",
+      "xi(y*z)",
+      "xi(x*y*z)",
+      "xi(x*w)",
+      "xi(x*w^2)",
+      "xi(y*w)",
+      "xi(x*y*w)",
+      "xi(x*z*w)",
+      "xi(y*z*w)"
+    ],
+    "definition": "On a closed spin five-manifold let L,M be two ordinary unitary lines with connection, rho and sigma flat lines of orders dividing four and two. The finite-normalized eta subtracts the same lines with both finite tags trivial. The normal-dependent change further subtracts the M=1 result. Here x=rho-1, y=sigma-1, z=L-1, w=M-1.",
+    "derivation": "The spin bordism AHSS for BU(1)^4 has only H4(-;F2) in total degree five. The outgoing d2 on this ten-dimensional term is dual to Sq^2 on degree two, of rank four. The incoming d2 from integral H6 has rank six, since Sq^2(t_i*t_j)=t_i^2*t_j+t_i*t_j^2 for i<j and Sq^2(t_i^2)=0. Consequently the four underlying lines extend on a common spin filling, with connections unconstrained in the interior. The degree-six index of any product of four line differences vanishes. Use the V122 reduction on each ordinary line alone. The additional piece is (rho^r sigma^p-1)(L^k-1)(M^nu-1). Only its cubic part k*nu*(r*x+p*y)*z*w contributes. Each cubic is the integral differential cup of the three first Chern classes. Its evaluation is the finite line holonomy class in H^1(R/Z) paired with c1(L)c1(M), so its order divides four or two respectively.",
+    "index_references": [
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/0907.3508"
+    ],
+    "interpretation": "For each projected V123 packet, the tagged normal reweighting eta equals the connected untagged normal reweighting eta modulo one. This identity holds for arbitrary ordinary L,M connections, including torsion, on the independent spin test domain. It supplies the exact finite refinement of the packet contribution to the V123 curvature inverse on that domain. Additional Weyls proposed to cancel the raw normal curvature still face the separate V123 torsion test.",
+    "line_generated_character_group_order": 1048576,
+    "one_line_rule": "Use the six V122 coordinates at k. Append its last four coordinates at nu, followed by r*k*nu and p*k*nu modulo four and two.",
+    "orders": [
+      4,
+      2,
+      8,
+      2,
+      4,
+      2,
+      8,
+      2,
+      4,
+      2,
+      4,
+      2
+    ],
+    "physical_packets": {
+      "z00": {
+        "full_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal_and_cross_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weights_k_nu_r_p": [
+          [
+            1,
+            4,
+            1,
+            1
+          ],
+          [
+            1,
+            4,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            0,
+            1
+          ],
+          [
+            1,
+            4,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            1
+          ]
+        ]
+      },
+      "z10": {
+        "full_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal_and_cross_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weights_k_nu_r_p": [
+          [
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            -4,
+            0,
+            1
+          ],
+          [
+            3,
+            -4,
+            0,
+            1
+          ]
+        ]
+      },
+      "z11": {
+        "full_relative_eta_coordinates": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal_and_cross_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weights_k_nu_r_p": [
+          [
+            -1,
+            8,
+            1,
+            1
+          ],
+          [
+            2,
+            -4,
+            0,
+            1
+          ],
+          [
+            2,
+            -4,
+            0,
+            1
+          ],
+          [
+            2,
+            -4,
+            0,
+            1
+          ],
+          [
+            3,
+            -8,
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    "scope": "The group order refers to characters generated by these Weyl line twists. The full equivariant H267 normal eta, realization of independent horizontal lines on a given orbifold atlas, and microscopic gluing require separate input.",
+    "separation": "Restrict M=1 to separate the six V122 coordinates. Set L=1 and use the same V122 probes with M in place of L to separate the four additional one-line coordinates. With those coefficients zero, use S1 x S2 x S2 with c1(L) and c1(M) the respective unit sphere fluxes. A unit rho holonomy on S1 detects xi(x*z*w)=1/4, and a unit sigma holonomy instead detects xi(y*z*w)=1/2. The other finite line is trivial in each experiment. These tests attain both orders independently. Every displayed generator is an integer sum of finite-normalized line etas, giving the indicated order for their generated subgroup."
+  },
+  "verified_additional_projected_modes": {
+    "A0_T0": 0,
+    "A0_T1": 11,
+    "A1_T0": 11,
+    "A1_T1": 12
+  },
+  "version": "V124"
+}

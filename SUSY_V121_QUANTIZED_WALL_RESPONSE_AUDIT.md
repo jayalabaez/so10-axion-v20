@@ -1,0 +1,33 @@
+# V121 Quantized wall responses for the reconstructed theory
+
+A finite wall sector cancels the inherited split anomaly with the original horizontal gauge group and light particle spectrum. Its partition function is allowed to vanish and is forced to do so on some original backgrounds. The bulk reconstruction and its exact ordinary smooth relative cancellation are retained. An eight-Weyl defect spectrum is a separate cancellation with extra light modes.
+
+## Finite wall theory on the split background
+
+Write `H=r₂c₁(L₂)`, `C=r₂c₁(E_c)`, `A=a mod 2` for the order-four line, and `p` for parity. The split spin-five character is `(−1)^∫HΛ` with `Λ=A C+p³`. On the four-dimensional wall, sum over degree-one mod-two cochains `ell` with `δell=H`, weighted by `(−1)^∫ell Λ` and inverse gauge automorphism count. The coboundary `δ(ell Λ)=HΛ` supplies the inverse character. A dual description sums degree-two cochains `B` with `δB=Λ`, weighted by `(−1)^∫HB` and the two-groupoid measure. Both admit all original bundles as background inputs and require lift data for each contribution. [Spin symmetry extension and finite integration](https://arxiv.org/html/1905.05391#S2.SS4)
+
+The closed partition of either description vanishes unless both `[H]` and `[Λ]` are zero. If both vanish, the weights agree by `δ(ell B)=HB+ell Λ`. Their nonzero magnitudes differ by `2^χ`. Some zeros follow directly from the anomaly line. On S²×S², a constant primitive D_R gauge automorphism with `H` and `C` on distinct spheres gives −1 on its mapping torus. On T⁴, a continuous gauge transformation of one weak determinant summand creates a unit time-circle determinant clutch and also gives −1. Any gauge-natural inverse-anomaly partition vector must be zero on each of those two wall backgrounds. [Determinant-line holonomy](https://arxiv.org/abs/hep-th/9405012)
+
+There are exactly four ordinary central C2 extensions of the split symmetry that kill the spin-five character. Their obstruction classes are `H+τp²+σAp`, with `τ,σ∈F₂`. Square-rooting the determinant uses the first of these. The full H² has six generators. Parity, color and order-four lens probes exclude the other sixty extensions. On lifts of the four surviving classes, all residual terms pair to zero by orientability, the C4 lift of A, and the spin Wu relation.
+
+## Sharing the finite field across the two walls
+
+Keep the two color contributions at their geometric strata. At z00 use `L₀₀=L₂′ρ⁻¹` with `K₀₀=κ₀₀`. At z11 use `L₁₁=L₂′N₁₁⁻²ρ⁻¹` with `K₁₁=κ₁₁ρ⁻¹`. The normal square cancels the charge-two external line's residual sign at z11. On the marked split family the determinant lines agree and `K₁₁/K₀₀=det(E_c)`. The local signs use `Λ₀₀=A r₂c₁(K₀₀)+p³` and `Λ₁₁=A r₂c₁(K₁₁)`.
+
+Choose a strip along an interval connecting the two walls in the coarse normal surface. One finite root on the strip restricts to both endpoint cochain actions. Its lift groupoid is equivalent to the base lift groupoid on the split family. If the two walls instead have independent root fields, their partitions can vanish on extra backgrounds. On T⁴ with `H=p=C=0`, `A=t₁`, and `c₁(K₀₀)=c₁(K₁₁)=t₂ t₃`, a shared lift gives 8 and independent lifts give 0 in groupoid normalization. The chosen strip and endpoint identifications are part of the construction.
+
+## An alternative localized fermion spectrum
+
+Let `R=ρ²`, `S=σ`, `L=L₂`, and `K=det(E_c)` on the ordinary common wall. The virtual fermion class `(R−1)(L−1)(K−1)+(S−1)²(L−1)` has the integral six-form APS density `c₁(R)c₁(L)c₁(K)+c₁(S)²c₁(L)` and gives the desired inverse. It can be represented by a six-Weyl color packet plus two parity Weyls in `L²` and `S L⁻²`. On spin five-manifolds the latter pair differs from the displayed parity class by a term proportional to `∫p H²=0` by the Wu relation. The packet has zero local continuous anomaly and zero invariant quadratic mass rank. Six color Weyls are minimal within the tested continuously vectorlike line-pair ansatz. The explicit separate-strata version uses fourteen Weyls and the same honest local lines.
+
+## The diagonal AP quantization obstruction
+
+For diagonal AP rotation with the translations undecorated, V120 shifts the local polynomial at z00 and shifts it by the opposite polynomial at z11. The two order-two strata then have zero increments. With the genuine normal root class `u` and gauge determinant class `c`, the one-corner closed period modulo integers is `(∫J(u)−∫c³)/2`, where `J(u)=u³/6−u p₁/24`. A normal-only test on (S²)³ gives period −33/2 and a gauge-only test on CP³ gives −1/2. No independent ordinary local Weyl packet or absolute quantized spin Chern–Simons term can cancel one corner on the full independent spin product domain. Two copies of the polynomial are quantized. [Local orbifold anomaly formula](https://arxiv.org/abs/hep-th/0612212)
+
+The opposite corners can be coupled when supplied with actual identifications of the underlying normal-root and determinant lines. A paired filling integral of the two densities is then independent of filling and defines a relative transgression between the endpoint connections. In a smooth marked torus family with global quarter-turn action, the normal lines agree by evaluation of the fiber holomorphic one-form. On the at-most-four-fold cover killing the torus monodromy the two marked sections are homotopic. Restrictions of a common bulk determinant thus give equal rational periods. The period result leaves torsion and transport data to be fixed. Agreement of normal roots modulo two alone still permits a half period, and winding one root identification on S¹×S²×S² changes the paired action by −1.
+
+The square space-group relations allow four flat parity decorations if independent spatial parity twists are admitted. Decorating only one order-four corner forces both order-two corners to carry parity as well. The aggregate replacement-sector period on a marked family is zero for three choices. The fourth has the ordinary spin index of a determinant line of weight −2, matching its three newly projected chiral weights `(−2,−3,3)`. The independent-corner half periods therefore do not give an aggregate perturbative period obstruction on this marked domain. The refined finite phases remain to be evaluated.
+
+The finite sector matches the entire displayed split character with no new propagating fields. The paired AP construction requires specified transport, and the simultaneous microscopic supersymmetric gluing law on arbitrary nonsplit backgrounds remains open. G1–G8 remain open.
+
+Certificate SHA-256 core `9e50c9a274b6c3ec381f70e0066adc4cda02121bc790b9213d74edc799e3bec4`.

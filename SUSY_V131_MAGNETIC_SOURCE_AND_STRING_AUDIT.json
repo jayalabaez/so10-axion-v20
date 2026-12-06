@@ -1,0 +1,629 @@
+{
+  "artifact_hashes": {
+    "susy_v131_magnetic_source_and_string_audit.py": "b5ae86c3d862f3515bd0579f2bed8b823dc743a2315513bfaf99b7423dc2f572",
+    "test_susy_v131_magnetic_source_and_string_audit.py": "e1f3c33a9bc8abf1fe4528fb60bedce1b77c50c10985faf55a279741a4b775e2",
+    "test_v131_lifted_orbifold_source.py": "d9907540ba8be7cc081ed9e76f5f3424a8013ed868e31ce272751102fa827f35",
+    "test_v131_origin_thom.py": "ce95927f4990982a823ae62980af72b87a942f967d1814b46f411c8c2d08374c",
+    "test_v131_smooth_source.py": "80f48c6da452aac2730fa21c3c412c50829c3c4c3053b60d68c2b6e3f19c364d",
+    "test_v131_string_response.py": "d50c2c39e4e963c78a33e66a7cc0ebc8bdd8ce85a5d2d2c647c284c0f4dfe001",
+    "v131_lifted_orbifold_source.py": "982e4a44cb5e550eb30f423c2d92288645104fd4d8eb6ca517a8fa13919d80fe",
+    "v131_origin_thom.py": "3afa859a5d740c11d36f1a061b9ab43d9380758192fe1bda4cca8eb46a1ca942",
+    "v131_smooth_source.py": "9d885fdccbb14b66d9d04cbea59ebe7160d63da58ddd3b797844988088c567bd",
+    "v131_string_response.py": "9d4253adcd419ef5fbb2b3336022d17dbd6a6c05e9b69b74b1952cfc8989d5d3"
+  },
+  "bound_ancestor_cores": {
+    "V113": "b3763f3e8430243d707649a3d34e97b700f7111fac1dc6095c7a812de80023d7",
+    "V115": "1a8854e3216455b3b2e399abe4bfe2305a508ad5b638c45631950fd2540f37e1",
+    "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+    "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+    "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+    "V83": "a2133df04b79a28d87dc9248aa5fac52c9392137e21ce1099034a6cba2048456",
+    "V91": "4a581af0dd4cfc6fd3f66ef1e3ea2801b9770c67822d984a02deb602865c0322"
+  },
+  "complete_smooth_string_phase": {
+    "ambient_character_test": "Spin(11) is connected semisimple and has no nontrivial one-dimensional character. A character of Spin^c(11) is thus a character of its external circle, with even weight to descend through (-1,-1). All are powers of h'. Their mixed exponents on W vanish by linearity. This excludes every packet built only from M times first Chern classes of complete ambient representations with commuting root charge. det Ew uses the Wilson-line reduction.",
+    "derivation": "For c1(L)=r f+s u+t d on the primitive smooth family, M on the class-four loop has holonomy 1/2. On the lens sheets its linking with the determinant gives (s+4t)/8 and -s/8. The total is (r+t)/2 turns at unit level. The gauge data give det Ew=f, det Ec=d, h'=f+2u+d. The weak plane is selected by the common +1 eigenspace of the two frozen vector Wilson lines in the positive complex planes.",
+    "domain": "This computes a mixed marked determinant response on the complete smooth balancing current. It does not identify the intrinsic string coupling or extend the normal root to unmarked orbifold data.",
+    "ordinary_inflow": "On the two lens sheets evaluated as a signed current the tangent terms agree, and the gauge bundles differ only by flat signs. The factors 4 and 24 in b.Y kill the resulting order-two differences of integral differential cup terms. The normal on each sheet contains a trivial sphere two-plane with product connection, so the Euler terms vanish there. The origin contribution was computed separately. This is the ordinary local polarization on the indicated product representatives.",
+    "sectors": {
+      "A0_T0": {
+        "external_determinant": "0",
+        "external_minus_color_determinant": "0",
+        "weak_determinant": "0"
+      },
+      "A0_T1": {
+        "external_determinant": "0",
+        "external_minus_color_determinant": "0",
+        "weak_determinant": "0"
+      },
+      "A1_T0": {
+        "external_determinant": "0",
+        "external_minus_color_determinant": "1/2",
+        "weak_determinant": "1/2"
+      },
+      "A1_T1": {
+        "external_determinant": "0",
+        "external_minus_color_determinant": "1/2",
+        "weak_determinant": "1/2"
+      }
+    },
+    "signed_sheet_order": [
+      "origin class-four loop times sphere",
+      "positive z11 lens",
+      "negative z00 lens"
+    ],
+    "unit_level": {
+      "external_determinant": {
+        "signed_sheet_turns_mod_one": [
+          "1/2",
+          "3/4",
+          "3/4"
+        ],
+        "total_turns_mod_one": "0"
+      },
+      "external_minus_color_determinant": {
+        "signed_sheet_turns_mod_one": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "total_turns_mod_one": "1/2"
+      },
+      "weak_determinant": {
+        "signed_sheet_turns_mod_one": [
+          "1/2",
+          "0",
+          "0"
+        ],
+        "total_turns_mod_one": "1/2"
+      }
+    }
+  },
+  "conditional_fibre_candidate": {
+    "candidate_charge_in_effective_orientation": [
+      -1,
+      0
+    ],
+    "chamber": "t>1",
+    "criterion": "An effective curve mS+nF has charge m(2,-1)-n(1,0), so chi=-n. At a primitive fixed section a supported unit Thom current multiplies its coefficient by the normal Euler class 2v. Reproducing 2v\u00b2 mod 8 needs odd total chi-weighted root coefficient, hence an odd fibre coefficient in at least one contributing charge. F has the smallest possible positive fibre coefficient.",
+    "curve_in_V91_conditional_geometry": "fibre F of the Hirzebruch surface F4",
+    "effective_orientation_current": "+3wN",
+    "physical_curve_and_elliptic_model_established": false,
+    "tension_in_V91_chamber": "1/(2*t)"
+  },
+  "core_sha256": "286584f12827aecd23522f51324d5188377d76a9ec013a6e84bdbeca3aba807f",
+  "fixed_orbit_divisors": {
+    "C8_lifted_identity": "d\u00b2=2N E0=j00_!(2N). Indeed E2=2E0-2N+d. When N=2M and 8M=0, Nd=0 and 2N\u00b2=0. This is a full integral equality on every pullback of the lifted flat pointed family.",
+    "coarse_divisor_pullbacks_lens": {
+      "E0": [
+        4,
+        0,
+        0
+      ],
+      "E1": [
+        4,
+        0,
+        0
+      ],
+      "E2": [
+        4,
+        0,
+        0
+      ]
+    },
+    "coarse_image_degree_two": [
+      "4E0",
+      "primitive base lens class u"
+    ],
+    "coarse_obstruction": "The coarse total lens family is L(8,1) x (T\u00b2/C4), since deck rotation acts trivially on the coarse sphere. Pullback of its generating point divisor is 4E0 by the local map z\u2192z\u2074. By Kunneth, in the external S\u00b2-flux summand all integral degree-four coarse classes therefore have coefficients in <4E0,u> inside H\u00b2(W)=Z E0 + C8 u + C2 d. An odd coefficient of F d cannot come from any integral coarse current. The orbit Thom classes used in the displayed repair are on the smooth family with its C4 symmetry.",
+    "cup_proof": "The strata are disjoint and the vertical normal is N, so Ei Ej=0 for i!=j and Ei\u00b2=N Ei. Squaring d=2E1-E2, using 4N=0, gives d\u00b2=N E2. Independently, in the effective C4 Borel space the complement of the invariant disks is free with a two-dimensional quotient. Excision, Thom and the pair sequence give H\u2074=C4 x C4 x C2 with restriction to each orbit multiplication by its primitive Euler class on the corresponding H\u00b2. Both classes have coordinates (0,0,1).",
+    "degree_two_basis": [
+      "origin divisor",
+      "primitive deck line",
+      "translation sign"
+    ],
+    "degree_two_coordinates_lens_C8": {
+      "E0": [
+        1,
+        0,
+        0
+      ],
+      "E1": [
+        1,
+        6,
+        1
+      ],
+      "E2": [
+        2,
+        4,
+        1
+      ],
+      "N": [
+        0,
+        2,
+        0
+      ],
+      "d": [
+        0,
+        0,
+        1
+      ]
+    },
+    "degree_two_coordinates_universal_C4": {
+      "E0": [
+        1,
+        0,
+        0
+      ],
+      "E1": [
+        1,
+        3,
+        1
+      ],
+      "E2": [
+        2,
+        2,
+        1
+      ],
+      "N": [
+        0,
+        1,
+        0
+      ],
+      "d": [
+        0,
+        0,
+        1
+      ]
+    },
+    "degree_two_proof": "The abelianization of Z\u00b2 semidirect C_n is C_n x C2, since coker(J-1)=C2. Its two characters generate torsion H\u00b2 by Bockstein. Rational H\u00b2 of T\u00b2//C_n has rank one by finite averaging. The origin Thom class has fibre degree one and splits off the free summand. This also holds on W=(S\u00b3 x T\u00b2)/C8 by transfer. At z00 the normal is the quarter-turn and d is trivial. At (1/2,1/2), lifting the deck uses (1,0)J, so d restricts to the sign. These two restrictions and the fibre degree uniquely determine each class.",
+    "effective_C4_degree_four_restrictions": {
+      "N_E0": [
+        1,
+        0,
+        0
+      ],
+      "N_E2": [
+        0,
+        0,
+        1
+      ],
+      "N_d": [
+        0,
+        2,
+        1
+      ],
+      "N_square": [
+        1,
+        1,
+        1
+      ],
+      "d_square": [
+        0,
+        0,
+        1
+      ]
+    },
+    "flat_refinement": "The flat differential products d\u00b2, N\u00b7E2 and (on the lift) 2N\u00b7E0 are defined by cupping the flat character of their flat factor with the integral class of the other. On the universal Borel spaces with finite deck group, H\u00b3(R)=H\u00b3(T\u00b2;R)^deck=0. The Bockstein injects H\u00b3(R/Z) into H\u2074(Z), so the equal characteristic classes give equal flat characters, preserved by pullback.",
+    "nonbasic_current": "For basic determinant flux F the class d\u00b2+F d is represented by 2F E1+(N-F)E2, or on the lifted family by 2N E0+F(2E1-E2). The latter exhibits the residual after adding the V130 origin current. These identities specify integral classes and signed supported currents.",
+    "primary_reference": "https://arxiv.org/abs/1509.09194",
+    "primitive_lens_independent_check": "By Poincare duality H\u2074(W)=H1(W)=C8 x C2. The V130 pushforward fixes the deck coordinate of d\u00b2 to 4. For a the mod-two translation character, r2 c1(d)=Sq\u00b9a=a\u00b2. The translation coordinate is detected by integrating a\u2075. Sq\u00b2(a\u00b3)=a\u2075, and the spin manifold W has Wu class v2=0. Thus PD(d\u00b2)=(4,0), exactly four times the origin deck loop.",
+    "scope": "Universal flat pointed square-torus family with C4 action by J. E0,E1 denote integral Thom classes of the z00,z11 sections and E2 of the degree-two z10,z01 orbit. N is the vertical normal line. d is the common sign of both translations, trivial on the origin deck.",
+    "smooth_degree_four_PD_d_square": [
+      4,
+      0
+    ],
+    "universal_relations": [
+      "N=E0+E1-E2",
+      "d=2E1-E2",
+      "d\u00b2=N E2"
+    ]
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "instanton_string_and_phase": {
+    "V83_scope": "The h=0 rank-one SO(11) gauge sector with three vectors has a local instanton string of charge b and an Sp(k) quiver. Its couplings to the full determinant, compensated C8, orbifold, and regulator on the present probe have not been constructed.",
+    "bound_cores": {
+      "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+      "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+      "V83": "a2133df04b79a28d87dc9248aa5fac52c9392137e21ce1099034a6cba2048456"
+    },
+    "inherited_charge": [
+      2,
+      -1
+    ],
+    "marked_worldsheet_fermions": {
+      "boundary": "The chiral determinant on a spin surface is a section of its anomaly line. Dai-Freed assigns a vector for a spin three-bordism with the given M,L; gluing uses determinant-line contraction. This gives a marked relative worldsheet model for the required inflow with a chosen inverse-line convention. It supplies no supersymmetric completion or identification with the inherited Sp(k) fields.",
+      "checks_on_class_four_cycle": {
+        "A0_T0": {
+          "root_charge_mod8": 0,
+          "string_level_before_mod_8": 0,
+          "unit_flux_turns": "0"
+        },
+        "A0_T1": {
+          "root_charge_mod8": 4,
+          "string_level_before_mod_8": 44,
+          "unit_flux_turns": "0"
+        },
+        "A1_T0": {
+          "root_charge_mod8": 7,
+          "string_level_before_mod_8": 55,
+          "unit_flux_turns": "1/2"
+        },
+        "A1_T1": {
+          "root_charge_mod8": 5,
+          "string_level_before_mod_8": 37,
+          "unit_flux_turns": "1/2"
+        }
+      },
+      "eta_proof": "The degree-four spin index density of the virtual class is ell c1(M)c1(L). Its rank, pure squares and gravitational term vanish. The continuous line bundles on any closed spin three-manifold extend over a common spin filling: in the spin AHSS for BU(1)^2 the sole candidate H2(BU(1)^2;Z2) is killed by d2 from H4, dual to the two independent squares of the degree-two generators. Extend connections without requiring flatness on the filling. APS gives the differential cup on the boundary. For flat M the latter equals ell times <flat(M) cup c1(L),[W]>.",
+      "isolated_root_change": "Replacing M by M times a flat sign Lambda changes a single cycle's phase by (-1)^(ell integral lambda r2(c1(L))). On S1 x S2 with sign on S1 and unit sphere flux this is negative for odd ell. On a closed balancing ensemble projection of W equals 4u on the lens and more generally is 4c1(M) in the V130 pointed family, so ambient root changes pair trivially. Root independence on arbitrary separate string boundaries or general junctions needs a descent law.",
+      "lower_bound": "Within free complex Weyl realizations with integral U(1) determinant weights and C8 root characters, no extra anomalies or counterterms, an odd mixed level requires at least four fields. Zero gravitational anomaly requires equal chirality counts. A single opposite-chirality pair must have equal absolute determinant weights for the local U(1)^2 anomaly to cancel. At determinant zero a bounding-spin L(8,1) test forces the difference of the two squared C8 weights to vanish mod 16, hence identical parities. The mixed coefficient is then even. The displayed four fields attain odd level with vanishing pure anomalies.",
+      "unit_packet": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      "unit_packet_moments": {
+        "L_square": 0,
+        "M_square": 0,
+        "mixed": 1,
+        "rank": 0
+      },
+      "virtual_class": "(M^ell-1)(L-1), two complex Weyls of each chirality; ell=-k on each charge-b string if the raw reference has level k."
+    },
+    "ordinary_string_inflow_at_origin": {
+      "derivation": "Polarization of the ordinary U cross action along b gives b.Y=-Y1+2Y2=lambda+4ell+24h'^2. On S\u00b2 times a loop in class four at the origin, the flat C8 holonomies on that loop are at most signs. Gauge lines are products of sphere lines with these flat lines. Only a sphere Chern class times a circle character contributes to the integral products; all such terms have order at most two and the displayed coefficients are even. The spin tangent class splits into terms pulled from the sphere and circle, both too small for a degree-four differential class. In the product metric the entire rank-four normal bundle with its induced connection pulls from the circle. Its Euler character is zero there, hence the self term (b.b/2)e=-2e is zero. This computes the two ordinary terms on the specified cycle; other string currents, fixed-stratum corrections and nonordinary refinements require their own evaluation.",
+      "linear_and_Euler_turns": [
+        "0",
+        "0"
+      ],
+      "linear_coefficients_lambda_ell_h_squared": [
+        1,
+        4,
+        24
+      ]
+    },
+    "primary_sources": [
+      "https://arxiv.org/abs/1804.09694",
+      "https://arxiv.org/abs/1608.05894",
+      "https://arxiv.org/abs/hep-th/9405012",
+      "https://arxiv.org/abs/0907.3508"
+    ],
+    "pure_b_incidence": {
+      "full_integral_source_in_charge_b_direction": true,
+      "general_criterion": "In any integral degree-four cohomology group, char(Y)+b W=0 iff char(Y1)+2char(Y2)=0 and W=char(Y2). This uses the unit coefficient b2=-1 and holds in the presence of torsion.",
+      "lens_derivation": "TX stably pulls back the stably trivial lens and sphere tangents and the spin vertical plane N; its integral spin half is 2c1(M)^2, pulled from a three-manifold and zero. The class h' is a multiple of the sphere generator plus a flat class on the five-dimensional lens-torus factor. Its flat characters have exponent eight by H1=C8 x C2. The sphere generator squares to zero, so 8h'^2=0. Thus char(Y1)+2char(Y2)=3lambda-96h'^2=0 before any integration.",
+      "projected_current": [
+        0,
+        4
+      ],
+      "representability": "The oriented bordism coefficients in degrees 1,2,3 vanish, hence every degree-three integral homology class comes from a map of a closed oriented three-manifold. In dimension seven a general-position representative map is an embedding. Poincare dual to W is therefore a geometric charge-b anomaly cycle; the normal is spin since its tangent and TX are spin. The sign and orientation of the cycle supply the signed current. No BPS embedding or boundary dynamics follow from this existence argument."
+    },
+    "transverse_source_lambda_ell_h_squared": [
+      3,
+      0,
+      -96
+    ]
+  },
+  "lifted_orbifold": {
+    "Y1": [
+      4,
+      4,
+      4,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Y2": [
+      6,
+      2,
+      4,
+      4,
+      1,
+      0,
+      0,
+      1
+    ],
+    "annihilator_of_known_string_charge": "chi(p,q)=p+2q is primitive and kills b=(2,-1). chi(Y)=3 lambda-96 h'^2=6w^2.",
+    "chi_Y": [
+      0,
+      0,
+      4,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coefficient_moduli": [
+      8,
+      8,
+      8,
+      8,
+      2,
+      2,
+      2,
+      2
+    ],
+    "domain": "Ordinary inherited even-U integral characteristics on the Borel family over S2 x L8 x BC8(vertical), with the vertical rotation pulled from C4 to its spin double. The horizontal deck is the primitive B_R lift, with independent horizontal tags zero. The tangent and Spin-c gauge lifts now exist as separate bundles. Additional equivariant torsion corrections are separate action data.",
+    "fixed_restrictions": {
+      "2": {
+        "chi_Y_restriction": 2,
+        "geometric_stabilizer_order": 2,
+        "ordinary_unlifted_H4_image": [
+          0
+        ],
+        "required_chi_current": 2,
+        "spin_cover_order": 4,
+        "supported_unit_charge_root_coefficients": [
+          1,
+          3
+        ]
+      },
+      "4": {
+        "chi_Y_restriction": 6,
+        "geometric_stabilizer_order": 4,
+        "ordinary_unlifted_H4_image": [
+          0,
+          4
+        ],
+        "required_chi_current": 2,
+        "spin_cover_order": 8,
+        "supported_unit_charge_root_coefficients": [
+          1,
+          5
+        ]
+      }
+    },
+    "frozen_lines": "Positive gauge planes have roots (f+2v,2v,2v+d,2v+d,2v+d). The vacuum root K has class u+3v up to the translation sign. The half-normal has class w=u+v, N=2w. Here f is the sphere generator, u the horizontal primitive lens class, v the vertical primitive BC8 class.",
+    "integral_balancing_coupling": {
+      "Y_plus_b_Wb_plus_e_We": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "additional_charge_current": "W_e=-3w N, with N=E00+E11-E2. E2 is the single degree-two orbit divisor.",
+      "additional_lattice_vector": [
+        1,
+        0
+      ],
+      "horizontal_tag_extension": "For tag D_R^a the formula replaces 4fu by 4(1+a)fu and adds 2au N to W_b. W_e is unchanged. The bulk term vanishes for odd a. Both fixed-period tests survive at every a.",
+      "interpretation": "4fu is a bulk class on this family. The other displayed terms are integral supported section classes by the divisor relations. This formal magnetic current is defined after the spin lift. The existence of the additional string in the physical spectrum, its tension, the descent of this construction and its full phase are open.",
+      "known_charge": [
+        2,
+        -1
+      ],
+      "known_charge_current": "W_b=4fu + f(E11-E00) + (2f+2v)N + 4w E00"
+    },
+    "integral_degree_four_basis_for_expansion": [
+      "f*u",
+      "f*v",
+      "u*v",
+      "v**2",
+      "d*f",
+      "d*u",
+      "d*v",
+      "d**2"
+    ],
+    "regular_section": {
+      "Y1_Y2_in_units_of_fu_mod8": [
+        0,
+        4
+      ],
+      "Y2_in_units_of_fu_for_extra_horizontal_D_R_tag": {
+        "0": 4,
+        "1": 0,
+        "2": 4,
+        "3": 0
+      },
+      "construction": "Choose a torus point outside all fixed strata and the diagonal deck subgroup (1,-1) in horizontal and vertical C8. Its action on the torus coordinates is the identity and it fixes the chosen point. The induced map from S2 x L8 is disjoint from all fixed strata. On it v=-u, d=0 and N=0.",
+      "effect": "4fu is nonzero by integral Kunneth. Every current supported entirely on the orbifold fixed strata restricts to zero here. The conclusion holds for arbitrary lattice charges of those localized currents with the frozen sources."
+    }
+  },
+  "parent_core_sha256": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+  "schema": "susy_v131_magnetic_source_and_string_v1",
+  "smooth_magnetic_class": {
+    "charge_of_independent_D_R": "The gauge vector on each plane has weight -2 in C8 units. The exterior vacuum contributes +5 and external charge one contributes +1, so K has weight 6. At the vertical generator A the bare vacuum has weight -5=3 modulo eight, agreeing with V116.",
+    "comparison_scope": "Forgetting the frozen charge-one deck factor in K sets deck_external=0 at a=0. This changes the Fu terms in both sources and preserves their V130 pushforwards. It is a different ordinary bundle.",
+    "coordinate_moduli": [
+      8,
+      2,
+      2,
+      2
+    ],
+    "degree_four_coordinates": [
+      "Fu",
+      "Fd",
+      "ud",
+      "d_squared"
+    ],
+    "domain": "X=S\u00b2 times P with P=(S\u00b3 times T\u00b2)/C8, primitive lens deck and inherited compensated lift B_R. Pull back the benchmark sphere connection with Ew=F+1, Ec=1\u00b3, K=1 before adding the frozen deck and translation actions.",
+    "external_and_vacuum_at_zero_horizontal_tag": "h'=F+2u+d and k=u up to a translation sign",
+    "formal_untwisted_external_deck_comparison": {
+      "Y": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "ell": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "h_squared": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "gauge_inputs": {
+      "V113": "b3763f3e8430243d707649a3d34e97b700f7111fac1dc6095c7a812de80023d7",
+      "V115": "1a8854e3216455b3b2e399abe4bfe2305a508ad5b638c45631950fd2540f37e1",
+      "V116": "ccd590e0072b2cd9822306f14803bed6bfd047e4ecabdcab3d458fa0fed05a68",
+      "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+      "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add"
+    },
+    "general_sphere_flux": "Write F for the unit generator and n for its flux. With independent horizontal D_R weight a, Y1=4n Fu and Y2=(6+4a)n Fu+n Fd+d\u00b2. The V130 decorations preserve the ordinary source. Gauge twists outside this specified family may change the answer.",
+    "integral_weak_color_roots_at_unit_flux": [
+      "F",
+      "0",
+      "d",
+      "d",
+      "d"
+    ],
+    "lambda": "The spin tangent splits as the pullbacks of the lens tangent, the sphere tangent and a real plane with spin root M. The first two half-Pontryagin classes vanish by dimension; the last is 2u\u00b2=0 by pullback from the lens. Thus the integral lambda on X is zero.",
+    "raw_gauge_lift": "A carries [qhat,1]; D_R carries [qhat^-1,zeta]. Thus B_R=A D_R has trivial five-plane rotation and primitive charge-one external phase zeta at the origin. The five translation signs are (+,+,-,-,-). K is the exterior vacuum of Spin(11) tensored by external charge one. Its character on B_R is zeta. An order-two translation sign on K drops out of the integral sources.",
+    "raw_primitive_unit_flux": {
+      "Y": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0,
+          1
+        ]
+      ],
+      "ell": [
+        6,
+        1,
+        0,
+        1
+      ],
+      "h_squared": [
+        4,
+        0,
+        0,
+        1
+      ]
+    },
+    "scope": "Integral Bianchi class on the smooth covering seven-manifold. The equivariant differential trivialization and microscopic string dynamics require separate data.",
+    "unit_flux_Y_by_horizontal_DR_weight": {
+      "0": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0,
+          1
+        ]
+      ],
+      "1": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "2": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0,
+          1
+        ]
+      ],
+      "3": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "full_integral_smooth_source_balanced_by_known_charge": true,
+    "inherited_charge_alone_balances_standard_spin_cover_equivariant_source": false,
+    "lifted_integral_balance_with_extra_charge_and_bulk_class": true,
+    "only_fixed_stratum_currents_suffice_at_frozen_horizontal_tag": false,
+    "physical_equivariant_string_and_absolute_anomaly_action_derived": false
+  },
+  "version": "V131"
+}

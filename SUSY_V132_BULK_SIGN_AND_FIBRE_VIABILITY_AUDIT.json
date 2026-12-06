@@ -1,0 +1,940 @@
+{
+  "artifact_hashes": {
+    "susy_v132_bulk_sign_and_fibre_viability_audit.py": "a0e6e7c12b7a44a4e945761b90a7d689e8f9231f76423179d8e8168d2148a6c5",
+    "test_susy_v132_bulk_sign_and_fibre_viability_audit.py": "e878cb923cc6343ef60fb765ef02198ea6138ab86a5d7a8cf1182b7790f6e322",
+    "test_v132_corrected_lens_current.py": "7964e0b9275c45ff7571f5dbdad285673c55dc8b1a3be3712b9eddd55cc7d910",
+    "test_v132_fibre_phase.py": "8024151b7db77e45427749ba50dd45e41babbdd7133430b406b1dbf4511f2010",
+    "test_v132_fibre_worldsheet.py": "61b6344ab23019d0fbfea8142b22edc8502d858f968c69b0e7cb7d0a324e5492",
+    "test_v132_height_probe.py": "fe8f9cb057b80ff840cad1f50367eedeaced5a67b43d27272fbaaa0fc2bcce2b",
+    "v132_corrected_lens_current.py": "bd45fd5c3b79ee81658312baa964fa8b5fda698146a86772351539ddc6bd7de7",
+    "v132_fibre_phase.py": "270c9042e82a9006e3fc286883d38b157128e84085c725822384e9a37ffc3828",
+    "v132_fibre_worldsheet.py": "b78b841e3a9317b31395157755301727773d21bf3855cdf5d490fde783c33bf8",
+    "v132_height_probe.py": "abd299bc7f2d32a08f156de601dce5dd0a22f018a2d15fba8b81e79d9240f764"
+  },
+  "bound_ancestor_cores": {
+    "V102": "3d3f664328d8e92b069ff75f2f9599287e65703fa37c565e998351e07ea6e79e",
+    "V117": "c109646743cf80667386d75c5efef7567ae8b46b8498cf5d486511c09dfec074",
+    "V119": "d1307df5b8446d88c9aea94da04da575a9304e74a95969d9f5478d1280988cdb",
+    "V120": "07c02e476e216e8b42bf1f7dbb69a050f4675734b3bf5f6612cb9a5c9c24c427",
+    "V130": "6955b3c2e54d9123b4fb6ba56c02f44362fbe838d6ad2ee2435378e82c738add",
+    "V131": "286584f12827aecd23522f51324d5188377d76a9ec013a6e84bdbeca3aba807f",
+    "V91": "4a581af0dd4cfc6fd3f66ef1e3ea2801b9770c67822d984a02deb602865c0322"
+  },
+  "bulk_and_fibre": {
+    "chirality_and_unitarity": {
+      "available_interacting_right_c": 6,
+      "calibration": "For a convention in which a left-moving complex Weyl has anomaly q\u00b2x\u00b2/2-p1(T2)/24, the whole fibre has cL-cR=12 and gravitational term -p1(T2)/2. This equals the tangent restriction of Q.Y on Q=-e1; a uniform reversal changes gauge and gravity together. The neutral center-of-mass sector supports no bulk gauge currents. The inherited minus_b branch gives net (left minus right) levels (-1,148). The plus_b branch gives (1,148).",
+      "frozen_deficit": "1/2",
+      "frozen_minimum_right_SO11_level": 1,
+      "frozen_minimum_right_SO11_plus_R_Sugawara": "13/2",
+      "plus_b_left_gauge_Sugawara": "13/2",
+      "plus_b_left_interacting_remainder": "27/2",
+      "proof": "The geometric fibre has a small (0,4) right R algebra SU(2) at level cR/6=1. Bulk gauge symmetry acts as flavor and commutes with R. The right B5 Sugawara cost at level one is 55/(1+9)=11/2 and is monotone for larger levels. The commuting SU(2) costs 1. Positivity of the coset requires their sum at most 6. The bound excludes the frozen signed fibre even if additional left B5 currents are allowed. The scope is the conventional nondegenerate compact unitary string with the geometric R symmetry and neutral center of mass."
+    },
+    "fibre": {
+      "Q": [
+        -1,
+        0
+      ],
+      "Q_dot_K": -2,
+      "Q_squared": 0,
+      "full_cL_cR": [
+        24,
+        12
+      ],
+      "geometric_SO11_U1_levels": [
+        1,
+        148
+      ],
+      "interacting_cL_cR": [
+        20,
+        6
+      ],
+      "little_group_level": "0"
+    },
+    "larger_curve_check": {
+      "Q": [
+        -3,
+        -1
+      ],
+      "Q_dot_K": -8,
+      "Q_squared": 6,
+      "curve": "S+5F",
+      "full_cL_cR": [
+        96,
+        48
+      ],
+      "geometric_SO11_U1_levels": [
+        1,
+        916
+      ],
+      "interacting_cL_cR": [
+        92,
+        42
+      ],
+      "little_group_level": "0",
+      "scope": "For this genus-zero class the same right Sugawara test alone cannot exclude opposite chirality. This curve does not replace the required ruling fibre of a genuine F4 realization."
+    },
+    "limitations": "This constructs a chiral current algebra for the sign selected by the local six-dimensional index. It neither specifies its K3 gauge bundle nor obtains the equivariant string sector, the Higgs vacuum, the mixed fixed-point coefficient, or a full compact anomaly cancellation.",
+    "perturbative_calibration": {
+      "change_of_source": "Y_plus - Y_minus = b p1(V), since tau_plus-tau_minus=b. A purely b-charged Bianchi correction shifts W_b by -p1(V), leaving the transverse test chi(Y) fixed.",
+      "coefficient_order": [
+        "lambda\u00b2",
+        "p2(T)",
+        "lambda*p",
+        "p\u00b2",
+        "lambda*h\u00b2",
+        "p*h\u00b2",
+        "h\u2074"
+      ],
+      "delta_half_square": "p (lambda+22 h\u00b2)",
+      "half_tensor_square_by_sign": {
+        "minus_b": [
+          "1",
+          "0",
+          "-1/2",
+          "-1/2",
+          "-155/2",
+          "-11",
+          "2183/2"
+        ],
+        "plus_b": [
+          "1",
+          "0",
+          "1/2",
+          "-1/2",
+          "-155/2",
+          "11",
+          "2183/2"
+        ]
+      },
+      "hyper_minus_vector_index_and_gravity": [
+        "1",
+        "0",
+        "1/2",
+        "-1/2",
+        "-155/2",
+        "11",
+        "2183/2"
+      ],
+      "irreducible_SO11_quartic_coefficient": "0",
+      "matching_sign": "plus_b",
+      "mixed_derivation": "The squared-weight traces of 11 and adjoint are 2p and 18p. Their net ch2 is -6p, giving +lambda*p/2. The three vector charges 6,4,6 give +11h\u00b2p. Since the adjoint is the exterior square of the vector, the quartic residual of three vectors minus adjoint is -p\u00b2/2. Thus the signed mixed mismatch of the inherited minus_b branch already occurs on smooth continuous gauge backgrounds. Adjusting a flat equivariant phase cannot alter these local coefficients. This is a calculation for the stated bulk chiral spectrum and ordinary classes.",
+      "normalizations": "On the honest Spin(11) x U1 Cartan, p=p1(V)=sum x_i\u00b2 and h=2x for external charge-one x. The Spin-c half-class is (p-h\u00b2)/2 and lambda=p1(T)/2. In the index orientation chosen by the hyper Weyl, the spin-1/2 index is A-hat ch. The two-form self-duality and gravitino contributions give the gravitational p1\u00b2 coefficient [7(H-V)+23T-291]/5760 and p2 coefficient -4[H-V+29T-273]/5760. Pure nonabelian p\u00b2 fixes the relative overall index and GS orientation on its own."
+    },
+    "positive_current_sector": {
+      "construction": "In the Spin(32)/Z2 D16+ chiral gauge lattice, Spin(11) rotates 11 of the 32 real fermions and the orthogonal 21-dimensional space supplies a commuting Cartan. Long roots have norm two. The embedded B5 currents are bilinears at level one, and J_h has level h.h. Integer D16+ vectors have even sum. h/2 has odd sum, while e1+h/2 has even sum. Thus the Spin(11) central sign equals the external half-turn. Since h/2 is not in D16+ and h/2 has coprime components, h is primitive. This embeds the connected Spin^c(11) in the current sector. Additional currents and their removal by compactification require separate data.",
+      "external_cocharacter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        6,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "level": 148,
+      "minimal_diagonal_cocharacter_squared": 38,
+      "primitive": true,
+      "vector_charges_in_mixed_currents": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "primary_sources": [
+      "https://arxiv.org/html/1905.08261",
+      "https://arxiv.org/abs/1905.13213",
+      "https://doi.org/10.1103/PhysRevLett.54.502",
+      "https://arxiv.org/abs/hep-th/0612030"
+    ],
+    "smooth_heterotic_bundle_tests": {
+      "E8_times_E8": {
+        "multiplicities_11_32_1_after_rank_constraint": [
+          [
+            5,
+            4,
+            10
+          ]
+        ],
+        "multiplicities_11_32_1_before_rank_constraint": [
+          [
+            5,
+            4,
+            10
+          ],
+          [
+            1,
+            5,
+            22
+          ]
+        ],
+        "proof": "The two embedding indices add, so an index-one B5 acts in just one E8. Besides its own adjoint, the orthogonal grade-one complement consists of B5 level-one primaries: positive current mode one maps to the vacuum by the inner product, zero on that complement, and higher modes annihilate grade one. The dominant-weight bound for highest root e1+e2 permits only 1,11,32. In units of the 11 trace index, the B5 adjoint has index 9, the spinor 4, and the E8 adjoint restricted at index one has index 30. For m vectors and n spinors, m+4n=21 and t=193-11m-32n counts the centralizer dimension. Of the two nonnegative solutions only (m,n,t)=(5,4,10) has t<=21, since the centralizer has rank at most three. The multiplicity space of the real 11 is real of dimension five. External U1 eigencharges of magnitudes four and six require two real charged planes and leave a neutral real line. Holonomy preserving the unbroken B5 and U1 must preserve this real line, which is flat and trivial on K3. Thus the adjoint supplies an additional unbroken (11,0) gauge generator. A U1 component in the second E8 acts trivially on these first-E8 adjoint modes.",
+        "unbroken_extra_neutral_vector_multiplicity_at_least": 1
+      },
+      "assumptions": "Supersymmetric large-volume smooth K3 bundle, perturbative massless matter from the ten-dimensional adjoint cohomology, unbroken gauge algebra exactly B5 plus U1 (massive Abelian vectors need not survive), the usual level-one gauge sector and the frozen six-dimensional vector and hyper content. The Spin(32)/Z2 argument assumes vector structure. Singular compactifications, extra nonperturbative sectors, and a nonperturbatively realized gauge algebra require separate tests.",
+      "explicit_embedding_charge12_crosscheck": "For the exhibited cocharacter the charge-six complex subbundle has rank three. With two vector hypers ch2(E6) integrates to -8. The charged singlet in its exterior square has charge 12 and chi=6-8+c1(E6)^2/2 <= -2 since c1 is primitive with respect to the Kahler class (slope zero). This independently forces forbidden charge-12 modes for that example.",
+      "spin32": {
+        "available_charge6_singlets": 11,
+        "charge6_singlet_lower_bound": 12,
+        "neutral_real_rank_lower_bound": 3,
+        "proof": "At index one the 32 real fermions contain one defining B5 vector and 21 singlets. A second vector has index at least two, the 32-spinor has index four relative to the vector, and all other nontrivial irreps are too large. The real rank-21 complement splits by the unbroken external circle into a neutral real H of odd rank s and conjugate pairs of complex E_q of rank r_q. Rank one would yield a parallel real neutral line on simply connected K3, hence additional neutral gauge vectors in the 11. Therefore s>=3. Exact gauge algebra rules out parallel sections of H_C and E6 or its dual; the supersymmetric holonomy gives polystable slope zero bundles and Serre duality supplies the same vanishing in H2. Absence of neutral vector hypers gives h1(H_C)=0, and two full charge-six vector hypers give h1(E6)=2. These charged representations are complex, so no half-hyper factor occurs. K3 Riemann-Roch is chi=2 rank+integral ch2. Thus integral ch2(H_C)=-2s, integral ch2(E6)=-2r-2 and c1(H_C)=0. The adjoint includes the gauge singlet H_C tensor E6 of charge six, whose Euler index is -s(2r+2). Its h1 is at least s(2r+2)>=12, already exceeding the frozen 11. The bound is independent of the chosen integral external cocharacter.",
+        "required_vector_charge6_full_hypers": 2
+      }
+    }
+  },
+  "core_sha256": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+  "corrected_lens": {
+    "independent_compact_sign_tests": {
+      "K3_times_two_spheres": {
+        "charged_fermion_minus_trivial": "-96",
+        "integrals_lambda_p_h_squared_p_p_squared": [
+          -192,
+          0,
+          0
+        ],
+        "minus_b": "96",
+        "plus_b": "-96"
+      },
+      "bundles": "On (S2)^4 choose a vector plane of Euler class 2(A+B) and h=2(C+D), all other planes trivial. On K3 x S2 x S2 choose Euler class 2(A+B) on the spheres and h=0. The K3 has integral lambda=-24. Both are genuine spin gauge bundles with an allowed even external determinant.",
+      "four_spheres_product": {
+        "charged_fermion_minus_trivial": "704",
+        "integrals_lambda_p_h_squared_p_p_squared": [
+          0,
+          64,
+          0
+        ],
+        "minus_b": "-704",
+        "plus_b": "704"
+      }
+    },
+    "ordinary_differential_period": {
+      "argument": "For either tensor sign chi(Y)=3 lambda(TX)-96 h'^2. On this product sphere times lens-torus family the latter multiple vanishes as a differential character; its non-sphere factors are eight-torsion. At an origin lens section with the product metric lambda(TX)=lambda(TL)+2 M\u00b2. Positive linking gives the period of M\u00b2. APS fixes the tangent term in the round orientation. On L(8m,1) with C8 root of weight mj the period is 3/(8m)+6(mj)^2/(8m) modulo one.",
+      "meaning": "An integral characteristic can vanish while its differential refinement has nonzero holonomy. A geometric tensor trivialization may carry a three-form with the indicated period. This phase measures the ordinary characteristic on the stated cycle; it is not a further obstruction to an integral source-free background.",
+      "primitive": {
+        "chi_Y": "1/8",
+        "chi_at_split_normal": "3/8",
+        "lambda_TL": "1/8",
+        "relative_to_split": "3/4"
+      }
+    },
+    "smooth_Y_in_V131_coordinates": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        0,
+        0
+      ]
+    ],
+    "smooth_current": "Y1=4fu and Y2=6fu+fd. W_b=f(E11-E00)=Y2 on the smooth primitive lens, so the two tensor Bianchi equations hold with b alone. All four independent horizontal tags give the same integral source.",
+    "smooth_phase_on_complete_current": {
+      "A0_T0": {
+        "external_determinant": "0",
+        "raw_reference": "0",
+        "weak_determinant": "0"
+      },
+      "A0_T1": {
+        "external_determinant": "0",
+        "raw_reference": "0",
+        "weak_determinant": "0"
+      },
+      "A1_T0": {
+        "external_determinant": "1/2",
+        "raw_reference": "1/2",
+        "weak_determinant": "0"
+      },
+      "A1_T1": {
+        "external_determinant": "1/2",
+        "raw_reference": "1/2",
+        "weak_determinant": "0"
+      }
+    },
+    "source_free_counterexample": {
+      "Q_unit_determinant_turns": "1/2",
+      "background": "Use the same pointed torus, primitive deck and Wilson translations on L8 x S2. Put the unit sphere flux on one color plane, use trivial weak planes and choose the independent basic vacuum line on the lens with charge -1 to compensate the frozen +1 deck charge. The resulting vacuum line is trivial up to the translation sign. This changes the connected gauge background relative to V129; its fermion eta was not assumed to be the V129 benchmark.",
+      "integral_results": {
+        "Y": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "ell": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "h_squared": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "interpretation": "Integral charge cancellation no longer forces agreement of the two raw reference options on the larger marked family. Any mechanism depending solely on a mandatory balancing string current can take W=0 here. The full absolute fixed-stratum action could supply an independent phase.",
+      "proof": "c2(E)=d\u00b2 and h'=f+d up to the chosen basic presentation, lambda=0 integrally, ell=-d\u00b2, and 2d=0. Both integral sources vanish. The basic determinant has unit sphere flux, so its cup with N\u00b2 has period 4/8. Extra flat factors pulled back solely from the lens leave that evaluation unchanged by dimension."
+    },
+    "universal_projected_source": "Yplus=Yminus+b p1(V). For the V130 pointed torus, p1(V) has three d\u00b2 terms from the color planes, plus basic terms and mixed basic terms times d. Thus pi!p1(V)=pi!d\u00b2=2N. As b2=-1 the corrected pi!Y2 is zero. The first differential source stays pulled back because its change is twice p1(V); the smooth even-U cross phase remains +1 by the projection formula."
+  },
+  "effective_string_phase": {
+    "aligned_finite_fermion_witness": "Positive-chirality E plus L'^6 plus L' and opposite-chirality N plus six neutral lines have equal complex rank seven. At a fixed site their relative index is (p1(V)+37h'^2-N\u00b2)/2. Removing the common spin-base gravitational response leaves exactly the aligned fibre polarization. This realizes the ordinary finite tests on the reduced gauge group. The five charged planes give the vector Cartan form; the two external fields carry charge-one-normalized weights 12 and 2, hence level 148. The packet is an anomaly witness, not a complete critical string spectrum.",
+    "aligned_supported_current": "W_b=Y2_plus=f(E11-E00)+[2(1+a)u+2x]N+x d. Both N=E00+E11-E2 and d=2E11-E2 are integral equivariant sums of the fixed orbit Thom classes. Pulling to the spin double sends x to 2v, giving f(E11-E00)+2(1+a)u N. This removes the V131 regular-point bulk term on the aligned branch. chi(Y) is unchanged, so the extra magnetic current remains essential.",
+    "charge": [
+      -1,
+      0
+    ],
+    "coefficient_moduli": [
+      8,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "combined_spin": "T plus the real Spin(11) vector plus the underlying real charge-two determinant plane has a spin lift: after removing the base spin tangent and the trivial vector direction, its complex plane roots are N, the five roots of E, and h'. Their sum is twice f+3x+(2-4a)u+2d as an integral class. The ineffective central sign cancels in stable Spin. On the physical spin double the class lambda of the combined bundle minus 19h'^2 restricts to the inherited minus-b Y2. Subtracting p1(V) gives the aligned plus-b Y2. A choice of compatible combined spin connection gives the differential refinement. Changes of the square root by a flat sign leave its integral half-Pontryagin class unchanged.",
+    "degree_four_monomials": [
+      "f*u",
+      "f*x",
+      "u*x",
+      "x**2",
+      "d*f",
+      "d*u",
+      "d*x",
+      "d**2"
+    ],
+    "effective_source_by_horizontal_tag": {
+      "0": {
+        "aligned_plus_b_Y2": [
+          6,
+          3,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "historical_minus_b_Y2": [
+          6,
+          1,
+          2,
+          3,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "1": {
+        "aligned_plus_b_Y2": [
+          6,
+          3,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "historical_minus_b_Y2": [
+          2,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "2": {
+        "aligned_plus_b_Y2": [
+          6,
+          3,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "historical_minus_b_Y2": [
+          6,
+          1,
+          2,
+          3,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "3": {
+        "aligned_plus_b_Y2": [
+          6,
+          3,
+          0,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "historical_minus_b_Y2": [
+          2,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "fixed_points": {
+      "aligned_plus_b": {
+        "z00": {
+          "Y2": 2,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "fibre_Q_dot_Y": 2,
+          "opposite_chirality_weights": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "order": 4,
+          "relative_lens_turns": "1/2",
+          "spin_double_relative_lens_turns": "0",
+          "translation_sign_weight": 0
+        },
+        "z10_z01": {
+          "Y2": 1,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "fibre_Q_dot_Y": 1,
+          "opposite_chirality_weights": [
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "order": 2,
+          "relative_lens_turns": "1/2",
+          "spin_double_relative_lens_turns": "0",
+          "translation_sign_weight": 1
+        },
+        "z11": {
+          "Y2": 0,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            3,
+            3,
+            3,
+            2
+          ],
+          "fibre_Q_dot_Y": 0,
+          "opposite_chirality_weights": [
+            [
+              1,
+              1,
+              3,
+              3,
+              3,
+              12,
+              2
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "order": 4,
+          "relative_lens_turns": "0",
+          "spin_double_relative_lens_turns": "0",
+          "translation_sign_weight": 2
+        }
+      },
+      "historical_minus_b": {
+        "z00": {
+          "Y2": 3,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "fibre_Q_dot_Y": 1,
+          "opposite_chirality_weights": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "order": 4,
+          "relative_lens_turns": "1/4",
+          "spin_double_relative_lens_turns": "1/2",
+          "translation_sign_weight": 0
+        },
+        "z10_z01": {
+          "Y2": 1,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "fibre_Q_dot_Y": 1,
+          "opposite_chirality_weights": [
+            [
+              6,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "order": 2,
+          "relative_lens_turns": "1/2",
+          "spin_double_relative_lens_turns": "0",
+          "translation_sign_weight": 1
+        },
+        "z11": {
+          "Y2": 1,
+          "combined_root_weights": [
+            1,
+            1,
+            1,
+            3,
+            3,
+            3,
+            2
+          ],
+          "fibre_Q_dot_Y": 3,
+          "opposite_chirality_weights": [
+            [
+              12,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              3,
+              3,
+              3
+            ]
+          ],
+          "order": 4,
+          "relative_lens_turns": "3/4",
+          "spin_double_relative_lens_turns": "1/2",
+          "translation_sign_weight": 2
+        }
+      }
+    },
+    "geometric_magnetic_source_test": {
+      "argument": "Suppose a bosonic source is a signed sum of ordinary equivariant Thom classes of invariant embedded worldvolumes with constant integral lattice charges. The ineffective central C2 in C8 acts identically on ambient points, so it acts identically on each embedded worldvolume and its geometric normal. These data and the oriented Thom class factor through effective C4. Their restriction at z00 pulls back from H4(BC4;Z) into the subgroup {0,4} of H4(BC8;Z). Applying the integral charge functional chi preserves this subgroup and cannot give the required 2. Equivalently an equivariant bosonic section of the root line M^3 on a fixed stratum must vanish everywhere: its central stabilizer acts by -1 on every value over a fixed base point. A transverse zero construction of the coefficient 3w on this stratum therefore fails.",
+      "normal_root_kernel_phase": -1,
+      "ordinary_quarter_turn_pullback_image_in_Z8": [
+        0,
+        4
+      ],
+      "required_transverse_current_at_z00": 2,
+      "scope": "The obstruction concerns ordinary embedded-source Thom currents, including introducing extra charge species with that same type of current. Generalized flux, center-sensitive quantum charge, projective sources or a different allowed background category require separate analysis."
+    },
+    "known_limits": "Ordinary descent of this particular null-string polarization does not imply ordinary descent of its magnetic charge class, a full orbifold anomaly functor, or a globally calibrated string. The responses on three test lenses specify cyclic restrictions and do not furnish a full partition function or junction law.",
+    "linear_polarization": "-Y2",
+    "primary_sources": [
+      "https://arxiv.org/abs/1608.05894",
+      "https://arxiv.org/abs/1905.02093",
+      "https://arxiv.org/abs/1808.01334"
+    ],
+    "scope": "Effective vertical C4 Borel torus, with the fixed horizontal primitive lens cover, its tangent spin structure and marked gauge data. All stabilizer lens evaluations are rank-normalized finite relative responses on positive-linking test lenses.",
+    "self_Euler_coefficient": 0
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "height_and_geometry": {
+    "K3_lattice_argument": "In the K3 lattice choose U_ell for the elliptic fibration and E8(-1) plus a second U=(p,q) for its frame. D6 consists of all integral even-sum vectors in the first six E8 axes, and is saturated there since the remaining axes are zero. Extending by g with p-coordinate one preserves saturation. A generic period perpendicular to the resulting primitive hyperbolic rank-nine sublattice gives that exact Neron-Severi lattice. An elliptic chamber for U_ell gives a section and frame. The squared norm in the frame outside D6 is bounded above by -h times the square of the g coefficient, so its roots are precisely D6, giving one geometric I2* fibre. NS/Triv is free cyclic on g, and the negative squared norm of its Shioda projection is the computed height. The even sign change on axes 6 and 8 swaps the two spinor nodes and fixes g; this last statement is a lattice compatibility test, not Galois descent of a surface.",
+    "conditional_upper_construction": "Conversely given the V102 primitive coordinates (U,V,Z) satisfying V^2=U^3+Z^4 A U+Z^6 B, choose a=Z, b=1,c3=0,c2=-3U/2,c1=-2V,c0=-a^4 A-3U^2/4. These are globally holomorphic forms on P1 in the prescribed degrees. The resulting MP coefficients are exactly a^4 A and a^6 B and its displayed point is (U,V). This bounds the required scale degree by n if the target section exists.",
+    "fibre_slice_results": {
+      "148": {
+        "complex_K3_example": {
+          "MW_torsion_order": 1,
+          "NS_discriminant_absolute": 592,
+          "component": "identity",
+          "frame_gram_matrix": [
+            [
+              -2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              -2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              -2,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              -2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -148
+            ]
+          ],
+          "generator_coordinates": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            -74
+          ],
+          "height": 148,
+          "primitive_MW_rank": 1,
+          "root_correction": 0,
+          "root_lattice": "D6",
+          "section_intersection_with_zero": 72
+        },
+        "conditional_global_F4_bounds": {
+          "coordinate_divisible_scale_divisor_lower_bounds_S_F": [
+            34,
+            183
+          ],
+          "primitive_scale_divisor_lower_bounds_S_F": [
+            23,
+            122
+          ],
+          "section_intersection_divisor_S_F": [
+            72,
+            378
+          ]
+        },
+        "presentation": {
+          "P_dot_O": 72,
+          "minimal_model_c0_c1_degree_upper_bounds": [
+            -136,
+            -66
+          ],
+          "primitive_coordinate_divisible_scale_degree_lower_bound": 34,
+          "primitive_general_scale_degree_lower_bound": 23,
+          "scale_degree_upper_bound_given_any_section": 72
+        }
+      },
+      "37": {
+        "complex_K3_example": {
+          "MW_torsion_order": 1,
+          "NS_discriminant_absolute": 148,
+          "component": "near_vector",
+          "frame_gram_matrix": [
+            [
+              -2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              -2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              -2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              -2,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              -2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -2,
+              0
+            ],
+            [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -38
+            ]
+          ],
+          "generator_coordinates": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            -18
+          ],
+          "height": 37,
+          "primitive_MW_rank": 1,
+          "root_correction": 1,
+          "root_lattice": "D6",
+          "section_intersection_with_zero": 17
+        },
+        "conditional_global_F4_bounds": {
+          "coordinate_divisible_scale_divisor_lower_bounds_S_F": [
+            7,
+            39
+          ],
+          "primitive_scale_divisor_lower_bounds_S_F": [
+            5,
+            26
+          ],
+          "section_intersection_divisor_S_F": [
+            17,
+            90
+          ]
+        },
+        "presentation": {
+          "P_dot_O": 17,
+          "minimal_model_c0_c1_degree_upper_bounds": [
+            -26,
+            -11
+          ],
+          "primitive_coordinate_divisible_scale_degree_lower_bound": 7,
+          "primitive_general_scale_degree_lower_bound": 5,
+          "scale_degree_upper_bound_given_any_section": 17
+        }
+      }
+    },
+    "global_F4_derivation": "For a global holomorphic presentation on a flat crepant F4 realization with the stipulated sole Cartan divisor S, the section intersection class Z=(height+correction*S)/2-Kbar. Along every prime divisor, comparison of integral section coordinates gives Z <= [b]+D, where D=[a]. Nonzero c0 gives 2[b] <= 4(Kbar+D). Thus 2Z-4Kbar <= 6D. If a^2 and a^3 divide both numerators then Z <= [b] and 2Z-4Kbar <= 4D. Effective F4 classes have nonnegative S,F coefficients; taking ceilings separately yields the stated necessary bounds. This uses divisorial valuations and makes no assertion about base points in codimension two.",
+    "height_divisor_by_displayed_normalization": [
+      148,
+      768
+    ],
+    "holomorphic_MP_obstruction": "On the ruling P1 the minimal fundamental bundle has degree 2. For a scale section a of degree delta taking f',g' to a^4 A,a^6 B, let m=deg b. The Morrison-Park coefficients c0,c1 have degrees 4(2+delta)-2m and 3(2+delta)-m. On scaling down the section its projective third coordinate is ab, so the reduced pole divisor degree n is at most m+delta. If c0=c1=0 then the generic discriminant vanishes. For delta=0 the two target upper degree bounds are both negative, excluding any ordinary holomorphic minimal presentation with this marked section even without a primitivity assumption.",
+    "primary_sources": [
+      "https://arxiv.org/abs/1606.07444",
+      "https://arxiv.org/abs/alg-geom/9502005",
+      "https://arxiv.org/abs/0907.0298"
+    ],
+    "primitive_nonminimal_bound": "If c0=0 on a nonsingular generic fibre then c1 and b are nonzero and the claimed generator is twice the rational point (c2/3,b c1/2), by the tangent slope c3/b. Thus for a primitive marked section m<=4+2 delta, whence n<=4+3 delta. If a^2 and a^3 divide the section numerators so that b suffices after scaling, n<=4+2 delta. No common-factor normalization was assumed for the first bound.",
+    "scope": "The existence result concerns separate complex elliptic K3 surfaces, one witness per primitive height convention. The frozen Jacobian over C(X)(T), the compact threefold and the string theory require additional data."
+  },
+  "ordinary_finite_branch_comparison": {
+    "both_primitive_lens_turns": [
+      "0",
+      "0"
+    ],
+    "proof": "The difference of the two ordinary hyperbolic actions is p(lambda+22h\u00b2). On the compensated D_R twist subtract its value at (p,h) from its value at (p-2s rho+5rho\u00b2,h+rho). Terms divisible by four after factoring the order-four flat rho vanish. In the remaining characteristic classes use p=h\u00b2+2ell and lambda=0 mod two on a closed spin seven-manifold by Wu. The only residual character is rho\u00b2 lambda+2rho\u2074. On both V117 primitive L7(4) spin generators lambda=2c1(rho)\u00b2 and the value vanishes. These two generate the ordinary spin bordism group of BC4, so it vanishes identically. The argument for divisibility uses the integral class of lambda after factoring the flat character.",
+    "remaining_relative_cup": "rho\u00b2 lambda + 2 rho\u2074",
+    "scope": "The normalized ordinary finite-twist comparison, with the same D_R gauge projection and parity acting trivially on vector and external determinant characteristics. V120's ordinary reconstructed cancellation survives this branch change in that domain. Absolute tensor phases, arbitrary extra gauge twists and orbifold equivariant anomalies need separate comparisons."
+  },
+  "parent_core_sha256": "286584f12827aecd23522f51324d5188377d76a9ec013a6e84bdbeca3aba807f",
+  "schema": "susy_v132_bulk_sign_and_fibre_viability_v1",
+  "terminal_decision": {
+    "V131_regular_point_bulk_current_required_on_matching_branch": false,
+    "bulk_polynomial_selects_plus_b_for_stated_cartan_convention": true,
+    "closed_gates": [],
+    "complete_compact_theory_or_physical_spectrum_established": false,
+    "known_string_current_localized_on_matching_benchmark": true,
+    "normal_reference_ambiguity_disappears_on_all_integral_source_free_backgrounds": false,
+    "ordinary_geometric_string_current_supplies_required_central_residue": false
+  },
+  "version": "V132"
+}

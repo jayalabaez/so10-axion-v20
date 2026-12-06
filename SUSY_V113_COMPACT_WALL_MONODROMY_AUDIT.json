@@ -1,0 +1,473 @@
+{
+  "artifact_hashes": {
+    "generator_sha256": "1a1d9fc9f5686ce799980df5cb0b9bd2076dff48701fc2730682273d5d28b25c",
+    "test_sha256": "f64da0079415e5f8eaa698767b87ded2a12f0bb332c3f556baa54e24ded10206"
+  },
+  "compact_classical_wall_lift": {
+    "R_compensated_variant": {
+      "B_R_W": "1",
+      "B_R_theta": "1",
+      "construction": "B_R=B Rtilde^-1 and D_R=A^-1 B_R. Rtilde is the inherited commuting order-four transformation with trivial normal rotation. B_R has the same cover relators as B and D_R the same D fourth power.",
+      "independent_internal_C4_D_R": true,
+      "normal_derivative_and_hyper_pair_product": "1",
+      "primitive_holonomy_flat_example": "On a flat T4 with periodic spin structure take the principal cover that multiplies one circle period by four and use B_R around that circle. The inherited surviving local supercharge is parallel on the covering smooth flat geometry and invariant under every quotient generator.",
+      "rank_nine_singlet_mass_sector_unchanged": true
+    },
+    "construction": "B=a(pi/2) C with C=P4 on the positive half of each four-orbit H267 block, its conjugate on the negative half, and identity elsewhere.",
+    "equivariant_torus_family": "For any principal C4 bundle P over a spin wall M, use (P x R^2)/Z^2 with the frozen U,V lifts and divide by the geometric A and the simultaneous principal-bundle/quarter-rotation action B. The commuting spin frames on M and these exact relations give the inherited smooth-field bundles on the compact orbifold family.",
+    "flavor_checks": {
+      "D_flavor_ratio_selected_to_spectator_at_charge_six": "I",
+      "all_H267_block_rows": [
+        {
+          "D_flavor_plus": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 0,
+          "copies": 36,
+          "hypermultiplets_per_copy": 4,
+          "kind": "four_orbit",
+          "name": null
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 4,
+          "copies": 4,
+          "hypermultiplets_per_copy": 4,
+          "kind": "four_orbit",
+          "name": null
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 6,
+          "copies": 2,
+          "hypermultiplets_per_copy": 4,
+          "kind": "four_orbit",
+          "name": null
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 8,
+          "copies": 22,
+          "hypermultiplets_per_copy": 4,
+          "kind": "four_orbit",
+          "name": null
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "-I"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 2,
+          "copies": 3,
+          "hypermultiplets_per_copy": 1,
+          "kind": "line",
+          "name": "S2"
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "-1"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 4,
+          "copies": 3,
+          "hypermultiplets_per_copy": 1,
+          "kind": "line",
+          "name": "S4"
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "I"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 0,
+          "charge_magnitude": 6,
+          "copies": 3,
+          "hypermultiplets_per_copy": 1,
+          "kind": "line",
+          "name": "S6"
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "-I"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 3,
+          "charge_magnitude": 8,
+          "copies": 1,
+          "hypermultiplets_per_copy": 1,
+          "kind": "line",
+          "name": "Phi_plus"
+        },
+        {
+          "D_flavor_plus": [
+            [
+              "I"
+            ]
+          ],
+          "Rtilde_flavor_exponent_mod4": 1,
+          "charge_magnitude": 8,
+          "copies": 1,
+          "hypermultiplets_per_copy": 1,
+          "kind": "line",
+          "name": "Phi_minus"
+        }
+      ],
+      "compensator_preserves_all_constant_modes": true,
+      "four_orbit_block_count": 64,
+      "selected_constant_mode_phases": {
+        "Phi_minus": {
+          "A_scalar_phase": "1",
+          "B_R_scalar_phase": "1",
+          "B_scalar_phase": "1",
+          "D_scalar_phase": "1",
+          "Rtilde_scalar_phase": "1",
+          "multiplicity": 1
+        },
+        "Phi_plus": {
+          "A_scalar_phase": "1",
+          "B_R_scalar_phase": "1",
+          "B_scalar_phase": "1",
+          "D_scalar_phase": "1",
+          "Rtilde_scalar_phase": "1",
+          "multiplicity": 1
+        },
+        "S2": {
+          "A_scalar_phase": "1",
+          "B_R_scalar_phase": "1",
+          "B_scalar_phase": "I",
+          "D_scalar_phase": "I",
+          "Rtilde_scalar_phase": "I",
+          "multiplicity": 3
+        },
+        "S4": {
+          "A_scalar_phase": "1",
+          "B_R_scalar_phase": "1",
+          "B_scalar_phase": "I",
+          "D_scalar_phase": "I",
+          "Rtilde_scalar_phase": "I",
+          "multiplicity": 3
+        },
+        "S6": {
+          "A_scalar_phase": "1",
+          "B_R_scalar_phase": "1",
+          "B_scalar_phase": "I",
+          "D_scalar_phase": "I",
+          "Rtilde_scalar_phase": "I",
+          "multiplicity": 3
+        }
+      }
+    },
+    "full_cover_power_and_relator_bits": {
+      "A4": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ABA_inverse_B_inverse": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "B4": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "BUB_inverse_V_inverse": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "BVB_inverse_U": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "D4": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "full_localized_representations_or_nonlinear_vacuum_constructed": false,
+    "full_quotient_relations": [
+      "B^4=1",
+      "[A,B]=1",
+      "B U B^-1=V",
+      "B V B^-1=U^-1"
+    ],
+    "independent_internal_C4": "At equal external charge 6 and equal Rtilde character, the selected and spectator H267 components differ by i under D. Hence no nonidentity power of D is a common gauge, spin-center or Rtilde transformation.",
+    "map_on_fixed_strata": {
+      "z00": "z00",
+      "z01": "z10",
+      "z10": "z01",
+      "z11": "z11"
+    },
+    "marked_torsion_example": {
+      "base": "S1 x L(4,1)",
+      "c1_proof": "The cover character on the lens space sends its fundamental group to i. The Bockstein for Z -> R -> R/Z identifies these characters with torsion H^2 because H^1(L(4,1);R)=H^2(L(4,1);R)=0.",
+      "cover": "S1 x S3",
+      "marked_normal_line_order": 4,
+      "torsion_group": "Z/4 inside H^2(M; Z)"
+    },
+    "nonsinglet_relators": {
+      "BUB_inverse_V_inverse_center": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "BVB_inverse_U_center": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "B_H3_exponents_mod8": [
+        1,
+        3,
+        1
+      ],
+      "B_commutes_with_inherited_R_outside_H267": true,
+      "does_A_commute_with_B_outside_H267": true,
+      "geometric_B_rotation_power_matches_A": 1
+    },
+    "parallel_flat_supercharge_with_primitive_base_holonomy": false,
+    "relative_wall_superspace_phases": {
+      "A_theta": "1",
+      "B_W": "-1",
+      "B_theta": "I",
+      "D_theta": "I",
+      "S4_fermion": "1"
+    },
+    "supercharge_reason": "The preserved local N=1 parameter has monodromy i. A spin-structure sign alone cannot turn this into trivial holonomy on a flat base loop.",
+    "unmarked_geometry": "Changing generators from (A,B) to (A,D) gives the product geometry of the unmarked orbifold, carrying the new finite internal D holonomy. The order-four normal line is the one along the chosen marked section of the covering torus family.",
+    "vertical_generator": "D=A^-1 B has zero normal angle and commutes with A,U,V in the quotient.",
+    "wall_mass_scope": "The V112 mass tensor descends at z00. The Phi lines remain trivial, each S scalar acquires phase i, its partner Weyl phase is 1, and the W line has phase -1. An everywhere-nonzero Phi_minus gives rank 9 in the inherited rigid mass block."
+  },
+  "core_sha256": "b3763f3e8430243d707649a3d34e97b700f7111fac1dc6095c7a812de80023d7",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "95f57c1874913de5b82e144f1211ff827ec8e4d3ca867e523f876c2e7d174ff6",
+  "relative_ordinary_light_anomaly": {
+    "Hsieh_2_31_coordinates_before_mod1": [
+      10,
+      4
+    ],
+    "R_compensated_D_R_relative_light_phase": 1,
+    "R_compensated_phase_reason": "The inherited R and primitive D characters agree on the displayed light fermions, including the vector gauginos.",
+    "Spin11_p1": "2e^2-2c2(E3)-2c2(E2)",
+    "all_closed_ordinary_spin5_relative_phase": "exp(2 pi i <a_D cup [p1(V11_real) mod 4],[Y]>/4), with a_D in H^1(Y;Z4) and the sign normalized by the positive fundamental instanton index.",
+    "bundle": "E3 and E2 are the rank-three and rank-two blocks of the SU(5) vector, with c1(E3)=e and c1(E2)=-e.",
+    "category": "Ordinary Spin x C4_D x S(U(3) x U(2)), restricted to the displayed four-dimensional light determinant relative to trivial D holonomy at fixed SM bundle.",
+    "charge_multiplicities": {
+      "minus_one": 4,
+      "plus_one": 12
+    },
+    "charged_virtual_bundle": "V=End_0(E3)+End_0(E2)+1-(E2+E2^dual), of rank 8 and c1=0.",
+    "complete_six_dimensional_Gammahat_anomaly_cancelled": false,
+    "flat_K_proof_scope": "Use the flat K-theory index pairing and the rank-zero, c1-zero class determined by c2 on a five-complex. Its normal Bott representative on loops computes exactly the degree-five holonomy pairing, including torsion.",
+    "index_examples": [
+      {
+        "bare_index_mod4": 2,
+        "example": "color unit instanton",
+        "inverse_response_exponent_mod4": 2
+      },
+      {
+        "bare_index_mod4": 2,
+        "example": "weak unit instanton",
+        "inverse_response_exponent_mod4": 2
+      },
+      {
+        "bare_index_mod4": 0,
+        "example": "hypercharge line on S2 x S2",
+        "inverse_response_exponent_mod4": 0
+      },
+      {
+        "bare_index_mod4": 0,
+        "example": "trivial gauge on K3",
+        "inverse_response_exponent_mod4": 0
+      }
+    ],
+    "instantons_bare_phase_mod4": [
+      2,
+      2
+    ],
+    "integral_difference": "-4c2(E3)",
+    "inverse_response": "The inverse of that cohomological character cancels the relative D-dependent light phase on the stated ordinary subgroup.",
+    "light_minus_c2": "2e^2-6c2(E3)-2c2(E2)",
+    "nontrivial_torsion_example": {
+      "characteristic_exponent_mod4": 2,
+      "manifold": "L(4,1) x S2",
+      "p1_torsion_class": "2uv",
+      "relative_APS_eta_mod1": "1/2",
+      "relative_phase": -1,
+      "sphere_index_as_lens_bundle_after_t4_equals_1": "t - 1/t"
+    },
+    "pure_C4_and_gravity_coordinates_mod1": [
+      0,
+      0
+    ],
+    "pure_linear_and_cubic_moments": [
+      8,
+      8
+    ],
+    "relative_primitive_response_order": 2
+  },
+  "schema": "susy_v113_compact_wall_monodromy_v1",
+  "terminal_decision": {
+    "R_compensated_flat_parallel_supercharge_witness": true,
+    "closed_gates": [],
+    "finite_compact_singlet_wall_tensor_constructed": true,
+    "full_six_dimensional_vacuum_or_anomaly_inflow_constructed": false,
+    "relative_ordinary_light_anomaly_inverse_identified": true,
+    "same_action_microscopic_parent_accepted": false
+  },
+  "version": "V113"
+}
