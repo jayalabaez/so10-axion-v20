@@ -1,0 +1,155 @@
+{
+  "artifact_hashes": {
+    "susy_v136_spinc_compensator_descent_audit.py": "3cae6f0c41912e050fb97b7beb01106115871a86eaed718b660038363c3a1d06",
+    "test_susy_v136_spinc_compensator_descent_audit.py": "62848155d9bd8be1718b850e2c3687840fd565d8bd9afe55c58080b3bc2a0064"
+  },
+  "bordism_proof": "The central double covering Spin(11) x U(1) -> Spin-c(11) has classifying-space homotopy fiber BC2 and induces an equivalence in homology at the prime three. Smash the associated map with the reduced BC3 space. Relative spin bordism is then three-primary on both sides, by the AHSS or by localization of the suspension spectrum. The covering induces an isomorphism on these relative bordism groups. The normalized relative phase is flat by the unchanged local curvature at flat t and hence factors through this group. Its pullback is V135's zero anomaly, so it vanishes on all smooth spin seven-manifolds with independent Spin-c(11) gauge structure in the stated even hyperbolic normalization. This is a bordism transfer of the phase, with no requirement that each gauge bundle lift.",
+  "bulk_factorization_core_sha256": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+  "continuous_Cartan": {
+    "fixed_weight_continuous_lift_possible_even_rationally": false,
+    "integral_no_go_for_paired_representatives": "Keep the two charge-six vector weights opposite, set the charge-four vector and charged singlet weights to zero as continuous integers, and permit any spin-R or neutral lifts with the fixed finite residues. The odd terms still vanish. The fermion x\u00b2*t\u00b2 coefficient is divisible by three and the P*t\u00b2 coefficient is two modulo three. For an integral t\u00b2 source shift (v1,v2), the tensor x\u00b2 coefficient minus 74 times its P coefficient equals -384*v2, divisible by three. The fermions violate that congruence. This excludes every integral lift in this paired class, even allowing arbitrary neutral weights.",
+    "required_total_source_coefficients_t_squared": [
+      "5/2",
+      "-9/4"
+    ],
+    "required_total_source_coefficients_xt": [
+      "0",
+      "0"
+    ],
+    "scope": "This treats t as an independent continuous Cartan, with the same integer weights used in the finite certificate, fixed lattice and matter, and all possible ordinary degree-four source shifts with zero value at t=0. The linear terms force both xt coefficients to vanish. Matching the lambda*t\u00b2 and P*t\u00b2 terms fixes both t\u00b2 coefficients. The x\u00b2*t\u00b2 and t\u2074 terms then disagree even over the rationals. This tests one continuous lift of the compensator. The geometric normal rotation couples to tangent and orbifold data and requires its own calculation.",
+    "uncanceled_index_terms": "35*t**4/8 - 148*t**2*x**2"
+  },
+  "core_sha256": "5410f25c9c2f5775db6984474723ab93ed8520d345b73ab354bd300c9420e95a",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "integral_differential_patch": {
+    "coefficient_solutions_mod3": [
+      {
+        "beta": [
+          0,
+          1
+        ],
+        "gamma": [
+          1,
+          1
+        ]
+      },
+      {
+        "beta": [
+          1,
+          0
+        ],
+        "gamma": [
+          1,
+          1
+        ]
+      }
+    ],
+    "construction": "V is the oriented gauge vector and h is the differential first Chern class of the determinant. Define ell as lambda(V \u2295 h_R) - h\u00b2 using the canonical induced Spin structure. Then 2ell=p1(V)-h\u00b2. Twisting by the central line -t sends h to h-2t and ell to ell+2ht-2t\u00b2. Degree four is torsion-free on the universal space after adding the continuous character used to define this twist, so the half relation determines the topological transformation. The natural differential identity follows from the Chern\u2013Weil formula and the vanishing of H\u00b3 with R/Z coefficients on that space. With t flat and 3t=0 the correction is integral even when the determinant has no square root. On a lift h=2x the term 2ht equals 4xt=xt.",
+    "four_times_matter_minus_tensor": "336*ell*h*t - 384*ell*t**2 + 35568*h**3*t - 106356*h**2*t**2 - 1248*h*lambda*t + 140352*h*t**3 + 1233*lambda*t**2 - 68625*t**4",
+    "marked_normal": "For a separate flat order-three normal reference N use (0,1) 2h(t-N)+(1,1)(t\u00b2-N\u00b2). This vanishes on the locked marked family as a differential class, including nonliftable determinant backgrounds. The proof uses the specified flat reference and the ordinary even hyperbolic cup.",
+    "source_correction": "(0,1) 2*h*t + (1,1)t\u00b2, with h the unshifted charge-two determinant and t the flat order-three compensator."
+  },
+  "nonliftable_product": {
+    "Dirac_indices_vector_times_det_cubed_and_adjoint": [
+      101,
+      18
+    ],
+    "determinant_square_on_X": 2,
+    "manifold": "(S\u00b2 x S\u00b2) x L(3;1). On X=S\u00b2 x S\u00b2 choose h=A+B and V=h_R \u2295 R\u2079. Together they have a Spin-c(11) lift since w2(V)=h mod 2. The canonical map of the oriented line plane supplies it. The primitive h has no square root and V has no Spin(11) lift.",
+    "method": "Use the four-dimensional spin index on X and the relative round spin eta of -1/3 on the positive-linking lens. Gauge-neutral R fields and neutral retuned hypers have zero index on X. For the tensor calculation the t\u00b2 terms evaluate with the order-three linking pairing +1/3.",
+    "relative_turns_before_after": [
+      "1/3",
+      "0"
+    ],
+    "turns_matter_old_tensor_new_tensor": [
+      "2/3",
+      "1/3",
+      "2/3"
+    ]
+  },
+  "parent_core_sha256": "58f44c1d3babc31681d67def0b3c4cd783a8e90f9333c38cd7ad0f58634ffed1",
+  "schema": "susy_v136_spinc_compensator_descent_v1",
+  "smooth_baseline_bordism": {
+    "Omega7_Spin_BSpinc11": 0,
+    "application": "At t=0 V132 fixes the local polynomial to one half of the even hyperbolic lattice square with Y=(lambda+2ell-58h\u00b2,lambda-ell-19h\u00b2). The lattice is unimodular, a=(2,2) is characteristic, and the two gauge coefficients define integral universal degree-four classes. The smooth shifted Wu\u2013Chern\u2013Simons criterion reduces the remaining anomaly of this ordinary bulk gauge and tangent data to a character of the zero degree-seven bordism group. The V136 vanishing of the normalized relative phase then extends this smooth bulk result to the independent flat order-three compensator in the stated normalization.",
+    "cohomology_bases": [
+      [
+        "u**2",
+        "w4"
+      ],
+      [
+        "u**3",
+        "u*w4",
+        "w6"
+      ],
+      [
+        "u**4",
+        "u**2*w4",
+        "u*w6",
+        "w4**2",
+        "w8"
+      ]
+    ],
+    "homology_proof": "Use BSpin(11) -> BSpin-c(11) -> BU(1). The low-degree mod-two cohomology of the fibre is generated by w4,w6,w7,w8 in these degrees. These classes lift from the universal real gauge vector, giving the Serre module bases through degree eight. Write u=w2(V)=h mod two. There is no H3 or H5 modulo two. H7(F2) is generated by w7=Sq1 w6, which is the reduction of the integral Bockstein of w6. Thus H8(Z) has no two-torsion. Odd-primary homology agrees with the central covering and is even and free here. Integral H7=0 by universal coefficients and H3 also vanishes. In total degree seven the only remaining spin AHSS term is H6(-;F2) in spin degree one. Integral H8 surjects onto H8(-;F2) since H7(Z)=0. The incoming d2 and outgoing d2, dual to Sq2, have ranks two and one and exhaust that term.",
+    "incoming_d2": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "one_loop_coefficients": [
+      "1",
+      "0",
+      "1/2",
+      "-1/2",
+      "-155/2",
+      "11",
+      "2183/2"
+    ],
+    "outgoing_d2": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "terminal_decision": {
+    "absolute_orbifold_anomaly_trivial": false,
+    "closed_gates": [],
+    "independent_continuous_cartan_with_frozen_minimal_lift_matches_tensor_index": false,
+    "ordinary_smooth_relative_anomaly_canceled_on_arbitrary_spinc11_gauge_bundles": true
+  },
+  "version": "V136"
+}
