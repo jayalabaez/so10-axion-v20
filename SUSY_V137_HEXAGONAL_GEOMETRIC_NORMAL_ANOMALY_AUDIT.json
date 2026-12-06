@@ -1,0 +1,102 @@
+{
+  "artifact_hashes": {
+    "susy_v137_hexagonal_geometric_normal_anomaly_audit.py": "1ecfce042418023f4e6037d0f5e79f61b7e435a2fd1633aa15c057d3e558b40c",
+    "test_susy_v137_hexagonal_geometric_normal_anomaly_audit.py": "7a709dd65636709d23aff76248e1e8e6c3101f4e3cc9a1314a651ad987535838"
+  },
+  "at_each_site": true,
+  "bulk_projection_core_sha256": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+  "changed_flavor_assignment": {
+    "independent_curved_flavor_weights_for_A_B_C": [
+      -1,
+      0,
+      1
+    ],
+    "passes_single_factor_of_three_congruence": true,
+    "raw_gauge_coefficients": [
+      "-28/3",
+      "-634/3"
+    ],
+    "scope": "This is a changed curvature assignment. Keep the same geometric fixed-point eigenvalues by retagging the independent flat flavor action. The difference of the A and C continuous charges is -2, which removes the fractional projection at the site while preserving the flat spectrum and canceling h*s\u00b2 in the raw index. If this assignment and the locked R connection are promoted to independent smooth normal-Cartan backgrounds of the same bulk action, V136's integral obstruction for opposite charged vector lifts applies. Site-dependent flavor defects or additional responses require a new action and their own smooth and singular anomaly tests."
+  },
+  "core_sha256": "371106d6b74f1d829ea204c0fff5da5fd35e14b921a68ace8c7fc9681e5b3e29",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "gauge_dependent_local_index": "-8*ell*s - 533*h**2*s/3",
+  "geometric_background": "At a color-untwisted C3 site the geometric normal Euler class is 2s and the lifted normal spin line has C3 phase zeta^-1. The continuous R connection is locked to the inverse spin line. The continuous flavor curvatures are zero, with their frozen flat twists. The charge-two external determinant curvature h varies independently, while its C3 holonomy is included in the net internal characters. The two sites without wall Higgs fields allow the full Spin-c(11) group here. V136's correction using separately marked flat references adds no new local curvature term on this test.",
+  "geometric_cp3_probes": {
+    "background": "Use CP\u00b3 with its spin structure and H the hyperplane class. The complex normal is the square of the line with s=H. The C3 action rotates this line bundle fibrewise. The local anomaly number is read in the six-dimensional fixed stratum of the equivariant disk bundle used as an index probe.",
+    "difference": "509/3",
+    "first_bundle": "Take h=0 with the real gauge vector H_R + H_R + R^7. The vector has a Spin lift, p1=2H\u00b2 and ell=H\u00b2.",
+    "isolation": "Subtract the two backgrounds at equal tangent and normal data and keep the part odd in s by antisymmetrizing under s -> -s and dividing by two. This isolates the displayed mixed terms. Purely geometric terms cancel in the difference. Any extra factor of two from antisymmetrizing leaves the three-primary denominator unchanged.",
+    "mixed_anomaly_numbers": [
+      "-8",
+      "-533/3"
+    ],
+    "second_bundle": "Take h=H with the gauge vector H_R + R^9. It has a Spin-c gauge lift, no separate Spin gauge lift, and ell=0 since p1=h\u00b2."
+  },
+  "inherited_inflow": {
+    "coefficient_difference_on_tensor_generators": [
+      18,
+      60
+    ],
+    "coefficient_order": [
+      "s*ell",
+      "s*h\u00b2"
+    ],
+    "fractional_difference_turns": "2/3",
+    "inherited_inflow_matrix": [
+      [
+        -1,
+        2
+      ],
+      [
+        -19,
+        -58
+      ]
+    ],
+    "quantization": "A localized degree-two source times the inherited degree-four bulk forms gives this matrix. The difference between its two entries is 18 q1+60 q2. Allow each q up to a single factor of three in the denominator, including the 1/3 weight of a C3 fixed stack and arbitrary denominators prime to three. The difference still has no three in its denominator. A smooth cone contribution proportional to the inherited tensor forms obeys the same test if it has that normalization. Honest localized Weyl matter gives a sum of integer normal weights times ch2 of honest Spin-c(11) representations. These have coefficients with denominators at most two in the integral ell,h\u00b2 basis. Ordinary compact axions with integer normal shifts and quantized degree-four couplings have the same absence of a factor of three. The raw difference 509/3 cannot be canceled by these terms.",
+    "raw_coefficients": [
+      "-8",
+      "-533/3"
+    ],
+    "three_primary_bound": "The two-tensor coefficients can be added to any inherited quantized inflow already present. With or without honest wall fields the second total tensor coefficient must have a factor of nine in its denominator at the prime three. This follows from q2=(19*A-B)/96 if the coefficients to cancel are A,B in these conventions. Changing them by numbers with denominators prime to three cannot remove the denominator of three in 19*A-B, and 96 itself contains one factor of three. The ordinary C3 weight supplies at most one factor.",
+    "unique_tensor_only_coefficients_matching_raw_index": [
+      "1229/144",
+      "77/288"
+    ]
+  },
+  "kernel_conventions": "For positive six-dimensional chirality the nonidentity summand is zeta^(k alpha)/(zeta^(-k) exp(s)-zeta^k exp(-s)), averaged over k=1,2 with weight 1/3. This is the spin Dirac normal denominator. The constant term reproduces the difference of the V134 left chiral and conjugate projectors. The R gaugino uses the opposite six-dimensional chirality and half the doublet trace (zeta^k exp(-s)+zeta^(-k) exp(s))/2. Its ch2 is nine times p1(V). The gravity and tensor fields and the eight retuned hypers are gauge neutral and contribute no term in this projection.",
+  "normal_kernel_rows_by_alpha": [
+    [
+      "0",
+      "-2/9",
+      "0"
+    ],
+    [
+      "-1/3",
+      "1/9",
+      "5/18"
+    ],
+    [
+      "1/3",
+      "1/9",
+      "-5/18"
+    ]
+  ],
+  "parent_core_sha256": "5410f25c9c2f5775db6984474723ab93ed8520d345b73ab354bd300c9420e95a",
+  "schema": "susy_v137_hexagonal_geometric_normal_anomaly_v1",
+  "terminal_decision": {
+    "all_inflow_completions_ruled_out": false,
+    "closed_gates": [],
+    "frozen_geometric_curvature_passes_with_inherited_ordinary_inflow": false
+  },
+  "version": "V137"
+}
