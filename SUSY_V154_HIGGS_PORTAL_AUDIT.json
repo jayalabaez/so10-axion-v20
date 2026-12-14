@@ -1,0 +1,594 @@
+{
+  "X_response": {
+    "even_GeV2": 70004072890000.0,
+    "odd_GeV2": 70054431760000.0,
+    "schur_norm_GeV2": 4.162206286e-31,
+    "shift_X_GeV": -6.707196715e-21,
+    "threshold_GeV2": 2.922802299,
+    "threshold_change_GeV2": -2.081103143e-31
+  },
+  "alternative_B": {
+    "A_imag_GeV": 1845977823.0,
+    "B_imag_GeV": 49393163.32,
+    "H_GeV": 6109726798000.0,
+    "cost_over_f2": 0.002570676048,
+    "relative_to_origin_over_f2": -0.997429324
+  },
+  "artifact_hashes": {
+    "susy_v154_higgs_portal_audit.py": "064d5002f89086fe397b5e04caedf708de1965f8e4bfdc6a7eba6ec3ce523af6",
+    "test_susy_v154_higgs_portal_audit.py": "50da8b76c3d48b7f6c9418c5988d71708d68aacd6a9e6f6f7eccf4a726b87b51",
+    "test_v154_higgs_portal.py": "342c59681309a304816eb346144185e52204a7b28c8df4fa92f214a2e6e606ce",
+    "test_v154_portal_cooling.py": "9b57b6ec8e1355a92105a439e81b850966b0a6e95b62594413a8fde900bd7ff6",
+    "test_v154_portal_vacuum.py": "90bc85b4e2ad7d7e241a2f3ebf9167baab43b25a9c19b4b38af4250632d171f9",
+    "test_v154_relic_transfer.py": "4c30a3e49b8401cfbd784e550b3fe19599901880839893ecceb7b5493cdcce16",
+    "v154_higgs_portal.py": "7c97870b1e545fe92837dcda8cf29eb85559f773279225730b954b65b7feed2a",
+    "v154_portal_cooling.py": "2e44eebdbbac2a1a814dde4c6d77ab355510e0c4daf6d9973699860317285325",
+    "v154_portal_vacuum.py": "8fb627e930556b78312475f01aae4a59269b89faf7ab9d82cdd1e00c49405bcc",
+    "v154_relic_transfer.py": "dd02f7fee7a2bbc8d76b4df57207b8915c3e9d85e18102be141a0966dad51353"
+  },
+  "core_sha256": "b0a714e4b7491146d7f630509c285b9edb0bb06f99792283bb355f468e433657",
+  "coupling": 1e-07,
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "goldstino": {
+    "allowed_fraction_of_thermal": 1.20786761e-06,
+    "allowed_yield": 2.096077842e-09,
+    "decay_controls": [
+      {
+        "T_R_GeV": 1000.0,
+        "budget_ratio": 0.004826849976,
+        "gauginos": 1.737934901e-12,
+        "sfermions": 8.379518379e-12,
+        "total": 1.011745328e-11,
+        "yields": [
+          9.007675587e-13,
+          6.196473128e-13,
+          2.175200299e-13,
+          2.83867122e-13,
+          6.945230217e-13,
+          2.65136845e-13,
+          1.21896617e-12,
+          7.21190984e-13,
+          3.283660639e-13,
+          4.601218233e-13,
+          5.087616076e-13,
+          2.427793831e-12,
+          1.470790911e-12
+        ]
+      },
+      {
+        "T_R_GeV": 10000.0,
+        "budget_ratio": 1.716777124,
+        "gauginos": 8.712577647e-10,
+        "sfermions": 2.727240724e-09,
+        "total": 3.598498489e-09,
+        "yields": [
+          4.489930627e-12,
+          1.173418733e-10,
+          7.494259608e-10,
+          4.64199495e-10,
+          1.094225476e-10,
+          1.806292232e-10,
+          3.117413144e-11,
+          1.791790157e-12,
+          1.121818667e-09,
+          3.839189721e-10,
+          3.678278216e-10,
+          6.269792345e-11,
+          3.7601531e-12
+        ]
+      },
+      {
+        "T_R_GeV": 80886695.55,
+        "budget_ratio": 1.89047016,
+        "gauginos": 9.683762846e-10,
+        "sfermions": 2.994196328e-09,
+        "total": 3.962572613e-09,
+        "yields": [
+          4.521327832e-12,
+          1.236056202e-10,
+          8.402493365e-10,
+          5.111126472e-10,
+          1.148958856e-10,
+          1.950491728e-10,
+          3.188034686e-11,
+          1.796971757e-12,
+          1.257504746e-09,
+          4.163670335e-10,
+          3.976922558e-10,
+          6.412572409e-11,
+          3.771544853e-12
+        ]
+      }
+    ],
+    "mass_GeV": 0.2099158682,
+    "thermal_budget_ratio": 827905.3033,
+    "thermal_yield": 0.001735353961
+  },
+  "hot": {
+    "hard": {
+      "V153_end": {
+        "eq": 0.405115,
+        "t": 0.814672,
+        "total": 0.327744,
+        "x": 200.0
+      },
+      "Y": 0.003113195559,
+      "outcome": "upper_exit",
+      "peak_x": 200.0,
+      "t": 0.8146723039,
+      "x": 200.0
+    },
+    "screened": {
+      "V153_end": {
+        "eq": 1.53748e-09,
+        "t": 0.08,
+        "total": 0.0020203,
+        "x": 0.0897187
+      },
+      "Y": 1.919026154e-05,
+      "outcome": "inside",
+      "peak_x": 46.2,
+      "t": 0.08,
+      "x": 0.08971871811
+    }
+  },
+  "inputs": {
+    "actions_at_10_TeV": [
+      350.273329,
+      199.638422,
+      87.68560508
+    ],
+    "b": 505.5596508,
+    "cold_saddle": 173.0209219,
+    "first_YM_GeV": 244328912400.0,
+    "gstar": 240.0,
+    "h": 0.6,
+    "k": 0.2,
+    "m": 2.0,
+    "reduced_planck_GeV": 2.435e+18,
+    "sqrt_f_GeV": 1011083694.0,
+    "zero": 2527.798254
+  },
+  "late": {
+    "T_dom_without_decay_GeV": 47592.50805,
+    "T_start_GeV": 80886695.55,
+    "T_width_equals_H_GeV": 591342.8765,
+    "exponent_at_dom": 52.66782355,
+    "initial_yield": 1.919026154e-05,
+    "lifetime_light_s": 8.934119455e-19,
+    "passes": true,
+    "peak_energy_ratio_upper": 0.06915861346,
+    "residual_budget_ratio_upper": 1.26897366e-09,
+    "residual_yield_upper": 2.568834012e-28,
+    "source_yield_upper": 1.278338885e-11,
+    "upper_width_over_H_start": 7.562422664e-05,
+    "z_start": 22.99544764
+  },
+  "matching": {
+    "A_translation_GeV": 1223883001000000.0,
+    "B_linear_test_GeV2": 2.474896293e+24,
+    "flat_overlap_coefficient_at_30M": 4.558575006e-05,
+    "induced_XA_abs_GeV": 734329800800000.0,
+    "induced_f_shift_over_f": 439568787900.0,
+    "induced_mu_shift_abs_GeV": 122388300.1
+  },
+  "parent_core_sha256": "6fecfb889578374db6e3cf7e48e848670ca61bdd8f41e772b77a682347427705",
+  "reference": {
+    "A_GeV": 0.0,
+    "B_GeV": 0.0,
+    "coupling": 0.0,
+    "first_schur_GeV": 127.3429015,
+    "inertia": [
+      99,
+      3,
+      0
+    ],
+    "largest_zero_GeV2": 8.659871214e-08,
+    "linear_A_GeV3": 0.0,
+    "linear_B_GeV3": -0.0,
+    "log_scale": 1.0,
+    "mu_shift_GeV": 0.0,
+    "remaining_linear_A_GeV3": 0.0,
+    "residual_TeV3": 7.382983114e-15,
+    "schur_norm_GeV2": 0.0,
+    "tan_beta": 10.71941373,
+    "threshold_GeV2": 0.0,
+    "top_loop": true,
+    "v_GeV": 173.9999741
+  },
+  "schema": "susy_v154_higgs_portal_v1",
+  "selection": {
+    "additive_witness": {
+      "inputs": [
+        "fX",
+        "XAA",
+        "mAB",
+        "P_HuHd",
+        "lambda_P_A_HuHd"
+      ],
+      "targets": [
+        "lambda_B",
+        "lambda_XA"
+      ],
+      "witnesses": [
+        [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          1
+        ]
+      ]
+    },
+    "identity_overlap_rank": 2,
+    "old_overlap_rank": 0,
+    "old_rank": 12,
+    "scalar_weights": {
+      "A": 0,
+      "B": 2,
+      "Hd": 0,
+      "Hu": 0,
+      "N": -2,
+      "P": 2,
+      "T": 0,
+      "X": 2,
+      "psi": 1
+    },
+    "terms": {
+      "A Hu Hd": {
+        "allowed": false,
+        "character": 0,
+        "external": 0,
+        "weight": 0
+      },
+      "A psi psi": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "B": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "B A A": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "B Hu Hd": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "P A": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "P A Hu Hd": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "X A": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      },
+      "X A Hu Hd": {
+        "allowed": true,
+        "character": 2,
+        "external": 0,
+        "weight": 2
+      }
+    }
+  },
+  "tadpole_checks": [
+    {
+      "A_GeV": 2.787327938e-18,
+      "B_GeV": 1.384173848e-13,
+      "coupling": 1e-07,
+      "first_schur_GeV": 127.3212241,
+      "inertia": [
+        99,
+        3,
+        0
+      ],
+      "largest_zero_GeV2": 1.190880411e-07,
+      "linear_A_GeV3": 0.0,
+      "linear_B_GeV3": -0.0,
+      "log_scale": 0.0,
+      "mu_shift_GeV": 2.787327938e-25,
+      "remaining_linear_A_GeV3": 0.0,
+      "residual_TeV3": 3.830269435e-15,
+      "schur_norm_GeV2": 4.82869242e-21,
+      "tan_beta": 10.71941444,
+      "threshold_GeV2": 2.922802299,
+      "top_loop": true,
+      "v_GeV": 173.96861
+    },
+    {
+      "A_GeV": -2.848846268e-15,
+      "B_GeV": 2.831177753e-10,
+      "coupling": 1e-07,
+      "first_schur_GeV": 127.3212241,
+      "inertia": [
+        99,
+        3,
+        0
+      ],
+      "largest_zero_GeV2": 6.139289797e-08,
+      "linear_A_GeV3": 30975440.83,
+      "linear_B_GeV3": -1157148451.0,
+      "log_scale": 2.0,
+      "mu_shift_GeV": -2.848846268e-22,
+      "remaining_linear_A_GeV3": 13409.90705,
+      "residual_TeV3": 1.032507413e-14,
+      "schur_norm_GeV2": 4.82869242e-21,
+      "tan_beta": 10.71941444,
+      "threshold_GeV2": 2.922802299,
+      "top_loop": true,
+      "v_GeV": 173.96861
+    },
+    {
+      "A_GeV": -1.33526115e-15,
+      "B_GeV": 1.332171592e-10,
+      "coupling": 1e-07,
+      "first_schur_GeV": 88.19407344,
+      "inertia": [
+        99,
+        3,
+        0
+      ],
+      "largest_zero_GeV2": 5.939061879e-08,
+      "linear_A_GeV3": 14567687.25,
+      "linear_B_GeV3": -544205146.3,
+      "log_scale": 1.0,
+      "mu_shift_GeV": -1.33526115e-22,
+      "remaining_linear_A_GeV3": 6291.473488,
+      "residual_TeV3": 5.703695164e-16,
+      "schur_norm_GeV2": 4.296040722e-21,
+      "tan_beta": 11.21050194,
+      "threshold_GeV2": 2.922802299,
+      "top_loop": false,
+      "v_GeV": 173.9345997
+    }
+  ],
+  "terminal_decision": {
+    "closed_gates": [],
+    "complete_relic_solution": false,
+    "conditional_AB_removal": true,
+    "full_compact_vacuum_verified": false,
+    "full_lifetime_established": false,
+    "local_projected_stability": true,
+    "pressure_sign_resolved": false,
+    "projected_operator_allowed": true,
+    "radiatively_protected_vacuum_energy": false,
+    "reheat_limit_established": false,
+    "source_suppression_derived": false,
+    "thermal_selection_established": false,
+    "thermal_stable_gravitino_excess": true
+  },
+  "thermal_source": {
+    "real_shift_bound_GeV": 4.604132954e-05,
+    "source_GeV3": -160029845700000.0,
+    "t": 0.85,
+    "thermal_mass_squared_GeV2": 3693.023481
+  },
+  "vacuum": {
+    "A_GeV": -1.42302947e-15,
+    "B_GeV": 1.416280963e-10,
+    "coupling": 1e-07,
+    "first_schur_GeV": 127.3212241,
+    "inertia": [
+      99,
+      3,
+      0
+    ],
+    "largest_zero_GeV2": 9.747450056e-08,
+    "linear_A_GeV3": 15487720.42,
+    "linear_B_GeV3": -578574225.7,
+    "log_scale": 1.0,
+    "mu_shift_GeV": -1.42302947e-22,
+    "remaining_linear_A_GeV3": 6704.953525,
+    "residual_TeV3": 2.053912596e-15,
+    "schur_norm_GeV2": 4.82869242e-21,
+    "tan_beta": 10.71941444,
+    "threshold_GeV2": 2.922802299,
+    "top_loop": true,
+    "v_GeV": 173.96861
+  },
+  "variations": [
+    {
+      "late": {
+        "T_dom_without_decay_GeV": 47592.50805,
+        "T_start_GeV": 80886695.55,
+        "T_width_equals_H_GeV": 295671.4382,
+        "exponent_at_dom": 13.16695589,
+        "initial_yield": 1.919026154e-05,
+        "lifetime_light_s": 3.573647782e-18,
+        "passes": false,
+        "peak_energy_ratio_upper": 0.1382047396,
+        "residual_budget_ratio_upper": 181326576.8,
+        "residual_yield_upper": 3.670666243e-11,
+        "source_yield_upper": 1.278322327e-11,
+        "upper_width_over_H_start": 1.890605666e-05,
+        "z_start": 22.99544764
+      },
+      "vacuum": {
+        "A_GeV": -7.115143582e-16,
+        "B_GeV": 7.081406688e-11,
+        "coupling": 5e-08,
+        "first_schur_GeV": 127.3374825,
+        "inertia": [
+          99,
+          3,
+          0
+        ],
+        "largest_zero_GeV2": 1.370734549e-07,
+        "linear_A_GeV3": 7743860.208,
+        "linear_B_GeV3": -289287112.8,
+        "log_scale": 1.0,
+        "mu_shift_GeV": -3.557571791e-23,
+        "remaining_linear_A_GeV3": 3352.476763,
+        "residual_TeV3": 7.771561172e-16,
+        "schur_norm_GeV2": 1.207499589e-21,
+        "tan_beta": 10.71941391,
+        "threshold_GeV2": 0.7307005748,
+        "top_loop": true,
+        "v_GeV": 173.9921336
+      }
+    },
+    {
+      "late": {
+        "T_dom_without_decay_GeV": 47592.50805,
+        "T_start_GeV": 80886695.55,
+        "T_width_equals_H_GeV": 591342.8765,
+        "exponent_at_dom": 52.66782355,
+        "initial_yield": 1.919026154e-05,
+        "lifetime_light_s": 8.934119455e-19,
+        "passes": true,
+        "peak_energy_ratio_upper": 0.06915861346,
+        "residual_budget_ratio_upper": 1.26897366e-09,
+        "residual_yield_upper": 2.568834012e-28,
+        "source_yield_upper": 1.278338885e-11,
+        "upper_width_over_H_start": 7.562422664e-05,
+        "z_start": 22.99544764
+      },
+      "vacuum": {
+        "A_GeV": -1.42302947e-15,
+        "B_GeV": 1.416280963e-10,
+        "coupling": 1e-07,
+        "first_schur_GeV": 127.3212241,
+        "inertia": [
+          99,
+          3,
+          0
+        ],
+        "largest_zero_GeV2": 9.747450056e-08,
+        "linear_A_GeV3": 15487720.42,
+        "linear_B_GeV3": -578574225.7,
+        "log_scale": 1.0,
+        "mu_shift_GeV": -1.42302947e-22,
+        "remaining_linear_A_GeV3": 6704.953525,
+        "residual_TeV3": 2.053912596e-15,
+        "schur_norm_GeV2": 4.82869242e-21,
+        "tan_beta": 10.71941444,
+        "threshold_GeV2": 2.922802299,
+        "top_loop": true,
+        "v_GeV": 173.96861
+      }
+    },
+    {
+      "late": {
+        "T_dom_without_decay_GeV": 47592.50805,
+        "T_start_GeV": 80886695.55,
+        "T_width_equals_H_GeV": 1774028.629,
+        "exponent_at_dom": 474.0104119,
+        "initial_yield": 1.919026154e-05,
+        "lifetime_light_s": 9.926799395e-20,
+        "passes": true,
+        "peak_energy_ratio_upper": 0.02316765433,
+        "residual_budget_ratio_upper": 1.194156051e-28,
+        "residual_yield_upper": 2.41737774e-47,
+        "source_yield_upper": 1.278515499e-11,
+        "upper_width_over_H_start": 0.0006806180397,
+        "z_start": 22.99544764
+      },
+      "vacuum": {
+        "A_GeV": -4.269112531e-15,
+        "B_GeV": 4.248830909e-10,
+        "coupling": 3e-07,
+        "first_schur_GeV": 127.1476708,
+        "inertia": [
+          99,
+          3,
+          0
+        ],
+        "largest_zero_GeV2": 8.388716546e-08,
+        "linear_A_GeV3": 46463161.25,
+        "linear_B_GeV3": -1735722677.0,
+        "log_scale": 1.0,
+        "mu_shift_GeV": -1.280733759e-21,
+        "remaining_linear_A_GeV3": 20114.86058,
+        "residual_TeV3": 2.664535259e-15,
+        "schur_norm_GeV2": 4.333287311e-20,
+        "tan_beta": 10.7194201,
+        "threshold_GeV2": 26.30522069,
+        "top_loop": true,
+        "v_GeV": 173.7175154
+      }
+    }
+  ],
+  "version": "V154",
+  "widths": [
+    {
+      "A_probability": 0.9706722681,
+      "HH_GeV": 1.836374689e-08,
+      "higgsinos_GeV": 7.183758503e-07,
+      "mass_GeV": 1860025772.0,
+      "mode": "odd",
+      "width_GeV": 7.367395972e-07
+    },
+    {
+      "A_probability": 0.4933113032,
+      "mass_GeV": 1995294601.0,
+      "mode": "Weyl",
+      "width_GeV": 7.832821507e-07
+    },
+    {
+      "A_probability": 0.02882013917,
+      "HH_GeV": 7.760098856e-07,
+      "higgsinos_GeV": 2.313503162e-08,
+      "mass_GeV": 2017501579.0,
+      "mode": "even",
+      "width_GeV": 7.991449172e-07
+    },
+    {
+      "A_probability": 0.02932773187,
+      "HH_GeV": 7.864528214e-07,
+      "higgsinos_GeV": 2.365175236e-08,
+      "mass_GeV": 2026864451.0,
+      "mode": "odd",
+      "width_GeV": 8.101045738e-07
+    },
+    {
+      "A_probability": 0.5066886968,
+      "mass_GeV": 2049402101.0,
+      "mode": "Weyl",
+      "width_GeV": 8.263395307e-07
+    },
+    {
+      "A_probability": 0.9711798608,
+      "HH_GeV": 2.879583881e-08,
+      "higgsinos_GeV": 8.399028398e-07,
+      "mass_GeV": 2173548030.0,
+      "mode": "even",
+      "width_GeV": 8.686986786e-07
+    }
+  ]
+}
