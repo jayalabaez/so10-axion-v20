@@ -1,0 +1,788 @@
+{
+  "artifact_hashes": {
+    "susy_v144_visible_hidden_matching_audit.py": "317cc7820577082054b1e67e780451fb1e81a93c5ca72b6a8ea70439d2ca9025",
+    "test_susy_v144_visible_hidden_matching_audit.py": "09c43b988ccfbedebf16617c346aa8700efc9ad719843b7e65e5dc5507e25fbf",
+    "test_v144_kk_matching.py": "2ce56724037ac044c696c92158ce2ab3b3cb967df9ef4cdb8835524848cacaed",
+    "test_v144_thresholds.py": "67d4b323d52752a4712bcd7796bb2ad7ab09f74cfdd73393f5e06e7e87e167e7",
+    "test_v144_vacuum_response.py": "6abce9d6a8bc937133ea3d3edf4bf83b25413393c70fe99117b5b22849b88fb9",
+    "test_v144_visible_running.py": "a255f524aab7b65613f71ab9efa524ff0a65bb6023bdb57cb017059a6c4c315b",
+    "v144_kk_matching.py": "7e7e55f88990f7b2ee1a0bee2c6e7d2b532d9dc816816e8196438c7bb81be365",
+    "v144_thresholds.py": "86e6a03f8584f0f24f318ac8d962ea905031cd4d76d6f962863d56681c459e5c",
+    "v144_vacuum_response.py": "41e2df2ab7d846c0b23c00df9954f88b130897b603d6cbe69caf147005738c69",
+    "v144_visible_running.py": "027df8f54944aac7bc2b3db4b74c407f8f72853ee61ff67bd4b2f2d834e39ec9"
+  },
+  "benchmark": {
+    "benchmark_actions": [
+      48,
+      80
+    ],
+    "bound": "At one loop with the stated scheme shift, S_weak increases with MS and decreases with M. Bound it on 1\u2013100 TeV for MS and 10^15\u201310^17 GeV for M. Take each of rPhi, rD1, rD2 in [1/3,3], with no nonuniversal residual. The resulting interval uses only the weak input and the exact mass-log ratio. The bounds need no fit of the other two couplings and apply only in this specified box.",
+    "effective_hidden2_at_original_inputs": 63.8949521,
+    "hidden2_required_by_visible": 171.76049508,
+    "interpretation": "Identify the V143 reference \u03bc with M. Its targets require S_hidden2(light)=48 and S_hidden3(light)=80. With the default projected splittings, keeping the tree actions 48 and 80 already shifts the hidden SU(2) exponent. If the original target is held fixed, visible matching instead requires a large relative localized or finite correction. A universal change to the whole Spin(14) kinetic term cannot generate that splitting. Varying the input strong coupling by \u00b10.0009 is a sensitivity test only.",
+    "one_loop_bounded_hidden2_action": [
+      159.253408,
+      189.638461
+    ],
+    "original_survives_minimal_matching": false,
+    "required_product_with_zero_delta_at_reference_weak": 5.60402535e+53,
+    "strong_input_and_refit_hidden2": [
+      [
+        0.1168,
+        173.118772
+      ],
+      [
+        0.1186,
+        170.421167
+      ]
+    ],
+    "visible_minus_hidden_delta_needed_at_fixed_target": 123.76049508,
+    "weak_at_original_inputs": 62.21629272
+  },
+  "core_sha256": "92453326e131da8a61bc6f0657f2d69e1f9d617382c4bb43f1e58c2c8b2d62bb",
+  "finite_determinants": {
+    "broken_vector_mass_squared_product": "m**2*n**2*z**2",
+    "chiral_mass_product": "m**2*n**2*z",
+    "kinetic": "A kinetic insertion on unbroken generators has metric I+r u u\u2020. The nonzero generalized eigenvalue product of D relative to the unperturbed product is (1+r)/(1+r u\u2020u), from the coefficient linear in the spectral parameter divided by the kinetic determinant. For N nonzero rotation orbits at a fixed point, u\u2020u=1+3N. A massive vector has b=\u22122T, so the additional log C is C_adj log[(1+r(1+3N))/(1+r)]. Only visible nonabelian adjoints enter this particular insertion.",
+    "proof": "Truncate the cover to complete rotation orbits. In each broken-generator channel let D=diag(0,m\u2081\u00b2,\u2026) and u\u2080=1. A single-site mass adds mV\u00b2 u u\u2020. Only the term from the zero-mode cofactor survives in the determinant, giving mV\u00b2 times the product of the unperturbed nonzero m_n\u00b2. For a pair of bulk chirals the mass block is a localized rank-one matrix plus diagonal KK pairings to the conjugate modes. Expanding along the conjugate rows and columns forces every massive pairing, leaving the zero-mode Higgs entry. Thus these mass mixings alone do not alter the logarithmic products. This assumes the supersymmetric projected quadratic operators and a common mode cutoff.",
+    "unbroken_nonzero_squared_product_ratio": "(r + 1)/(r*x**2 + r*y**2 + r + 1)"
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "c3a9cf71b19b08e7a9fafaca171767a37401b3578adf50f6f584d2227918d3e0",
+  "projected_thresholds": {
+    "Higgs_indices": {
+      "0": [
+        "3/5",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "1": [
+        "2/5",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "2": [
+        "3/5",
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "3": [
+        "2/5",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "4": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    "base_log_C": [
+      -13.2495672405,
+      -14.2162927182,
+      -12.506177238,
+      -15.8949520996,
+      0.0
+    ],
+    "difference": "With unit vector mass parameter the universal spectator and dual terms drop out of L_hidden2\u2212L_weak. The remaining factor C_hidden2/C_weak from mass logs alone is 4(3/5)^6 rPhi rD1 rD2, where rD1,rD2 are the two hidden-doublet mirror mass ratios. The broken vectors supply (3/5)^6 and the Higgs masses supply 4 rPhi. A common brane kinetic shift for all Spin(14) directions also cancels in this difference.",
+    "formula": "Take the common matching reference M to be the unit broken-vector mass. Extrapolate each light theory to M in a mass-independent scheme. For dS/d log \u03bc=\u2212b, each heavy multiplet contributes L_i=b_i log(m/M) to log C_i. Thus S_i(light,M)=S_parent\u2212L_i+\u03b4_i. A chiral contributes T_i and a massive vector with its eaten chiral contributes \u22122T_i. The residual \u03b4_i includes local terms, finite matching, changes of scheme and any uncomputed tower effects. In a hidden block log|C_i|=L_i\u2212\u03b4_i in this convention. A reference different from M also changes the explicit power of \u03bc in \u039b^(2N).",
+    "hidden_to_weak_factor": "2916/15625",
+    "mass_terms": [
+      [
+        "vector",
+        1,
+        [
+          "-58/5",
+          "-6",
+          "-8",
+          "-6",
+          "0"
+        ]
+      ],
+      [
+        "vector",
+        2,
+        [
+          "-24/5",
+          "-4",
+          "0",
+          "-4",
+          "0"
+        ]
+      ],
+      [
+        "vector",
+        3,
+        [
+          "-2/5",
+          "-6",
+          "-4",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "vector",
+        4,
+        [
+          "-28/5",
+          "-4",
+          "-2",
+          "-4",
+          "0"
+        ]
+      ],
+      [
+        "vector",
+        5,
+        [
+          "-8/5",
+          "0",
+          "-4",
+          "-6",
+          "0"
+        ]
+      ],
+      [
+        "vector",
+        6,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "Phi",
+        1,
+        [
+          "2/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "Phi",
+        2,
+        [
+          "3/5",
+          "1",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "Phi",
+        3,
+        [
+          "2/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "Phi",
+        4,
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "dual",
+        1,
+        [
+          "12",
+          "10",
+          "9",
+          "10",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_0",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_1",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_2",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_3",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_4",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "fourteen_5",
+        1,
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "mirror_U_0",
+        1,
+        [
+          "8/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_D_0",
+        1,
+        [
+          "2/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_E_0",
+        1,
+        [
+          "6/5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "H3_site_0",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "H3_mirror_0",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "mirror_U_1",
+        1,
+        [
+          "8/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_D_1",
+        1,
+        [
+          "2/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_E_1",
+        1,
+        [
+          "6/5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "H3_site_1",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "H3_mirror_1",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "mirror_U_2",
+        1,
+        [
+          "8/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_D_2",
+        1,
+        [
+          "2/5",
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "mirror_E_2",
+        1,
+        [
+          "6/5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "H3_site_2",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "H3_mirror_2",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "H2_mirror_0",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        "H2_mirror_1",
+        1,
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    ],
+    "normalization": "With a common generator normalization the zero-mode integral gives 1/g4\u00b2=Aphys/g6\u00b2 plus fixed-site terms. Use S=8\u03c0\u00b2/g\u00b2=2\u03c0/\u03b1. The V133 color vector has k=\u22122, so Y on the seven planes is (1/2,1/2,\u22121/3,\u22121/3,\u22121/3,0,0). Its squared trace in the 14 is 5/3. The Cartans of weak, color and hidden SU(2) each have trace one. Hence g1\u00b2=(5/3)gY\u00b2 and all four normalized bulk actions are S_b. The separate hidden SU(3) uses S_h. The massive abelian directions have zero projection in 6Y apart from the specified unitary blocks.",
+    "order": [
+      "1",
+      "weak",
+      "color",
+      "hidden2",
+      "hidden3"
+    ],
+    "spectrum": "Use canonical quadratic terms, the V134 orbit trace metric and negligible mixing with higher modes. The commutator with H0 gives masses n M, n the absolute sum of two signed plane labels (1,1,2,2,2,3,3). The Higgs pair has masses |a\u22121| rPhi M for a signed single label a. The zero eigenspace stays in the light beta functions. Assume a common dual mass, six complete spectator 14s, three families of heavy mirrors, two hidden-doublet mirror pairs, and three pairs each of hidden triplet spectators and mirrors. A mass ratio denotes the positive magnitude in units of M. The phase of the holomorphic determinant is not fixed by these logarithms.",
+    "total_heavy_b": [
+      "5",
+      "-3",
+      "5",
+      "0",
+      "6"
+    ],
+    "vector_indices": {
+      "1": [
+        "29/5",
+        "3",
+        "4",
+        "3",
+        "0"
+      ],
+      "2": [
+        "12/5",
+        "2",
+        "0",
+        "2",
+        "0"
+      ],
+      "3": [
+        "1/5",
+        "3",
+        "2",
+        "0",
+        "0"
+      ],
+      "4": [
+        "14/5",
+        "2",
+        "1",
+        "2",
+        "0"
+      ],
+      "5": [
+        "4/5",
+        "0",
+        "2",
+        "3",
+        "0"
+      ],
+      "6": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "running_inputs_core_sha256": "07593002755158c96647701da7453b1942114424a5d3aff5318ebb891a2964ae",
+  "schema": "susy_v144_visible_hidden_matching_v1",
+  "stability": {
+    "no_wall": "The reference fitted S_b exceeds 80, so keeping S_h=80 gives no V143 interior solution. A different example keeps t=2 by taking S_h=5 S_b/3 and changing the area and both target scales. The hidden supersymmetric QCD description would require hidden-sector soft terms well below its much lower strong scales. The visible spectrum alone supplies no such protection.",
+    "no_wall_new_targets": {
+      "actions": [
+        155.865543,
+        259.775905
+      ],
+      "area": 16.5378477508,
+      "effective_exponents": [
+        171.7604951,
+        259.775905
+      ],
+      "lower_strong_scale_over_visible_MS": 8.25137506e-08,
+      "soft_test": {
+        "critical_negative_mass_squared_in_MS_units": 2.04387416e-53,
+        "passes_negative_MS_squared_stress": false,
+        "static_curvature_scales_GeV": [
+          6.67269673e-23,
+          3.99513742e-22
+        ]
+      },
+      "t": 2.0,
+      "v2_GeV": 0.001738396516,
+      "v3_GeV": 0.001217869175
+    },
+    "rank": "At fixed vanishing visible fields the supersymmetric potential has zero gauge D terms along the two neutral moduli. A positive visible kinetic term alone does not lift or destabilize them. For constant holomorphic matching factors or wall-only variations as in V143, the 34-field and 46-field rank arguments survive at any interior solution. For additional direct moduli dependence, write the constraint slope as q+\u2202_Z log C. The smallest singular value of q is sqrt(2). A spectral norm smaller than that for the correction suffices for invertibility when the wall superpotential is independent of Z. The actual slope is unknown.",
+    "rank_sufficient_slope_bound": "sqrt(2)",
+    "soft_assumptions": "To test sensitivity, freeze the massive walls and set the meson driver couplings and driver kinetic metric to one. Use the trial logarithmic metric K_iibar=F\u00b2/[4(Re Z_i)\u00b2] with F=2.435e18 GeV as an illustrative normalization. Minimizing over the other composites gives the quadratic potential sum_i v_i\u2074 |q_i\u00b7\u03b4Z|\u00b2/N_i, N_i=2,3. The reported curvature scales are singular values of diag(v_i\u00b2/sqrt(N_i)) q diag(2 Re Z_i/F). These static curvatures do not determine pole masses. The actual normalization, thresholds, supersymmetry-breaking mediation and K\u00e4hler potential are unspecified.",
+    "stress": "For a hypothetical negative contribution \u2212\u03b5 MS\u00b2 times the canonical modulus norm squared, the first flat direction appears at \u03b5=(smallest curvature scale/MS)\u00b2. The sign and magnitude are chosen for a stress test only. No such term is inferred from running the visible couplings. Without a derived soft potential there is no physical stability verdict.",
+    "with_new_visible_wall_term": [
+      {
+        "actions": [
+          48,
+          80
+        ],
+        "area": 5.0929581789,
+        "effective_exponents": [
+          48,
+          80
+        ],
+        "lower_strong_scale_over_visible_MS": 906045.149,
+        "soft_test": {
+          "critical_negative_mass_squared_in_MS_units": 0.0186822549,
+          "passes_negative_MS_squared_stress": false,
+          "static_curvature_scales_GeV": [
+            1547.80964,
+            58120.3767
+          ]
+        },
+        "t": 2.0,
+        "v2_GeV": 38923514770.0,
+        "v3_GeV": 10260127100.0,
+        "visible_gaugino_loop": {
+          "assumptions": "As a separate example take the 12 visible gauginos to have common mass MS at the reference point and a modulus-independent numerator of their soft mass at that scale. Freeze all other masses and thresholds. At leading order S_i(MS) shifts by x=\u03b4S_b, so m_i(x)=MS/(1+x/S_i(MS)). Keep only the finite Weyl determinant at subtraction scale MS with no extra local potential in this test.",
+          "calculation": "The real S_b restoring term from the relaxed driver energy is v\u2082\u2074 x\u00b2/2. Add MS\u2074/(32\u03c0\u00b2) times the sum of n_i (2 log y_i+3/2)/y_i\u2074, where n_i=(1,3,8) and y_i=1+x/S_i(MS). Solve the derivative equation at 65 digits and check the curvature by differentiating the energy. The determinant depends only on this real action in the trial. The other three real directions retain positive local curvature. The shift is far smaller than the precision of the underlying model. It only measures this particular loop in the stated subtraction convention.",
+          "curvature_change_fraction": "3.068403088e-31",
+          "delta_S_b": "9.911125733e-30",
+          "visible_actions_at_MS": [
+            "350.6744901",
+            "200.3304748",
+            "87.52260915"
+          ]
+        }
+      },
+      {
+        "actions": [
+          48,
+          80
+        ],
+        "area": 5.0929581789,
+        "effective_exponents": [
+          48,
+          80
+        ],
+        "lower_strong_scale_over_visible_MS": 980900.368,
+        "soft_test": {
+          "critical_negative_mass_squared_in_MS_units": 0.0134137319,
+          "passes_negative_MS_squared_stress": false,
+          "static_curvature_scales_GeV": [
+            948.173384,
+            35603.987
+          ]
+        },
+        "t": 2.0,
+        "v2_GeV": 30464717570.0,
+        "v3_GeV": 8030412364.0,
+        "visible_gaugino_loop": {
+          "assumptions": "As a separate example take the 12 visible gauginos to have common mass MS at the reference point and a modulus-independent numerator of their soft mass at that scale. Freeze all other masses and thresholds. At leading order S_i(MS) shifts by x=\u03b4S_b, so m_i(x)=MS/(1+x/S_i(MS)). Keep only the finite Weyl determinant at subtraction scale MS with no extra local potential in this test.",
+          "calculation": "The real S_b restoring term from the relaxed driver energy is v\u2082\u2074 x\u00b2/2. Add MS\u2074/(32\u03c0\u00b2) times the sum of n_i (2 log y_i+3/2)/y_i\u2074, where n_i=(1,3,8) and y_i=1+x/S_i(MS). Solve the derivative equation at 65 digits and check the curvature by differentiating the energy. The determinant depends only on this real action in the trial. The other three real directions retain positive local curvature. The shift is far smaller than the precision of the underlying model. It only measures this particular loop in the stated subtraction convention.",
+          "curvature_change_fraction": "2.34912477e-31",
+          "delta_S_b": "7.3832586e-30",
+          "visible_actions_at_MS": [
+            "352.0228423",
+            "199.3287908",
+            "85.20475253"
+          ]
+        }
+      }
+    ]
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "finite_6D_matching_unique": false,
+    "full_vacuum_stabilized": false,
+    "logarithmic_thresholds_derived_in_projected_limit": true,
+    "new_visible_wall_term_has_conditional_fit": true,
+    "physical_soft_stability_verified": false,
+    "reference_V143_benchmark_matches_visible": false
+  },
+  "tower": {
+    "b_per_nonzero_orbit": [
+      -12,
+      -12,
+      -12,
+      -12,
+      36
+    ],
+    "domain": "For unbroken boundary conditions each nonzero momentum triple has one full N=2 vector and one N=2 hyper per bulk hyper. With the V140 hexagonal shells the unbroken tower has b=\u221212 per Spin(14) direction and +36 for the separate SU(3) per orbit. A sharp step cutoff gives a contribution b times sum n_q log(cutoff/sqrt(q)) to S at the first shell when running down from that cutoff. This is a regulator illustration. Its power sensitivity is absorbed into renormalized bulk terms. Wall mass mixing can split levels. The bulk-universal part cancels in the hidden SU(2) minus weak comparison.",
+    "log_sums_at_cutoffs_in_KK_units": {
+      "1": 0.0,
+      "1.5": 0.810930216,
+      "2": 1.673976434,
+      "3": 4.609395939
+    },
+    "unfixed": "The theory does not supply a common regulator and subtraction condition, renormalized localized kinetic functions, wavefunction factors, a physical KK-to-wall scale ratio or normalized superpartner masses. The bulk and wall anomaly coefficients constrain topological couplings, but do not fix finite real kinetic terms. The following tests set unresolved residuals to zero unless explicitly varied."
+  },
+  "version": "V144",
+  "visible": {
+    "base": [
+      {
+        "MS_GeV": 422.3442407,
+        "M_GeV": 1.596667115e+16,
+        "hidden2_light_action_no_new_terms": 160.7925177,
+        "log_C": [
+          -13.249567241,
+          -14.216292718,
+          -12.506177238,
+          -15.8949521,
+          0.0
+        ],
+        "scheme": "one_loop",
+        "visible_common_action": 144.8975656,
+        "visible_common_inverse_alpha": 23.0611638,
+        "weak_light_action": 159.1138583
+      },
+      {
+        "MS_GeV": 16734.70258,
+        "M_GeV": 7511641872000000.0,
+        "hidden2_light_action_no_new_terms": 171.8714105,
+        "log_C": [
+          -13.249567241,
+          -14.216292718,
+          -12.506177238,
+          -15.8949521,
+          0.0
+        ],
+        "scheme": "two_gauge",
+        "visible_common_action": 155.9764584,
+        "visible_common_inverse_alpha": 24.82442436,
+        "weak_light_action": 170.1927511
+      },
+      {
+        "MS_GeV": 14759.59057,
+        "M_GeV": 7741188639000000.0,
+        "hidden2_light_action_no_new_terms": 171.7604951,
+        "log_C": [
+          -13.249567241,
+          -14.216292718,
+          -12.506177238,
+          -15.8949521,
+          0.0
+        ],
+        "scheme": "two_with_top",
+        "visible_common_action": 155.865543,
+        "visible_common_inverse_alpha": 24.80677162,
+        "weak_light_action": 170.0818357
+      }
+    ],
+    "equations": "In log scale use dS_i/dlog \u03bc=\u2212b_i\u2212(sum_j B_ij g_j\u00b2\u2212c_i yt\u00b2)/(16\u03c0\u00b2), g_i\u00b2=8\u03c0\u00b2/S_i. The three tests retain the one-loop term, then gauge two-loop terms, then the top contribution with one-loop Yukawa evolution. The last assumes yt(MZ)=0.97 and tan beta=10 and divides by sin beta across MS. These are diagnostics. Weak-scale finite thresholds, bottom and tau Yukawas, a measured superpartner spectrum, and full two-loop high-scale matching are absent.",
+    "input_control": "Use the V66 numerical inputs at MZ=91.1876 GeV, inverse electromagnetic coupling 127.930, MS-bar weak sine squared 0.23122 and strong coupling 0.1177. Use only the SM and MSSM matrices from V66. Its orphan spectrum is absent. One light Higgs doublet is assumed below MS, with the full MSSM above it. The gauge-neutral singlets and hidden light matter do not enter the visible one-loop running.",
+    "inputs": [
+      127.93,
+      0.23122,
+      0.1177,
+      91.1876
+    ],
+    "matching": "Solve the two differences between the three values S_i(M)+L_i for log MS and log M, then take their common value. Use one universal superpartner scale MS and the MS-bar to DR-bar shift \u2212C_adj/6 in S. All unfixed heavy ratios equal one in the reference run. The vector and Higgs eigenvalue multiples remain explicit. These scales are fitted parameters. A common gauge action plus the two fitted scales uses all three visible inputs."
+  },
+  "wall_trial": {
+    "convention": "Use the same renormalized bulk actions as the chosen V143 example at M. Set the ratio of the localized to the unperturbed zero-mode kinetic term to r=delta/S_b. Fit the common positive delta, M and MS to the three visible inputs after including the kinetic determinant. Assume the first unperturbed KK mass is well above all heavy scales, for instance 30 M, and keep complete unperturbed shells. All remaining counterterms and finite conversions are set to zero at the matching point. These are finite-cutoff existence tests. Changing the cutoff changes the implicit boundary data.",
+    "cutoff_test": "The separate SU(3) has formal b=0 above its six extra pairs and below the first KK shell. With no compensating counterterms the step approximation would give S_h(cutoff)=80\u221236 times the shell log sum. Its negative value by three KK units signals a breakdown of that extrapolation. It is not a regulator-independent upper bound on a microscopic theory.",
+    "deformation": "This is a new boundary condition. At the Higgs wall use a positive kinetic term on the unbroken visible algebra, with the same coefficient for the three normalized factors and zero on the hidden ones. On the orbit the stabilizer-invariant projectors can be transported with the Higgs representative. This tests the quadratic expansion at that vacuum. The coefficient does not follow from anomaly cancellation. Set the independent dual, six spectator 14 and two hidden-doublet mirror masses to one common multiple of M to cancel the hidden mass logs. Leave the other ratios at one. The power is 10+6+2=18. This is a tuning.",
+    "log_C_before_kinetic": [
+      2.6453848591,
+      -0.0874464074,
+      0.7396161784,
+      -0.0,
+      0.0
+    ],
+    "mass_ratio": 2.4182711751,
+    "separate_SU3_action_at_three_KK_step_test": -85.9382538,
+    "trials": [
+      {
+        "MS_GeV": 11324.07928,
+        "M_GeV": 6334988528000000.0,
+        "bulk_plus_wall_inverse_alpha": 27.439185792,
+        "cutoff_over_first_KK": 1.5,
+        "extra_visible_log_C": [
+          0,
+          3.346522184,
+          5.019783276
+        ],
+        "first_unbroken_adjoint_mass_over_KK": 0.433167606,
+        "nonzero_orbits": 2,
+        "relative_wall_kinetic": 2.591781021,
+        "residual_bound": 1e-07,
+        "separate_SU3_action_at_cutoff_step_test": 50.80651222,
+        "wall_action": 124.405489007,
+        "wall_inverse_g_squared": 1.5756139247
+      },
+      {
+        "MS_GeV": 8186.776789,
+        "M_GeV": 4958278753000000.0,
+        "bulk_plus_wall_inverse_alpha": 27.564267759,
+        "cutoff_over_first_KK": 2.0,
+        "extra_visible_log_C": [
+          0,
+          5.279728251,
+          7.919592377
+        ],
+        "first_unbroken_adjoint_mass_over_KK": 0.362152039,
+        "nonzero_orbits": 6,
+        "relative_wall_kinetic": 2.608154212,
+        "residual_bound": 1e-07,
+        "separate_SU3_action_at_cutoff_step_test": 19.73684839,
+        "wall_action": 125.191402189,
+        "wall_inverse_g_squared": 1.5855676315
+      }
+    ]
+  }
+}
