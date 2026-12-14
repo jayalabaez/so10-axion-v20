@@ -1,0 +1,320 @@
+{
+  "angles": {
+    "action_jacobian": "-16*pi**2*A/t",
+    "angle_representatives_at_positive_prefactors": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/4"
+      ],
+      [
+        "1/2",
+        "3/4"
+      ]
+    ],
+    "assumption": "Use the tree-level chiral coordinates Z=2\u03c0[A(t,1/(2t))+i(\u03c6\u2081,\u03c6\u2082)] with period-one angles. A includes a common positive tension unit. For an integral instanton use exp(q\u00b7Z), q=(Q\u2082,Q\u2081). The real actions are S_b=2\u03c0A(t\u22121/t), S_h=2\u03c0A(t+1/t). The ratio of the two angular metric entries for a logarithmic product metric agrees with V140. This is an effective holomorphic normalization. A full K\u00e4hler reduction and threshold calculation have not been performed.",
+    "charge_rows": [
+      [
+        -1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "determinant": 4,
+    "inverse": "For dimensionless actions satisfying 0<S_b<S_h the inverse is t\u00b2=(S_h+S_b)/(S_h\u2212S_b) and A=sqrt(S_h\u00b2\u2212S_b\u00b2)/(4\u03c0). Nonzero complex thresholds shift the angle solutions. The four representatives count solutions on the original torus for fixed phases, before additional identifications or interactions.",
+    "old_null_shift_pairings": [
+      0,
+      -4
+    ]
+  },
+  "artifact_hashes": {
+    "susy_v143_two_hidden_sector_stabilization_audit.py": "9e3bc61089e7058f321cd10190a51bf401825766e83c306d24dc5de6ed5731d5",
+    "test_susy_v143_two_hidden_sector_stabilization_audit.py": "d0f28baf5571a1085e0bae3748e0458966e6dcf05377ee3c7ea2951cd4a60a25",
+    "test_v143_bulk_redesign.py": "d3d425691cae03b0ea5bb95028b5798cc88dfd7e2acebd704f4baa58e60ccbb0",
+    "test_v143_hidden_reduction.py": "12c449ee95385d79e8d415854a1ae5623d0023491b32d6074022c49c51d266e4",
+    "test_v143_quantum_constraints.py": "85136858e463bc3a7e10194c697ef2dd57c22836ce58537141f9cf5857614695",
+    "v143_bulk_redesign.py": "5c2170ee4f350eeae3c44b5dd11d4dcff0beb44ee2b578767e7313b5242e349e",
+    "v143_hidden_reduction.py": "a6a490b37288e389b602827e7963fdf9244054f1505985fd29966a1cd667e842",
+    "v143_quantum_constraints.py": "b5284aa7dc2992ea483288900c8814f1a95758837936ea5f3d6b3a820958a7e4"
+  },
+  "bound_ancestor_cores": {
+    "V134": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+    "V138": "f0e03cdbc5265d65635ff96572fa49185d63197fe4082efd53df63cdb361a7f2",
+    "V140": "8d435b605a183edc39fa7aa1b072d13c712a6936aee9bd9d66af7673abc1e760",
+    "V141": "d211ac9bac0dcd5b64bb35fbdfe684e1782a8722f79918c250370a203a45433a"
+  },
+  "breaking": {
+    "construction": "At the Higgs site take the complex adjoint orbit of v diag(J,J,2J,2J,2J,3J,3J), with J the real plane rotation generator. The centralizer has unitary blocks of sizes 2,3,2. The compact representative commutes with its adjoint. The orbit has 74 tangent directions, all on broken complex gauge orbits. The V134 bilinear with H\u2212iv now has rank 12 of 14. Both kernel components are in the first block. The two original line pairs and a new determinant pair for the last U(2) have nonzero fixed products, equal magnitudes within each pair and three independent abelian charges. Their product drivers and the extra line pair have the same dual-partner construction as V138. The last U(2) leaves a hidden SU(2).",
+    "descent": "In the unitary centralizer let w,c,r be the three determinant characters and h the external determinant line. Taking the spin lift of the three real unitary blocks together with the external plane gives a root z with z\u00b2=w c r h. Project to the V134 group by keeping the first two matrices and z, replacing h_old by h r. Pull back the family and mirror couplings along this map. A bulk Higgs of external charge \u00b16 uses h^(\u00b13) rather than (h r)^(\u00b13), so dress it by the corresponding power of the new determinant breaking line when it occurs in a pulled-back Yukawa. The new breaking lines have scalar normal weight zero. At r=1 the reduced group is the old group times SU(2) with no further identification. This preserves the three light families and one weak Higgs pair at the projected level.",
+    "mass_rank_of_14": 12,
+    "orbit_dimension": 74,
+    "remaining_gauge_dimension": 23,
+    "surviving_6Y_on_W_k_p_hidden": [
+      3,
+      1,
+      0,
+      0
+    ]
+  },
+  "continuous": {
+    "coarse_sources": [
+      "-4*d**2 + 2*ell - 58*h**2 + lambda - 2*u",
+      "-4*d**2 - ell - 19*h**2 + lambda - u"
+    ],
+    "derivation": "The old vector b=(2,\u22121) is orthogonal in U to the primitive direction cH=(\u22122,\u22121). This is necessary without fields charged under both simple groups. The sign is chosen by j\u00b7cH=t+1/t. The new product term is u(\u22123\u03bb+96h\u00b2)+2u\u00b2. Equating the \u03bbu and u\u00b2 coefficients selects 42 triplets. The h\u00b2u term then requires the sum of external charge squares to be 768. The class u is integral and cH belongs to the old even lattice. The simply connected SU(3) count obeys 42\u22126=0 modulo six. This is a polynomial and charge test, without a complete global anomaly or ultraviolet construction.",
+    "index": "-2*ell**2 + 20*ell*h**2 + ell*lambda + 1102*h**4 - 77*h**2*lambda + 96*h**2*u + lambda**2 - 3*lambda*u + 2*u**2",
+    "kinetic_factors": [
+      "t - 1/t",
+      "t + 1/t"
+    ],
+    "lattice_gram": [
+      [
+        -4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "new_part": "96*h**2*u - 3*lambda*u + 2*u**2",
+    "smooth_sources": [
+      "2*ell - 58*h**2 + lambda - 2*u",
+      "-ell - 19*h**2 + lambda - u"
+    ],
+    "tensor_charges": [
+      [
+        2,
+        -1
+      ],
+      [
+        -2,
+        -1
+      ]
+    ],
+    "triplet_count_minus_adjoint_index_mod_six": 0
+  },
+  "core_sha256": "c3a9cf71b19b08e7a9fafaca171767a37401b3578adf50f6f584d2227918d3e0",
+  "coupled_wall_trial": {
+    "argument": "The linearized constraints now contain the two threshold gradients in the wall columns. The 17 driver equations still force all composite variations to zero. The invertible 17 by 17 composite Jacobian in the other hidden equations first forces all driver variations to zero. The wall Hessian then fixes the 12 wall variations. Finally the rank-two gauge matrix fixes both complex moduli. Hence arbitrary finite first derivatives of nonvanishing wall-only matching functions preserve rank in this ansatz. Direct holomorphic dependence of the wall superpotential on the moduli would require a new check.",
+    "limit": "The V141 exchange calculation at fixed geometry gives a physical L^(-3) coefficient. Freezing holomorphic coefficients in a four-dimensional chart is an additional assumption. A dimensional reduction must determine field normalizations and moduli dependence. The 46-field test excludes visible matter, other light singlets, gravity and the massive tower.",
+    "normalized_holomorphic_determinant": -1296,
+    "rank": 46,
+    "threshold_gradients": [
+      [
+        2,
+        0,
+        0,
+        14,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "trial": "For a joint 4D test take the V141 normalized 12-field wall superpotential with constant holomorphic coefficients at its reference point. Write P_i=X+ and M_i=X\u2212. Allow the hidden matching factors to vary as P\u2080\u00b2 M\u2080\u00b9\u2074 M\u2081\u00b2 M\u2082\u00b2 and M\u2080\u2078 M\u2081\u2075 M\u2082\u2075. These are deliberately chosen mixing tests with the mass-insertion powers, not computed thresholds. All factors are one at the benchmark."
+  },
+  "example": {
+    "actions": [
+      48,
+      80
+    ],
+    "dimensionless_area": 5.0929581789407,
+    "inputs": "Write \u039b\u2082\u2074=\u03bc\u2074 C\u2082 exp(q_b\u00b7Z), \u039b\u2083\u2076=\u03bc\u2076 C\u2083 exp(q_h\u00b7Z). Take \u03bc above both strong scales and below the extra charged thresholds. With positive target values and unit matching constants, choose v\u2082/\u03bc=exp(\u221212), v\u2083/\u03bc=exp(\u221240/3). These are chosen benchmarks, not predictions. In general S_i=log|C_i|+2N_i log(\u03bc/|v_i|). Choosing target ratios outside the chamber invalidates this solution.",
+    "t": 2.0,
+    "v2_over_matching_scale": "6.1442123533e-06",
+    "v3_over_matching_scale": "1.6195967923e-06"
+  },
+  "finite_and_local": {
+    "active_rank": 74,
+    "fixed_bulk_per_site": "-4*ell*s - 165*h**2*s + 61*lambda*s/12 + 443*s**3/6 - 10*s*u",
+    "fixed_wall_per_site": "4*ell*s + 165*h**2*s - 61*lambda*s/12 - 443*s**3/6 + 10*s*u",
+    "rotation": "Keep the hexagonal V138 inverse-spin compensator, trivial translations and trivial simple-group gauge twists. Keep the original three vector phase pairs (0,2),(1,1),(2,0). Give all three new vectors and 42 triplets (1,1) so they have no constant chiral field. Switch 42 neutral singlets and the same two conjugate pairs of determinant powers 1 and 2. Nontrivial-character hyper rank rises from 30 to 74, exactly the increase of the gaugino rank. The retuned singlet zero modes have the same allowed X+ bilinears as V138.",
+    "scope": "Use the same localized \u2212tau E term as V138. The new SU(3) has trivial stabilizer and its new integral class is pulled from the quotient. The V139 difference of sources is unchanged. The smooth order-three and horizontal product comparisons check coefficient divisibility for flat characters. They do not certify a full equivariant determinant or a microscopic string sector for the enlarged group.",
+    "smooth_cleared_difference": "336*ell*h*t - 396*ell*t**2 + 36336*h**3*t - 109434*h**2*t**2 - 1272*h*lambda*t + 143400*h*t**3 + 1584*h*t*u + 1233*lambda*t**2 - 68625*t**4 - 1536*t**2*u",
+    "sum_at_three_sites": [
+      "0",
+      "0",
+      "0"
+    ],
+    "twice_horizontal_difference": "306*a**3 - 48*a*ell - 1980*a*h**2 + 63*a*lambda - 120*a*u",
+    "wall_packet": "At each site replace the weight-one 11 by two weight-one 14s. Add 15 neutral fermions and a pair of determinant powers \u00b13, all of weight \u22121. Taking all 17 neutral would leave +9 s h\u00b2. Add a 3 and conjugate 3 of the new SU(3), both of weight five, and six neutral fermions of weight \u22125. Keep the original singlet packet and X drivers. The positive-weight blocks admit X\u2212 and X\u2212^5 masses, respectively, and the negative-weight blocks use X+ and X+^5. The new light hidden fields and their massive partners below cancel pairwise in the wall index."
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "hidden_fields": {
+    "action": "Add both hidden sectors at the Higgs site. For U(2) use two fundamental and two dual chirals. For the separate SU(3) use three flavors of triplets and antitriplets. All these light quarks have scalar normal weight zero. Give every chiral a partner in the dual representation with the opposite fermion weight. Only the partners receive the symmetric evaluation mass dressed by X\u2212. For each independent composite coordinate introduce a gauge singlet driver of scalar weight two and its opposite-fermion-weight partner with an X+ mass. Operators fixing a hidden U(2) baryon to zero use the opposite determinant breaking field to make the operator neutral. All driver terms then have weight two. The SU(3) baryon terms require inverse powers of a mass scale. The trial sets other superpotential terms to zero.",
+    "anomalies": "Each added chiral and partner has opposite full wall index. The two hidden SU(2) descriptions have even doublet count before and after removing partners. Both gauge groups are vectorlike in the light theory. The original family cancellation pulls back with the group map. These are checks of the effective wall fields at the orbit and the usual doublet parity, without an all-background bordism proof.",
+    "blocks": [
+      {
+        "colors": 2,
+        "driver_mirror_components": 6,
+        "flavors": 2,
+        "holomorphic_beta": 4,
+        "invariants_and_drivers": 6,
+        "mass_dressed_by_Xminus": 2,
+        "quark_components": 8,
+        "quark_mirror_components": 8
+      },
+      {
+        "colors": 3,
+        "driver_mirror_components": 11,
+        "flavors": 3,
+        "holomorphic_beta": 6,
+        "invariants_and_drivers": 11,
+        "mass_dressed_by_Xminus": 3,
+        "quark_components": 18,
+        "quark_mirror_components": 18
+      }
+    ]
+  },
+  "parent_core_sha256": "8b682aee4f39b3d6c2da34dce6d8ab4640ae4c9a8735ccfabc6edbfb344032d7",
+  "quantum_constraints": {
+    "composite_count": 17,
+    "constraint_rank": 2,
+    "diagnostic_relaxed_determinant": "8/3",
+    "diagnostic_relaxed_quadratic_form": [
+      [
+        "5/6",
+        "-1/3"
+      ],
+      [
+        "-1/3",
+        "10/3"
+      ]
+    ],
+    "normalized_constraints": [
+      "v12*v34 - v13*v24 + v14*v23",
+      "-antibaryon*baryon + m0*m4*m8 - m0*m5*m7 - m1*m3*m8 + m1*m5*m6 + m2*m3*m7 - m2*m4*m6"
+    ],
+    "normalized_holomorphic_determinant": -16,
+    "physical_chiral_rank": 34,
+    "proof": "Normalize each composite by its target scale and use local variations of Z. In the constraint Jacobian the columns of v12 and m0 form the identity. Eliminate these two variables on the smooth chart. At zero drivers W and all first derivatives vanish. The remaining 17 independent coordinates include both moduli. Their map to all 17 composites has determinant of magnitude four in normalized units. The holomorphic mass pairs these coordinates with 17 drivers. This gives 34 massive chirals, with no auxiliary constraint multipliers counted. At a supersymmetric W=0 point any regular positive K\u00e4hler metric preserves the rank and positivity in this block, also in a four-dimensional supergravity truncation without extra sources.",
+    "relaxation": "For a numerical-coordinate check take unit driver couplings and canonical kinetic terms on this chart. Minimize the quadratic energy over the other 15 composite variations. The two diagonal SU(2) entries share the first constraint variation and the three SU(3) diagonals share the second. The result is q transpose diag(1/2,1/3) q. This checks readjustment of the hidden composites. The matrix entries are not predicted physical masses.",
+    "trial": "In the decoupled four-dimensional N=1 supersymmetric QCD limit use Pf(V)=\u039b\u2082\u2074 for four SU(2) doublets and det(M)\u2212B Btilde=\u039b\u2083\u2076 for three SU(3) flavors. Add W=sum_i \u03ba_i D_i (I_i\u2212I_i*) with nonzero couplings. Here D_i denote new singlet chiral drivers, I_i the six V entries, nine M entries and two baryons. The star labels fixed target parameters. Use V12=V34=v\u2082\u00b2, M=v\u2083\u00b2 times the identity and all other entries zero. Both targets are on smooth quantum branches at the scales they fix. A field-independent constant in W is set to zero. These interactions and target scales are new model inputs."
+  },
+  "schema": "susy_v143_two_hidden_sector_stabilization_v1",
+  "sensitivity": {
+    "area_range": [
+      4.357544473353343,
+      5.747546641114697
+    ],
+    "factor": 2,
+    "proof": "Independently rescale the two target ratios and two absolute matching factors within [1/f,f]. S_b varies by at most 5 log f and S_h by 7 log f. The smallest t and largest area occur at minimum S_b and maximum S_h. The opposite corner reverses both extrema. This checks an open range of constant inputs. It does not bound actual compactification thresholds.",
+    "t_range": [
+      1.7914137632749585,
+      2.3122193288944937
+    ]
+  },
+  "spectrum": {
+    "H_V_T": [
+      344,
+      100,
+      1
+    ],
+    "SU3_triplet_charge_multiplicities": {
+      "-8": 6,
+      "0": 30,
+      "8": 6
+    },
+    "Spin14_vector_external_charges": [
+      6,
+      4,
+      6,
+      0,
+      0,
+      0
+    ],
+    "choice": "Use Spin-c(14) times a separate simply connected SU(3). Write u=ch2 of its fundamental, equal to minus c2. All bulk hypermultiplets are full. Each complex triplet entry denotes one hyper with its conjugate understood. Opposite external charges remove the SU(3) cubic times U(1) anomaly. Three new neutral 14s cancel the irreducible Spin(14) quartic together with the original three charged vectors. The extra triplets replace charged singlets at fixed abelian moments. Only the neutral bin adjusts H\u2212V.",
+    "external_D2_D4": [
+      7440,
+      419136
+    ],
+    "remaining_unswitched_neutrals": 14,
+    "singlets_at_0_2_4_6_8": [
+      56,
+      3,
+      16,
+      5,
+      54
+    ],
+    "switched_neutral_hypers": 42
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "conditional_4D_moduli_block_isolated": true,
+    "full_vacuum_stabilized": false,
+    "global_anomaly_complete": false,
+    "independent_axion_charge_in_redesign": true,
+    "new_action": true,
+    "original_V142_fixed": false,
+    "six_dimensional_matching_and_backreaction_derived": false
+  },
+  "threshold_characters": {
+    "Higgs_mass_entries_on_hidden_planes": [
+      -4,
+      2
+    ],
+    "Spin14_indices_total_broken_hidden": [
+      24,
+      20,
+      4
+    ],
+    "horizontal_IR": [
+      0,
+      0
+    ],
+    "horizontal_UV": [
+      -32,
+      -36
+    ],
+    "mass_powers_Xminus_Xplus": [
+      [
+        18,
+        2
+      ],
+      [
+        18,
+        0
+      ]
+    ],
+    "proof": "For the last SU(2) the 14 has two doublets, so the embedding has unit index. The 24 gaugino modes leave four. The dual orbit consumes ten X\u2212 factors, the six spectator 14s six, the hidden quark mirrors two and the bulk Higgs block two X+ factors. For the separate SU(3) the three spectator pairs and the quark mirrors require 15+3 X\u2212 factors. The UV weights \u221232 and \u221236 agree modulo three with \u22128 and +24 from integrating the two tensor couplings over the sphere. The mass insertions restore zero horizontal weight in both low-energy blocks. Each has 2N gaugino and 2N matter modes, consistent with a quantum constraint. These powers test phases and do not normalize the strong scales."
+  },
+  "version": "V143"
+}
