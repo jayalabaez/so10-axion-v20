@@ -1,0 +1,284 @@
+{
+  "action_change": "Keep the order-three torus, trivial Spin(11) holonomies, the V134 gauge breaking sector and the vector hyper projectors. Keep the finite inverse-spin R holonomy but use flat R curvature when the normal curvature is varied. Impose supersymmetry in the flat vacuum. At a curved background this is an anomaly probe with an independent geometric normal, not a claim of a covariantly constant supercharge.",
+  "artifact_hashes": {
+    "susy_v138_hexagonal_singlet_redesign_audit.py": "e1e21e0e2c3a6c92bf59f74ba10af4c6a5f0e367cd7fdc6f5289948b296d65e1",
+    "test_susy_v138_hexagonal_singlet_redesign_audit.py": "0d444af86328fbdb083a238aabd65c196147e57762fdbb06f45c17374954b272",
+    "test_v138_hexagonal_index.py": "4c79323d59ea9df4016504e09cccc909a1046709d7de0a5c8d8d341a146b2867",
+    "test_v138_hexagonal_wall.py": "8b4c41a3da4b99f0d9ca98145e5f6a759145a405a508323eb6b6600bc2e3e7ec",
+    "v138_hexagonal_index.py": "a8de404e37f4a276b74bc09aa1f54a15ccfea9fc3bfe8724132846e7ce5c2c28",
+    "v138_hexagonal_wall.py": "93a7551910f4da4a20b6f49b1ec059b09b668ab049925584ca1286e32dce2626"
+  },
+  "bound_ancestor_cores": {
+    "V134": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+    "V136": "5410f25c9c2f5775db6984474723ab93ed8520d345b73ab354bd300c9420e95a"
+  },
+  "closed_quotient_period": {
+    "argument": "The index of the invariant Dirac virtual representation is integral. Its identity term is one third of the integrated bulk polynomial on the cover. Each nonidentity contribution summed over the two rotations is the fixed six-form integrated on an ordinary closed fixed component. At a component the stable gravitino tangent twist has the same rank-three tangential part as in the local computation. The fixed form is minus the index density of the displayed full-group wall packet there, with integer period. The reduced Higgs block adds zero polynomial. Subtracting these integer periods proves that the bulk identity term has integral period on these closed quotient tests. The V132 polynomial identifies it with the de Rham tensor product in this normalization. Flat torsion terms are invisible to this argument.",
+    "choice_of_cover": "Use the principal C3 orbibundle of t itself as the smooth cover. In a local chart its total space is (U x C3)/C3 with the stabilizer acting by the primitive t character on the second factor. This action is free, so the total space is a manifold even above a fixed section. Thus horizontal holonomy carried by the same t is included. For the V134 product of deck and geometric rotations, t(a,b)=a+b. Its kernel is the diagonal (a,\u2212a), which acts freely through the deck whenever a is nonzero. At the wall, the rotation-neutralized spin root is s+t and the determinant is h'+2t. The fermion of normal weight r and external weight p uses intrinsic finite weight r+p, so these are exactly its underlying lines. Additional backgrounds depending separately on the old deck label require extra data.",
+    "closed_cycle_response": "Assign the smooth even-U response on Y_free/C3 times exp(2 pi i times the integral of I8 over W divided by three). Here I8 is the cover bulk index polynomial and the sign uses the convention of matching the positive matter phase. For two choices of W, gluing at Y gives a bordism of free ends with only closed fixed components. Equivariant APS on the cover has identity term integral I8/3 and fixed terms with integer periods as above. At free ends the invariant eta is the quotient eta, matched by the smooth V136 result with the V138 finite patch. Thus this exponent is independent of the cap. Applying the same APS formula on W and ordinary APS on the fixed caps cancels their local forms and matches the invariant fermion plus wall phase, modulo integers. This defines a candidate compensating response on these closed cycles, with its inverse used in the path integral.",
+    "cover_normalization": "Cubing the candidate gives the ordinary smooth response on the total t-cover. At the free end this follows by degree-three integration of the pulled-back differential cup. The finite character pulls back to a trivial flat line. Cubing the intervening exponential removes its denominator, and the smooth cobordism formula then gives the cover response. The localized t E_i terms also pull back to zero. This normalization check alone is insensitive to a possible third root of unity.",
+    "domain": "Closed spin eight-dimensional global C3 quotients with only the marked codimension-two fixed components of this type. Require equivariant extensions of the indicated fermion bundles and chiral decompositions, a flat R doublet split into conjugate characters, and compatible spin normal lines. Use the stable gravitino twist T8_C\u22123. The opposite tensor signatures cancel in pairs.",
+    "excision": "Each spin fixed five-manifold with its underlying gauge bundle and normal spin line bounds a spin six-manifold with these data by the degree-five calculation. Over that filling take the disk of the squared normal line with the fibrewise C3 rotation and the odd-order spin lift. Extend the underlying gauge bundle by pullback and restore the prescribed central isotropy. Glue this cap onto the fixed tubular part of a cylinder, smoothing the corners and using compatible connections. The new boundary replaces each fixed tube by a free circle bundle over its cap. This constructs an equivariant eight-dimensional cobordism W with boundary Y minus Y_free. It does not require Y_free to bound.",
+    "limitation": "The construction compares closed phases using the smooth response and bordism. An independent derivation of the local equivariant quadratic refinement from the torsion sources, cutting and gluing on manifolds with corners, and the actual tensor measure require additional work.",
+    "seven_cycle_domain": "Take a closed spin seven-manifold with a smooth C3 action, free outside oriented codimension-two fixed components. Require a separate spin normal line on each component. At every fixed component the spin root has character \u22121 after choosing the rotation orientation, and the gauge isotropy is the fixed central lift. Use only the finite compensator associated to this group action. This domain excludes an extra independent flat C3 bundle on a fixed component. The added wall packet has trivial total stabilizer action. The reduced Higgs block can be factored out of the anomaly comparison by the dual-pair cancellation and the V133 ordinary family result."
+  },
+  "connected_wall_test": {
+    "Omega5_spin_BSpinc11_times_BU1": 0,
+    "incoming_d2": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "outgoing_d2": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "proof": "For ordinary spin walls with a separate normal spin line, append its mod-two class v to V136's cohomology with u=h mod two. H4 has basis u\u00b2,uv,v\u00b2,w4. The two outgoing rows are dual to Sq\u00b2u=u\u00b2 and Sq\u00b2v=v\u00b2. The incoming differential is dual to Sq\u00b2(uv)=u\u00b2v+uv\u00b2 and Sq\u00b2w4=u*w4+w6. Integral H6 reduces onto mod-two H6 since H5 vanishes. These exhaust the only total-degree-five term. The reduced Higgs-site fermions are either the V134 families with zero normal fermion weight or matched dual pairs. This tests ordinary connected wall data. A possible anomaly depending on the independent C3 marking or the full equivariant neighborhood is outside this bordism calculation."
+  },
+  "core_sha256": "f0e03cdbc5265d65635ff96572fa49185d63197fe4082efd53df63cdb361a7f2",
+  "fixed_index": {
+    "V137_locked_R_mixed": "-8*ell*s - 533*h**2*s/3",
+    "choice_rule": "Among opposite-character pairs with eight retuned singlet hypers in total, minimize first the number of charged pairs and then their squared determinant-charge sum. Changing the R connection alone leaves the V137 fractional obstruction. A q pair adds q\u00b2/3 to the determinant coefficient. One square cannot equal two modulo three.",
+    "cp3_raw_with_gravity": [
+      "82",
+      "-89",
+      "84"
+    ],
+    "flat_R_before_singlet_changes": "-2*ell*s - 524*h**2*s/3",
+    "gravity_conventions": "Use lambda=p1(T4)/2 and the spin normal root s. The ghost-subtracted gravitino uses T4 complexified plus the two normal eigenlines minus one. Its R half-trace is \u22121/2 for each nonidentity element. Opposite chiral two-forms cancel in this local polynomial for T=1 with identical geometric and trivial internal tensor actions. Torsion choices of their partition function need separate analysis.",
+    "kernel_K0_R_Rnormal": [
+      "7*s**3/27 - 2*s/9",
+      "-7*s**3/54 + s/9",
+      "-11*s**3/54 + 5*s/9"
+    ],
+    "neutral_hypers_with_nontrivial_character": 4,
+    "pair_counts_q1_through_q4": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "site_six_form": "-2*ell*s - 173*h**2*s + 61*lambda*s/12 + 443*s**3/6"
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "371106d6b74f1d829ea204c0fff5da5fd35e14b921a68ace8c7fc9681e5b3e29",
+  "projection": "Four neutral hypers have nontrivial internal hyperino characters. Additionally switch two hypers each of external charge magnitude 2 and 4 to opposite characters +1 and \u22121 in each pair. In V134 superfield conventions their chiral phase pairs are (2,0) and (0,2), with trivial translations. All remaining singlet pairs use (1,1). The eight switched hypers replace V135's eight neutral choices. The six-dimensional continuous charges, multiplet counts and ordinary bulk anomaly polynomial are unchanged.",
+  "schema": "susy_v138_hexagonal_singlet_redesign_v1",
+  "smooth_compensator": {
+    "beta_and_gamma_mod_three": [
+      [
+        2,
+        2,
+        1,
+        1
+      ]
+    ],
+    "descent": "In the V136 Spin-c basis the correction to each source is 4ht+t\u00b2, equivalent to ht+t\u00b2 for flat order-three t. The four coefficients were scanned modulo three. Exactly one of 81 choices passes this coefficientwise sufficient test. The cleared relative polynomial is an integral multiple of 3t, so the V135 filling argument and V136 transfer apply on the same smooth spin category. This uses the ordinary even hyperbolic normalization.",
+    "four_times_relative_difference": "336*ell*h*t - 384*ell*t**2 + 36336*h**3*t - 109482*h**2*t**2 - 1272*h*lambda*t + 143400*h*t**3 + 1233*lambda*t**2 - 68625*t**4",
+    "free_restriction": "Away from the fixed sections the additional localized torsion terms vanish. The same ht+t\u00b2 correction therefore applies on the free quotient.",
+    "lens_turns_matter_old_tensor_new_tensor": [
+      "1/3",
+      "2/3",
+      "1/3"
+    ],
+    "paired_moment": 5,
+    "relative_matter": "-7*ell*t**2 + 97*h**2*t**2/2 + lambda*t**2/4 - 5*t**4/4"
+  },
+  "tensor_source": {
+    "additional_ordinary_sheet_multiplicities": [
+      0,
+      0,
+      0
+    ],
+    "after_localized_shift": [
+      "0",
+      "0"
+    ],
+    "after_smooth_shift_only": [
+      "n**2",
+      "n**2"
+    ],
+    "bare_on_marked_probe": [
+      "2*f*n",
+      "2*f*n"
+    ],
+    "calculation": "By the equivariant projection formula i_!(i* t)=t E_i. For the three V133 sections N=E0+E1\u22122E2. On the marked family t=N, so t sum E_i=t\u00b2. Thus the net correction is 4ft, which cancels 2ft modulo three for every sphere flux, including zero. The original signed V134 sheet current is removed. On the free complement the divisor line of each section is topologically trivial and its product with flat t vanishes. This construction uses the torus with three individually marked sections. It does not specify the absolute tensor partition function or a worldsheet realization.",
+    "proposal": "Add the same integral class 4ht+t\u00b2\u2212sum_i i_!(i* t) to both sources. The line t is the flat compensator and i includes a fixed stratum. The new terms are localized magnetic couplings to an order-three line. They are separate inputs to the effective action. Their curvature vanishes and they have support at the fixed strata in integral cohomology.",
+    "section_change_before_reduction": [
+      "240*h*t - 6*s0*t - 231*t**2",
+      "78*h*t - 6*s0*t - 69*t**2"
+    ],
+    "section_proof": "Let the spin root be s0\u2212t and the actual external determinant be h\u22122t. Compare to the underlying data s0,h with the isotropy removed. Use compatible split connections at the fixed stratum. Self-intersection restricts the local correction to \u22122t(s0\u2212t). The normal tangent contribution changes by 2(s0\u2212t)\u00b2\u22122s0\u00b2. Each monomial in the summed change is divisible by 3t, hence zero as a differential character. This holds for arbitrary s0 and h on the marked stratum. Underlying smooth charges can still be present."
+  },
+  "terminal_decision": {
+    "V137_frozen_model_rehabilitated": false,
+    "absolute_orbifold_tensor_and_eta_phase_verified": false,
+    "closed_gates": [],
+    "redesign_local_six_form_zero": true,
+    "redesign_marked_integral_source_zero": true,
+    "redesign_ordinary_smooth_relative_test_passes": true,
+    "rigid_vacuum_isolated": false
+  },
+  "version": "V138",
+  "wall_sector": {
+    "Higgs_site_only": {
+      "added_dual_components": 48,
+      "definition": "At the single V134 Higgs site use scalar normal weight zero for the adjoint orbit and two pairs of breaking lines, weight two for their product drivers, and weight one for every family scalar. The family fermions have normal weight zero. The V134 mirror-mass and light Yukawa operators then have total scalar weight two. All original breaking-sector fermions, including the tangent of the nonlinear orbit, are accompanied by new chirals in dual stabilizer representations of opposite fermion normal weight. The corresponding holomorphic associated bundles exist by the same complex-orbit construction as V134. Each old/new pair has opposite index, including its reduced gauge and normal terms.",
+      "masses": "The complex orbit tangent has a nondegenerate invariant symmetric form from the adjoint trace pairing. Each pair of opposite Higgs lines has the symmetric evaluation form. The 42+4 new components can thus have quadratic masses multiplied by X-. The two neutral driver partners use X+. All these new fields have zero expectation values. Their quadratic terms vanish along with first derivatives at the old solution. The three copies of the V134 family block keep their separately vanishing connected gauge anomaly."
+    },
+    "normal_action": "Use the flat R holonomy that compensates the order-three rotation. The four-dimensional superspace coordinate has continuous spin-normal weight +1, so a Weyl fermion of weight r has scalar partner of weight r+1. For an intrinsic wall scalar choose the finite character inverse to its total geometric and external stabilizer phase. Concretely the spin root has phase \u22121 and the external charge-one line has phase \u22121 modulo three. An intrinsic scalar of normal weight w and external charge p needs flavor character w+p modulo three. The preserved superspace coordinate is invariant. A superpotential of normal weight two and zero external charge has exactly the compensating finite character. Bulk hyper scalars used on the wall are the invariant projections.",
+    "per_site_representations": {
+      "11_external_neutral_fermion_weight": 1,
+      "X_plus_X_minus_Z_fermion_weights": [
+        1,
+        -3,
+        1
+      ],
+      "singlets_weight_det_power_copies": [
+        [
+          -9,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          7
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ]
+    },
+    "site_wall_polynomial": "2*ell*s + 173*h**2*s - 61*lambda*s/12 - 443*s**3/6",
+    "sum_at_each_of_three_sites": "0",
+    "wall_masses": {
+      "bilinears_last_row_is_11": [
+        {
+          "X_minus_power": 0,
+          "X_plus_power": 9,
+          "copies": 1,
+          "det_power": 1,
+          "fermion_weight": -9
+        },
+        {
+          "X_minus_power": 0,
+          "X_plus_power": 1,
+          "copies": 1,
+          "det_power": 0,
+          "fermion_weight": -1
+        },
+        {
+          "X_minus_power": 3,
+          "X_plus_power": 0,
+          "copies": 1,
+          "det_power": 0,
+          "fermion_weight": 3
+        },
+        {
+          "X_minus_power": 3,
+          "X_plus_power": 0,
+          "copies": 7,
+          "det_power": 1,
+          "fermion_weight": 3
+        },
+        {
+          "X_minus_power": 5,
+          "X_plus_power": 0,
+          "copies": 1,
+          "det_power": 0,
+          "fermion_weight": 5
+        },
+        {
+          "X_minus_power": 5,
+          "X_plus_power": 0,
+          "copies": 2,
+          "det_power": 4,
+          "fermion_weight": 5
+        },
+        {
+          "X_minus_power": 1,
+          "X_plus_power": 0,
+          "copies": 1,
+          "det_power": 0,
+          "fermion_weight": 1
+        }
+      ],
+      "bulk_masses": "The four retuned neutral hyper zero modes and conjugate singlet pairs of external charges \u00b12 and \u00b14 have scalar normal weight zero. They admit full-rank bilinears multiplied by X+ at one wall, assuming nonzero overlaps in the rigid truncation. The same factor dresses the V134 pair of elevens coupled to the orbit field. Multiplication by a nonzero scalar preserves the rank-nine matrix. No Kaluza-Klein mass gap is inferred from the projected Hessian.",
+      "construction": "Write the invariant driver term Z(X+ X- \u2212 v\u00b2). At nonzero v set the two X values to v and the driver and spectator fields to zero. The relative X rescaling is flat in the rigid truncation. The background normal connection is external here, with no independent four-dimensional vector assumed to eat this mode. Give each spectator a nonzero holomorphic mass using the displayed dimensionless powers of X\u00b1 divided by a mass scale. The 11 and neutral singletons have symmetric self-masses. All determinant pairs have invariant off-diagonal masses.",
+      "extra_rigid_flat_chiral_directions_on_three_sites": 3,
+      "massive_spectator_components_per_site": 34,
+      "normal_product_hessian_rank_out_of_three": 2,
+      "retuned_bulk_zero_mode_components": 8
+    }
+  }
+}
