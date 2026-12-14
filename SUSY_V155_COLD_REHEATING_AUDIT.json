@@ -1,0 +1,1081 @@
+{
+  "artifact_hashes": {
+    "susy_v155_cold_reheating_audit.py": "9ddc622f17edf792b5e5769cc4ae5604f1c0017f95fb2817a6f44739cb2d2020",
+    "test_susy_v155_cold_reheating_audit.py": "1ef3a31821ee51210a365aabc4bda643e3a16399cafa9c9684efb7e763eb7e13",
+    "test_v155_associated.py": "5c4133d606b9f31a4f2e2306f27f87bde5385ba0d6c2e1894ee244f0bd61233d",
+    "test_v155_cold_start.py": "dbc23c6bfff02f72bb082f5e150a0cd90d3f23244d62acf2890f426d62c18c27",
+    "test_v155_flavor_wall.py": "4d2d56ba8c0fccb8b06b626fe4dd40d88832b295df17523dfac0b8ed8e83fb6b",
+    "test_v155_reheating.py": "b205c95aeed0256b8a6987c110dc2ca4a9264943ce59984936070d5a687fef1f",
+    "test_v155_thresholds.py": "ebc1e77be649438eee7149bed69eaa219e758455a1456685106a54dd60255588",
+    "v155_associated.py": "8ae63687d720c1bce9822660ff65f56a8fbe2e96d870e026dfacc8d28e733a3c",
+    "v155_cold_start.py": "0a5587d98c6ee9500737b7a54c74d6b4b4e32de9b70c8ce17154ae97887c1cd8",
+    "v155_flavor_wall.py": "02aeaa9408b3bd6d8b407071264f160685738e0b2a618acd55b5d26780cf3f37",
+    "v155_reheating.py": "fbd369d6023ee637bd30fa5464b46cb5b603a55a5b48973c0dce0d2cd9424459",
+    "v155_thresholds.py": "662ced150515f408d249e7dabbcd028adbfd1b75cfa5ff1946b2f6b469fd9c86"
+  },
+  "core_sha256": "889c8b4731ae42ec7e10e0a4a09eefa4f1eeaadee8fffd3ea9b3260210782a4b",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "parent_core_sha256": "b0a714e4b7491146d7f630509c285b9edb0bb06f99792283bb355f468e433657",
+  "reheating": {
+    "alternate_rate_factor": 1.333333226,
+    "finite_crossing_GeV": 3263.029118,
+    "h_initial_GeV": 0.0001,
+    "inflaton_mass_GeV": 1000000.0,
+    "instant_crossing_GeV": 2505.832117,
+    "reference": [
+      {
+        "TR_GeV": 500.0,
+        "after_join": 2.285128191e-34,
+        "before_join": 7.352588598e-13,
+        "decay_total": 7.352341658e-13,
+        "decays": [
+          8.216626061e-14,
+          4.989349756e-13,
+          1.541329296e-13
+        ],
+        "fraction": 0.00221180173,
+        "inflaton_number_per_entropy": 0.0003527139299,
+        "instant": false,
+        "instant_fraction": 0.002476148959,
+        "instantaneous": {
+          "TR_GeV": 500.0,
+          "after_join": 1.28055519e-12,
+          "before_join": 0.0,
+          "decay_total": 1.280545383e-12,
+          "decays": [
+            1.072615649e-13,
+            8.538999595e-13,
+            3.193838586e-13
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 500.0,
+          "nlsp": {
+            "chemical_over_H_start": 1023003.329,
+            "cross_at_departure_GeV_m2": 4.531332325e-11,
+            "freeze_T_GeV": 146.8824826,
+            "late_yield": 3.909645778e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 500.0,
+          "scatter_by_channel": [
+            2.219387156e-22,
+            1.394728876e-18,
+            8.411841835e-18
+          ],
+          "scatter_by_group": [
+            9.757355825e-18,
+            4.840102623e-20,
+            1.035798759e-21
+          ],
+          "scatter_total": 9.80679265e-18,
+          "total": 5.190200967e-12
+        },
+        "join_T_GeV": 57.44295451,
+        "nlsp": {
+          "chemical_over_H_start": 734796.2357,
+          "cross_at_departure_GeV_m2": 4.534418048e-11,
+          "freeze_T_GeV": 143.9487698,
+          "late_yield": 3.900849738e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 32844.32408,
+          "canonical_amplitude_upper_GeV": 4217.981153,
+          "epsilon": 3.168687227e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867646e-06,
+          "two_body_yield_upper": 5.903429015e-13
+        },
+        "pair_branch_room": 2.963947853e-06,
+        "peak_T_GeV": 32844.32408,
+        "scatter_by_channel": [
+          1.388101502e-18,
+          5.896537203e-18,
+          1.740942208e-17
+        ],
+        "scatter_by_group": [
+          1.383347181e-17,
+          3.849026147e-18,
+          7.01156283e-18
+        ],
+        "scatter_total": 2.469406079e-17,
+        "total": 4.636108598e-12
+      },
+      {
+        "TR_GeV": 1000.0,
+        "after_join": 9.245200318e-22,
+        "before_join": 2.302302608e-11,
+        "decay_total": 2.302099217e-11,
+        "decays": [
+          3.60731229e-12,
+          1.638505208e-11,
+          3.028627791e-12
+        ],
+        "fraction": 0.01284907999,
+        "inflaton_number_per_entropy": 0.0007093676957,
+        "instant": false,
+        "instant_fraction": 0.02111481082,
+        "instantaneous": {
+          "TR_GeV": 1000.0,
+          "after_join": 4.034864132e-11,
+          "before_join": 0.0,
+          "decay_total": 4.034674879e-11,
+          "decays": [
+            5.785752726e-12,
+            2.794425422e-11,
+            6.616741845e-12
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 1000.0,
+          "nlsp": {
+            "chemical_over_H_start": 1017327.738,
+            "cross_at_departure_GeV_m2": 4.531312621e-11,
+            "freeze_T_GeV": 146.9018082,
+            "late_yield": 3.909645777e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 1000.0,
+          "scatter_by_channel": [
+            2.383660052e-17,
+            6.178575106e-16,
+            1.250832029e-15
+          ],
+          "scatter_by_group": [
+            1.471942528e-15,
+            2.943376452e-16,
+            1.262459673e-16
+          ],
+          "scatter_total": 1.89252614e-15,
+          "total": 4.425828709e-11
+        },
+        "join_T_GeV": 114.3030963,
+        "nlsp": {
+          "chemical_over_H_start": 1120390.192,
+          "cross_at_departure_GeV_m2": 4.531007602e-11,
+          "freeze_T_GeV": 147.2019615,
+          "late_yield": 3.90964578e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 46621.65847,
+          "canonical_amplitude_upper_GeV": 4217.980977,
+          "epsilon": 3.126932134e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867523e-06,
+          "two_body_yield_upper": 1.18727987e-12
+        },
+        "pair_branch_room": 1.457606473e-06,
+        "peak_T_GeV": 46621.65847,
+        "scatter_by_channel": [
+          1.751904648e-16,
+          4.701489787e-16,
+          1.388579996e-15
+        ],
+        "scatter_by_group": [
+          7.385251015e-16,
+          4.134706439e-16,
+          8.819236937e-16
+        ],
+        "scatter_total": 2.033919439e-15,
+        "total": 2.693267187e-11
+      },
+      {
+        "TR_GeV": 2000.0,
+        "after_join": 1.580403452e-15,
+        "before_join": 4.680233707e-10,
+        "decay_total": 4.679052824e-10,
+        "decays": [
+          9.111712867e-11,
+          3.596817496e-10,
+          1.710640419e-11
+        ],
+        "fraction": 0.2251512742,
+        "inflaton_number_per_entropy": 0.001444287274,
+        "instant": false,
+        "instant_fraction": 0.5027489096,
+        "instantaneous": {
+          "TR_GeV": 2000.0,
+          "after_join": 1.049891204e-09,
+          "before_join": 0.0,
+          "decay_total": 1.0496878e-09,
+          "decays": [
+            2.09504792e-10,
+            8.132785194e-10,
+            2.690448839e-11
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 2000.0,
+          "nlsp": {
+            "chemical_over_H_start": 953759.7192,
+            "cross_at_departure_GeV_m2": 4.531483608e-11,
+            "freeze_T_GeV": 146.7343658,
+            "late_yield": 3.909645771e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 2000.0,
+          "scatter_by_channel": [
+            2.412907287e-14,
+            3.743971227e-14,
+            1.41835092e-13
+          ],
+          "scatter_by_group": [
+            3.207540556e-14,
+            4.782580393e-14,
+            1.235026677e-13
+          ],
+          "scatter_total": 2.034038772e-13,
+          "total": 1.053800849e-09
+        },
+        "join_T_GeV": 235.4527091,
+        "nlsp": {
+          "chemical_over_H_start": 1149452.184,
+          "cross_at_departure_GeV_m2": 4.531044631e-11,
+          "freeze_T_GeV": 147.1654226,
+          "late_yield": 3.909645782e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 67057.24223,
+          "canonical_amplitude_upper_GeV": 4217.980797,
+          "epsilon": 3.084443158e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867397e-06,
+          "two_body_yield_upper": 2.417326121e-12
+        },
+        "pair_branch_room": 5.614277535e-07,
+        "peak_T_GeV": 67057.24223,
+        "scatter_by_channel": [
+          1.636662377e-14,
+          2.128848656e-14,
+          8.201355665e-14
+        ],
+        "scatter_by_group": [
+          1.525344403e-14,
+          2.401016814e-14,
+          8.04050548e-14
+        ],
+        "scatter_total": 1.19668667e-13,
+        "total": 4.719345969e-10
+      },
+      {
+        "TR_GeV": 3000.0,
+        "after_join": 1.558157157e-13,
+        "before_join": 1.702426278e-09,
+        "decay_total": 1.701618965e-09,
+        "decays": [
+          3.586383901e-10,
+          1.312528766e-09,
+          3.045180907e-11
+        ],
+        "fraction": 0.8141356707,
+        "inflaton_number_per_entropy": 0.002201006894,
+        "instant": false,
+        "instant_fraction": 1.497331045,
+        "instantaneous": {
+          "TR_GeV": 3000.0,
+          "after_join": 3.134612781e-09,
+          "before_join": 0.0,
+          "decay_total": 3.13262557e-09,
+          "decays": [
+            6.817473433e-10,
+            2.411422123e-09,
+            3.945610324e-11
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 3000.0,
+          "nlsp": {
+            "chemical_over_H_start": 1035739.195,
+            "cross_at_departure_GeV_m2": 4.531725243e-11,
+            "freeze_T_GeV": 146.4987316,
+            "late_yield": 3.909645777e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 3000.0,
+          "scatter_by_channel": [
+            3.199557706e-13,
+            3.101054296e-13,
+            1.357149659e-12
+          ],
+          "scatter_by_group": [
+            1.069288136e-13,
+            3.410118502e-13,
+            1.539270195e-12
+          ],
+          "scatter_total": 1.987210859e-12,
+          "total": 3.138522427e-09
+        },
+        "join_T_GeV": 367.293703,
+        "nlsp": {
+          "chemical_over_H_start": 1043576.253,
+          "cross_at_departure_GeV_m2": 4.530494833e-11,
+          "freeze_T_GeV": 147.7108051,
+          "late_yield": 3.909645779e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 83763.41284,
+          "canonical_amplitude_upper_GeV": 4217.980691,
+          "epsilon": 3.059266461e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867323e-06,
+          "two_body_yield_upper": 3.683859358e-12
+        },
+        "pair_branch_room": 8.766493282e-08,
+        "peak_T_GeV": 83763.41284,
+        "scatter_by_channel": [
+          1.554851774e-13,
+          1.549854956e-13,
+          6.526578897e-13
+        ],
+        "scatter_by_group": [
+          5.74382672e-14,
+          1.624151092e-13,
+          7.432751863e-13
+        ],
+        "scatter_total": 9.631285627e-13,
+        "total": 1.70649174e-09
+      },
+      {
+        "TR_GeV": 5000.0,
+        "after_join": 4.829228791e-12,
+        "before_join": 4.386658562e-09,
+        "decay_total": 4.383926323e-09,
+        "decays": [
+          9.800615268e-10,
+          3.360254223e-09,
+          4.361057286e-11
+        ],
+        "fraction": 2.096962884,
+        "inflaton_number_per_entropy": 0.003688706639,
+        "instant": false,
+        "instant_fraction": 2.825052612,
+        "instantaneous": {
+          "TR_GeV": 5000.0,
+          "after_join": 5.917620537e-09,
+          "before_join": 0.0,
+          "decay_total": 5.902614548e-09,
+          "decays": [
+            1.34514029e-09,
+            4.5095433e-09,
+            4.793095782e-11
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 5000.0,
+          "nlsp": {
+            "chemical_over_H_start": 969331.7679,
+            "cross_at_departure_GeV_m2": 4.530645774e-11,
+            "freeze_T_GeV": 147.5604613,
+            "late_yield": 3.909645772e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 5000.0,
+          "scatter_by_channel": [
+            2.777818139e-12,
+            2.388366916e-12,
+            9.83980466e-12
+          ],
+          "scatter_by_group": [
+            3.092171979e-13,
+            1.907140648e-12,
+            1.278963187e-11
+          ],
+          "scatter_total": 1.500598972e-11,
+          "total": 5.921530183e-09
+        },
+        "join_T_GeV": 643.3381238,
+        "nlsp": {
+          "chemical_over_H_start": 1021744.455,
+          "cross_at_departure_GeV_m2": 4.531266609e-11,
+          "freeze_T_GeV": 146.9469668,
+          "late_yield": 3.909645777e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 110883.9456,
+          "canonical_amplitude_upper_GeV": 4217.980561,
+          "epsilon": 3.02840889e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867232e-06,
+          "two_body_yield_upper": 6.173845104e-12
+        },
+        "pair_branch_room": 0.0,
+        "peak_T_GeV": 110883.9456,
+        "scatter_by_channel": [
+          1.371743236e-12,
+          1.20700233e-12,
+          4.98272258e-12
+        ],
+        "scatter_by_group": [
+          1.940042675e-13,
+          1.008527154e-12,
+          6.358936724e-12
+        ],
+        "scatter_total": 7.561468146e-12,
+        "total": 4.395397437e-09
+      },
+      {
+        "TR_GeV": 10000.0,
+        "after_join": 1.694641753e-10,
+        "before_join": 6.933143551e-09,
+        "decay_total": 7.051329114e-09,
+        "decays": [
+          1.621378519e-09,
+          5.379732752e-09,
+          5.021784268e-11
+        ],
+        "fraction": 3.3903881,
+        "inflaton_number_per_entropy": 0.007243849764,
+        "instant": false,
+        "instant_fraction": 3.681089319,
+        "instantaneous": {
+          "TR_GeV": 10000.0,
+          "after_join": 7.711940111e-09,
+          "before_join": 0.0,
+          "decay_total": 7.622994264e-09,
+          "decays": [
+            1.756991654e-09,
+            5.81487064e-09,
+            5.113196981e-11
+          ],
+          "inflaton_number_per_entropy": 0.0,
+          "instant": true,
+          "join_T_GeV": 10000.0,
+          "nlsp": {
+            "chemical_over_H_start": 952503.7841,
+            "cross_at_departure_GeV_m2": 4.532144832e-11,
+            "freeze_T_GeV": 146.0922986,
+            "late_yield": 3.90964577e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 10000.0,
+          "scatter_by_channel": [
+            1.737350913e-11,
+            1.55498016e-11,
+            5.602253621e-11
+          ],
+          "scatter_by_group": [
+            8.214661919e-13,
+            8.973593728e-12,
+            7.915078702e-11
+          ],
+          "scatter_total": 8.894584694e-11,
+          "total": 7.715849757e-09
+        },
+        "join_T_GeV": 1320.292771,
+        "nlsp": {
+          "chemical_over_H_start": 1041988.681,
+          "cross_at_departure_GeV_m2": 4.531487579e-11,
+          "freeze_T_GeV": 146.7304841,
+          "late_yield": 3.909645778e-12,
+          "lifetime_s": 6.34085128e-05
+        },
+        "oscillator": {
+          "T_peak_GeV": 159800.7509,
+          "canonical_amplitude_upper_GeV": 4217.980391,
+          "epsilon": 2.988078454e-06,
+          "initial_shift_GeV": 0.001043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949867113e-06,
+          "two_body_yield_upper": 1.212414192e-11
+        },
+        "pair_branch_room": 0.0,
+        "peak_T_GeV": 159800.7509,
+        "scatter_by_channel": [
+          9.919352899e-12,
+          8.783145348e-12,
+          3.257611386e-11
+        ],
+        "scatter_by_group": [
+          5.801452927e-13,
+          5.439137093e-12,
+          4.525932972e-11
+        ],
+        "scatter_total": 5.127861211e-11,
+        "total": 7.106517372e-09
+      }
+    ],
+    "rescaled_crossing_GeV": 2908.236063,
+    "slepton_controls": [
+      {
+        "TR_GeV": 500.0,
+        "gauge_only": {
+          "chemical_over_H_start": 158275.5442,
+          "cross_at_departure_GeV_m2": 9.872498275e-12,
+          "freeze_T_GeV": 157.1849744,
+          "late_yield": 1.436827976e-11,
+          "lifetime_s": 6.34085128e-05
+        },
+        "one_injected": {
+          "chemical_over_H_start": 734796.2357,
+          "cross_at_departure_GeV_m2": 4.500787705e-11,
+          "freeze_T_GeV": 191.2936865,
+          "late_yield": 6.261738409e-12,
+          "lifetime_s": 6.34085128e-05
+        }
+      },
+      {
+        "TR_GeV": 1000.0,
+        "gauge_only": {
+          "chemical_over_H_start": 241296.7614,
+          "cross_at_departure_GeV_m2": 9.878654555e-12,
+          "freeze_T_GeV": 155.7410789,
+          "late_yield": 1.442202126e-11,
+          "lifetime_s": 6.34085128e-05
+        },
+        "one_injected": {
+          "chemical_over_H_start": 1120390.192,
+          "cross_at_departure_GeV_m2": 4.531007602e-11,
+          "freeze_T_GeV": 147.2019615,
+          "late_yield": 3.909991688e-12,
+          "lifetime_s": 6.34085128e-05
+        }
+      },
+      {
+        "TR_GeV": 3000.0,
+        "gauge_only": {
+          "chemical_over_H_start": 224768.4718,
+          "cross_at_departure_GeV_m2": 9.873830946e-12,
+          "freeze_T_GeV": 156.8689082,
+          "late_yield": 1.442202131e-11,
+          "lifetime_s": 6.34085128e-05
+        },
+        "one_injected": {
+          "chemical_over_H_start": 1043576.253,
+          "cross_at_departure_GeV_m2": 4.530494833e-11,
+          "freeze_T_GeV": 147.7108051,
+          "late_yield": 3.909645779e-12,
+          "lifetime_s": 6.34085128e-05
+        }
+      }
+    ],
+    "start_controls": [
+      {
+        "H_initial_GeV": 1e-06,
+        "oscillator": {
+          "T_peak_GeV": 14872.95739,
+          "canonical_amplitude_upper_GeV": 0.4217978655,
+          "epsilon": 2.576519171e-06,
+          "initial_shift_GeV": 1.043510713e-07,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 2.949865899e-10,
+          "two_body_yield_upper": 1.18727744e-16
+        },
+        "run": {
+          "TR_GeV": 1000.0,
+          "after_join": 9.245197203e-22,
+          "before_join": 2.302302556e-11,
+          "decay_total": 2.302099168e-11,
+          "decays": [
+            3.607312124e-12,
+            1.638505179e-11,
+            3.028627766e-12
+          ],
+          "inflaton_number_per_entropy": 0.0007093670247,
+          "instant": false,
+          "join_T_GeV": 114.303095,
+          "nlsp": {
+            "chemical_over_H_start": 1029126.792,
+            "cross_at_departure_GeV_m2": 4.532577993e-11,
+            "freeze_T_GeV": 145.676316,
+            "late_yield": 3.909645773e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 14872.95739,
+          "scatter_by_channel": [
+            1.751831542e-16,
+            4.701419066e-16,
+            1.388556928e-15
+          ],
+          "scatter_by_group": [
+            7.385248202e-16,
+            4.1346728e-16,
+            8.818898882e-16
+          ],
+          "scatter_total": 2.033881988e-15,
+          "total": 2.693267133e-11
+        }
+      },
+      {
+        "H_initial_GeV": 0.001,
+        "oscillator": {
+          "T_peak_GeV": 82842.5262,
+          "canonical_amplitude_upper_GeV": 421798.2138,
+          "epsilon": 3.402189469e-06,
+          "initial_shift_GeV": 0.1043510713,
+          "mass_GeV": 8366843.664,
+          "normalized_displacement_upper": 0.0002949868334,
+          "two_body_yield_upper": 1.187280534e-10
+        },
+        "run": {
+          "TR_GeV": 1000.0,
+          "after_join": 9.245200345e-22,
+          "before_join": 2.302303064e-11,
+          "decay_total": 2.302099673e-11,
+          "decays": [
+            3.607313081e-12,
+            1.638505583e-11,
+            3.028627814e-12
+          ],
+          "inflaton_number_per_entropy": 0.0007093677019,
+          "instant": false,
+          "join_T_GeV": 114.3030963,
+          "nlsp": {
+            "chemical_over_H_start": 1248453.663,
+            "cross_at_departure_GeV_m2": 4.531590987e-11,
+            "freeze_T_GeV": 146.6295099,
+            "late_yield": 3.909645789e-12,
+            "lifetime_s": 6.34085128e-05
+          },
+          "peak_T_GeV": 82842.5262,
+          "scatter_by_channel": [
+            1.75190468e-16,
+            4.701490284e-16,
+            1.388580062e-15
+          ],
+          "scatter_by_group": [
+            7.385251792e-16,
+            4.134706702e-16,
+            8.819237091e-16
+          ],
+          "scatter_total": 2.033919559e-15,
+          "total": 2.693267644e-11
+        }
+      }
+    ],
+    "thermodynamics": [
+      {
+        "T_GeV": 500.0,
+        "clock": 1.005569976,
+        "g_rho": 106.9147431,
+        "g_s": 106.8052357
+      },
+      {
+        "T_GeV": 1000.0,
+        "clock": 1.031877652,
+        "g_rho": 111.1153059,
+        "g_s": 110.5395718
+      },
+      {
+        "T_GeV": 3000.0,
+        "clock": 1.137701697,
+        "g_rho": 149.8734657,
+        "g_s": 145.8986193
+      },
+      {
+        "T_GeV": 10000.0,
+        "clock": 1.04803267,
+        "g_rho": 213.4558408,
+        "g_s": 210.0617516
+      },
+      {
+        "T_GeV": 100000.0,
+        "clock": 1.000735052,
+        "g_rho": 228.5648625,
+        "g_s": 228.4844428
+      }
+    ],
+    "yield_budget": 2.096077842e-09
+  },
+  "schema": "susy_v155_cold_reheating_v1",
+  "spectrum": {
+    "decay_weights_GeV": [
+      4.831620081e-20,
+      1.920927852e-18,
+      9.137900674e-18,
+      6.445526667e-18,
+      1.700675615e-18,
+      4.108540238e-18,
+      3.945825286e-19,
+      1.038049826e-20,
+      9.103256062e-18,
+      4.579920339e-18,
+      4.242702572e-18,
+      3.983546878e-19,
+      1.12494576e-20,
+      2.089770153e-19,
+      1.454274237e-20
+    ],
+    "degrees": [
+      2,
+      6,
+      16,
+      12,
+      6,
+      6,
+      4,
+      2,
+      24,
+      12,
+      12,
+      8,
+      4,
+      4,
+      8
+    ],
+    "f_GeV2": 1.022290237e+18,
+    "g2": [
+      0.2254149222,
+      0.3954991951,
+      0.9004537876
+    ],
+    "gravitino_GeV": 0.2099158682,
+    "masses_GeV": [
+      4796.254414,
+      10018.11164,
+      13685.25654,
+      12762.48775,
+      9777.052636,
+      11663.29245,
+      7299.804458,
+      3526.365276,
+      13674.86376,
+      11919.42324,
+      11738.48837,
+      7313.708433,
+      3583.521158,
+      8295.144527,
+      4333.301604
+    ]
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "cold_partial_budget_example": true,
+    "complete_relic_solution": false,
+    "flavor_sign_forbids_linear_sources": true,
+    "full_compact_vacuum_verified": false,
+    "full_gravitino_production": false,
+    "full_lifetime_established": false,
+    "inflaton_couplings_derived": false,
+    "local_flavor_traces_cancel": true,
+    "microscopic_completion": false,
+    "pressure_sign_resolved": false,
+    "radiatively_protected_vacuum_energy": false,
+    "realistic_flavor_established": false,
+    "reheat_limit_established": false,
+    "thermal_selection_established": false
+  },
+  "version": "V155",
+  "wall_alternative": {
+    "benchmarks": [
+      {
+        "c": 1.0,
+        "late": {
+          "T_dom_without_decay_GeV": 47593.14932,
+          "T_start_GeV": 80886695.55,
+          "T_width_equals_H_GeV": 124409.9074,
+          "exponent_at_dom": 2.331121248,
+          "initial_yield": 1.919052011e-05,
+          "lifetime_light_s": 2.018461919e-17,
+          "passes": false,
+          "peak_energy_ratio_upper": 0.3283315771,
+          "residual_budget_ratio_upper": 9213200123000.0,
+          "residual_yield_upper": 1.865064861e-06,
+          "source_yield_upper": 1.278318143e-11,
+          "upper_width_over_H_start": 4.570805069e-06,
+          "z_start": 22.99544764
+        },
+        "scale_GeV": 4974832955000000.0,
+        "widths": [
+          {
+            "mass_GeV": 1860025772.0,
+            "mode": "odd",
+            "three_scalars_GeV": 8.128164659e-10,
+            "two_fermions_GeV": 3.179676366e-08,
+            "width_GeV": 3.260958013e-08
+          },
+          {
+            "mass_GeV": 1995294601.0,
+            "mode": "Weyl",
+            "width_GeV": 3.989565101e-08
+          },
+          {
+            "mass_GeV": 2017501579.0,
+            "mode": "even",
+            "three_scalars_GeV": 4.040994801e-08,
+            "two_fermions_GeV": 1.204733912e-09,
+            "width_GeV": 4.161468192e-08
+          },
+          {
+            "mass_GeV": 2026864451.0,
+            "mode": "odd",
+            "three_scalars_GeV": 4.1334754e-08,
+            "two_fermions_GeV": 1.243099826e-09,
+            "width_GeV": 4.257785382e-08
+          },
+          {
+            "mass_GeV": 2049402101.0,
+            "mode": "Weyl",
+            "width_GeV": 4.440237031e-08
+          },
+          {
+            "mass_GeV": 2173548030.0,
+            "mode": "even",
+            "three_scalars_GeV": 1.740449744e-09,
+            "two_fermions_GeV": 5.076458072e-08,
+            "width_GeV": 5.250503046e-08
+          }
+        ]
+      },
+      {
+        "c": 5.0,
+        "late": {
+          "T_dom_without_decay_GeV": 47593.14932,
+          "T_start_GeV": 80886695.55,
+          "T_width_equals_H_GeV": 622049.537,
+          "exponent_at_dom": 58.27803121,
+          "initial_yield": 1.919052011e-05,
+          "lifetime_light_s": 8.073847677e-19,
+          "passes": true,
+          "peak_energy_ratio_upper": 0.06575177709,
+          "residual_budget_ratio_upper": 4.644898507e-12,
+          "residual_yield_upper": 9.402853378e-31,
+          "source_yield_upper": 1.278350167e-11,
+          "upper_width_over_H_start": 0.0001142701267,
+          "z_start": 22.99544764
+        },
+        "scale_GeV": 994966591000000.0,
+        "widths": [
+          {
+            "mass_GeV": 1860025772.0,
+            "mode": "odd",
+            "three_scalars_GeV": 2.032041165e-08,
+            "two_fermions_GeV": 7.949190916e-07,
+            "width_GeV": 8.152395032e-07
+          },
+          {
+            "mass_GeV": 1995294601.0,
+            "mode": "Weyl",
+            "width_GeV": 9.973912752e-07
+          },
+          {
+            "mass_GeV": 2017501579.0,
+            "mode": "even",
+            "three_scalars_GeV": 1.0102487e-06,
+            "two_fermions_GeV": 3.011834779e-08,
+            "width_GeV": 1.040367048e-06
+          },
+          {
+            "mass_GeV": 2026864451.0,
+            "mode": "odd",
+            "three_scalars_GeV": 1.03336885e-06,
+            "two_fermions_GeV": 3.107749564e-08,
+            "width_GeV": 1.064446346e-06
+          },
+          {
+            "mass_GeV": 2049402101.0,
+            "mode": "Weyl",
+            "width_GeV": 1.110059258e-06
+          },
+          {
+            "mass_GeV": 2173548030.0,
+            "mode": "even",
+            "three_scalars_GeV": 4.351124361e-08,
+            "two_fermions_GeV": 1.269114518e-06,
+            "width_GeV": 1.312625762e-06
+          }
+        ]
+      }
+    ],
+    "charges": {
+      "A": [
+        1,
+        0
+      ],
+      "B": [
+        -1,
+        2
+      ],
+      "D": [
+        0,
+        2
+      ],
+      "Ee": [
+        -1,
+        1
+      ],
+      "Et": [
+        0,
+        1
+      ],
+      "Hd": [
+        0,
+        0
+      ],
+      "Hu": [
+        0,
+        0
+      ],
+      "Le": [
+        1,
+        1
+      ],
+      "Lt": [
+        0,
+        1
+      ],
+      "N": [
+        0,
+        -2
+      ],
+      "P": [
+        0,
+        2
+      ],
+      "R+": [
+        2,
+        2
+      ],
+      "R-": [
+        -2,
+        2
+      ],
+      "S+": [
+        2,
+        0
+      ],
+      "S-": [
+        -2,
+        0
+      ],
+      "U": [
+        0,
+        0
+      ],
+      "V": [
+        0,
+        0
+      ],
+      "X": [
+        0,
+        2
+      ],
+      "gaugino": [
+        0,
+        1
+      ]
+    },
+    "chiral_fields": 7,
+    "family_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "hessian_rank": 6,
+    "invariants": {
+      "A B": [
+        0,
+        2
+      ],
+      "A Ee Lt Hd": [
+        0,
+        2
+      ],
+      "B": [
+        -1,
+        2
+      ],
+      "B Hu Hd": [
+        -1,
+        2
+      ],
+      "D": [
+        0,
+        2
+      ],
+      "D S+ S-": [
+        0,
+        2
+      ],
+      "Ee Lt Hd": [
+        -1,
+        2
+      ],
+      "Et Le Hd": [
+        1,
+        2
+      ],
+      "Le Ee Hd": [
+        0,
+        2
+      ],
+      "Lt Et Hd": [
+        0,
+        2
+      ],
+      "N R+ R-": [
+        0,
+        2
+      ],
+      "P A Hu Hd": [
+        1,
+        2
+      ],
+      "P Hu Hd": [
+        0,
+        2
+      ],
+      "P U V": [
+        0,
+        2
+      ],
+      "S- X A A": [
+        0,
+        2
+      ],
+      "X A": [
+        1,
+        2
+      ]
+    },
+    "local_traces": {
+      "F": 0,
+      "F2_k": 0,
+      "F2_normal": 0,
+      "F3": 0,
+      "F_normal_k": 0,
+      "Sp2_squared_F": 0,
+      "color_squared_F": 0,
+      "k2_F": 0,
+      "normal": 0,
+      "normal2_F": 0,
+      "normal3": 0
+    },
+    "old_k_p": [
+      0,
+      0
+    ],
+    "real_curvature_rank": 7,
+    "without_spectators": {
+      "F": 0,
+      "F2_k": 0,
+      "F2_normal": -8,
+      "F3": 0,
+      "F_normal_k": 0,
+      "Sp2_squared_F": 0,
+      "color_squared_F": 0,
+      "k2_F": 0,
+      "normal": 0,
+      "normal2_F": 0,
+      "normal3": 0
+    }
+  }
+}
