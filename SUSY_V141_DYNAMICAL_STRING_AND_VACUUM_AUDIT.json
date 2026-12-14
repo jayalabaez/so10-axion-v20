@@ -1,0 +1,407 @@
+{
+  "ADHM": {
+    "action": "Use the two-derivative (0,4) Sp(k) gauge theory with positive kinetic terms, the ADHM moment-map potential and its gauge Yukawas. In a complex structure B1,B2 are symplectic self-adjoint endomorphisms and Q has size 2k by 11. For symplectic form J use [B1,B2]+Q Q^T J=0 and the compact Sp(k) real moment map (project the sum of [Bi,Bi\u2020] and Q Q\u2020). The three complex fundamental Fermi fields have kinetic gauge coupling and zero additional E,J interactions at vanishing bulk hyper backgrounds. This is the usual smooth instanton branch. No FI resolution or small-instanton prescription is assumed.",
+    "complex_dimension_with_translations": 18,
+    "complex_gauge_rank": 3,
+    "linearized_complex_equations": 3,
+    "q_rows": [
+      [
+        "1",
+        "I",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "I",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "witness": "At k=1 B1,B2 are scalar translations. The two Q rows obey QQ^T=0 and QQ\u2020=2 I, hence traceless real moment map zero. They are independent, with free Sp(1) action. Rescaling both by a nonzero real radius preserves the constraints. The holomorphic constraint and orbit ranks give 16 centered complex dimensions plus two translations."
+  },
+  "angle_rank": {
+    "conditional_fibre_phase_row": [
+      0,
+      -1
+    ],
+    "conditional_real_jacobian": "-A/t",
+    "conditional_two_charge_determinant": 1,
+    "primitive_null_shift": [
+      2,
+      1
+    ],
+    "rank": 1,
+    "real_action_in_tension_units": "A*(t - 1/t)",
+    "scope": "For the b stack the only topological angle is \u2212phi1+2 phi2. Any Fourier potential built only from these wrappings and their conjugates is invariant along (2,1), even with area and tensor-dependent coefficients. The joint Hessian has a null vector if no other term violates this shift. This assumes ungauged axions and no further axion-dependent insertions. For dependence only on the real action A(t\u22121/t), its level curve also stays flat, but measure factors could change that conclusion. The V132 candidate fibre Q=(\u22121,0) would have tension 1/(2t) and angle \u2212phi2. The combined phase matrix has determinant one and the two real actions are independent. Neither a wrapped fibre amplitude nor an isolated minimum follows from rank alone.",
+    "single_wrapping_phase_row": [
+      -1,
+      2
+    ]
+  },
+  "artifact_hashes": {
+    "susy_v141_dynamical_string_and_vacuum_audit.py": "e8506a60e7d1b4eb9ab8e6b8401d351580ef45e8146300e3ab1c856cad796f2a",
+    "test_susy_v141_dynamical_string_and_vacuum_audit.py": "b73563ae5c1672bd82bee027584390e5522756bd6ed4208147cae298d13bdeee",
+    "test_v141_fibre_trial.py": "411f501da2aac67ef5c25e7ea1502b1c6a86e93cddd9d886dfbc31b06729f9cc",
+    "test_v141_instanton_worldsheet.py": "653f26b6f228f6c0b0deb80c9f3f4f4d1698dbcb258278065a8f91b7fc6effcd",
+    "test_v141_vacuum.py": "14453b5dba816d52967a288ffc5bd1570079cda5659421561f1700b5417378a1",
+    "v141_fibre_trial.py": "53163ebc06de0e5f37bb95fa586fa5b14f2994d87ad499aff43e39c4730d6427",
+    "v141_instanton_worldsheet.py": "e368842dcf8358026b5062a015cfa72e85978326ee291f692bfedd865b7d72af",
+    "v141_vacuum.py": "85be074b997a3eccb7919e8a0ab4a5a004949eef4b3c18fb06bb3f6afa06da3f"
+  },
+  "bound_ancestor_cores": {
+    "V132": "ead8d4d9dcee830187bd51a14e50ae66663386224705409d1bdeaf1777e03282",
+    "V134": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+    "V138": "f0e03cdbc5265d65635ff96572fa49185d63197fe4082efd53df63cdb361a7f2",
+    "V139": "77b968bab1466a921c8b6ae3aba5f7ec2fe8f84e15485cf76c70ec9c586060c0"
+  },
+  "bulk_supertrace": {
+    "boson_fermion_per_orbit_then_constant": {
+      "gravity_plus_tensor": [
+        16,
+        16,
+        6,
+        6
+      ],
+      "hypers": [
+        1200,
+        1200,
+        60,
+        60
+      ],
+      "vectors": [
+        224,
+        224,
+        112,
+        112
+      ]
+    },
+    "net_nonlocal_L_minus_four_coefficient": 0,
+    "scope": "Use the free periodic bulk tower at zero flux with a flat product metric, trivial translations and the supersymmetric V138 rotation. The count includes the physical helicities of gravity. The constant gravity and tensor bosons are two graviton helicities, the area, two tensor modes and the tensor scalar. Hyper constants are two elevens plus eight singlets. All nonzero orbits are free triples. The signed trace vanishes at each eigenvalue. Thus the V140 tensor-only Casimir term cancels in this spectrum for a supersymmetric subtraction. This count excludes wall mixing, interactions, localized terms and SUSY breaking.",
+    "totals": [
+      1440,
+      1440,
+      178,
+      178
+    ]
+  },
+  "core_sha256": "d211ac9bac0dcd5b64bb35fbdfe684e1782a8722f79918c250370a203a45433a",
+  "fibre_trial": {
+    "central_charges": [
+      24,
+      12
+    ],
+    "comparison": "For the fibre the target is \u2212Z\u2082. The current sector gives p/2+37h\u00b2/2+2\u03c4\u00b2. The right quartets supply cL+cR\u2212\u03c4\u00b2, and the gravitational coefficient is \u2212\u03bb\u03a3. Thus on the free complement the difference from \u2212Z\u2082 is \u22123\u03c4\u00b2. This only matches a relative anomalous sector with inflow. Gauging the internal rotation alone as an ordinary free heterotic orbifold would require (||s||\u00b2\u22122)/6 integral. Its residue is 1/3, so that standalone construction fails. This control does not include the geometric tangent action or a compensating bulk line.",
+    "determinant_powers": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "horizontal_weight": 2,
+    "independent_internal_orbifold_T_cubed_turns": "1/3",
+    "index": "cL + cR + 37*h**2/2 - lambda_sheet + p1V/2 + tau**2",
+    "net_shift_last_ten": [
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "periodic_invariant_left_right": [
+      4,
+      2
+    ],
+    "projection": "For periodic covering fermions before a spin-structure sum, four left and two right components survive. Their weight 4\u22122 agrees with the sphere pushforward +8 modulo three. More generally let n count shifted planes. The relative anomaly requires n/2\u22121=4 modulo three. Each shifted plane gives one left constant component, so n=1,4,7,10. The census counts all 3^10 labeled residue assignments subject to this condition and zero total invariant determinant charge. None has only the two right modes. This leaves insertions or different dynamics necessary in this test.",
+    "relative_lens_turns": [
+      "0",
+      "1/3",
+      "1/3"
+    ],
+    "required": "cL + cR + 37*h**2/2 - lambda_sheet + p1V/2 + 4*tau**2",
+    "residual": "-3*tau**2",
+    "residue_counts_by_surviving_left": {
+      "1": 6,
+      "4": 328,
+      "7": 1148
+    },
+    "scope": "This trial tests free fields only. Removing extra currents, computing the global spin-structure sum, recovering the compact spectrum and coupling to the branches remain open. In particular the torus trial does not supply the six-dimensional V138 matter content or evade V132's smooth K3 exclusions. It yields no physical fibre amplitude.",
+    "trial": "Take the V132 level-one current sector and eight transverse bosons, four translations and four compact scalars on two hexagonal tori. Use two right-moving real quartets. The translation fermions transform as L times I, the internal fermions as R times a spectator doublet. The finite I rotation acts on the internal bosons by opposite cube roots, with spectator action trivial. These are free (0,4) multiplet assignments. The left currents have the V132 Spin(11) embedding and net shift s=(1,\u22121,0,0,0,0,0,1,1,0) on the last ten fermion planes. This is an extra flavor choice after including the external twist. The lift has even sum, squared norm four and zero inner product with the determinant charges."
+  },
+  "flavor": {
+    "determinant_powers": [
+      3,
+      2,
+      3
+    ],
+    "net_compensator_weights": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "index": {
+    "Sp_gauge_coefficient": 0,
+    "V140_compatible_twist_and_stack_residue": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "action": "In units of a positive tension scale, the area term is k(t\u22121/t) Area. In the B1 polarization impose dH1=Z1+2k J, with J the integral Thom current. The electric factor is exp(\u22122 pi i k integral_sheet B1), defined as holonomy with the inflow line. A unit-period large gauge shift drops out. The magnetic singularity and the electric factor belong to the same stack. The inverse bulk line cancels the positive sheet index in these conventions.",
+    "charge_per_sheet": [
+      2,
+      -1
+    ],
+    "descent": "Off the branch use the flat character tau of the compensator, d=\u2212tau in a trivialization of E. The R doublet has cI=\u2212tau\u00b2. The Fermi lines carry net roots q h+r tau with q=(3,2,3), r=(\u22121,0,1) including the external twist. They descend through the diagonal Spin-c kernel. The difference \u22123k tau\u00b2 vanishes for this flat order-three differential line. A continuous independent R background is outside this comparison. This tests the index and selected holonomies, without a construction of junctions, framing dependence or the full global Pfaffian.",
+    "fermion_rows_signed_complex_rank_ch2": {
+      "Fermi": [
+        "6*k",
+        "3*ch2Sp + k*(4*h**2 + (3*h - tau)**2 + (3*h + tau)**2)"
+      ],
+      "antisymmetric": [
+        "-2*k*(2*k - 1)",
+        "ch2Sp*(4 - 4*k) + k*(cI + cL)*(2*k - 1)"
+      ],
+      "half_hyper": [
+        "-22*k",
+        "11*cI*k - 11*ch2Sp - 2*k*p1V"
+      ],
+      "vector": [
+        "2*k*(2*k + 1)",
+        "ch2Sp*(4*k + 4) - k*(cI + cR)*(2*k + 1)"
+      ]
+    },
+    "free_part_difference": "-3*k*tau**2",
+    "matter": "9*cI*k + 2*cL*k**2 - cL*k - 2*cR*k**2 - cR*k + 22*h**2*k + k*lambda_sheet - 2*k*p1V + 2*k*tau**2",
+    "normal_convention": "Orient the Spin(4) normal so e(N)=cR\u2212cL and lambda(N)=\u2212cL\u2212cR. Here cL,cR are second Chern classes, not central charges. Use the sheet sign +ch2\u2212rank p1(Tsheet)/24 for a left complex Weyl fermion. The real vector gaugino carries R and I doublets, the antisymmetric hyperino carries L and I, and the 11 half-hyper fermions carry I. I denotes the six-dimensional R symmetry. The half-real multiplicities are included in each row.",
+    "required_index": "2*cL*k**2 - cL*k - 2*cR*k**2 - cR*k - 4*d**2*k + 22*h**2*k + k*lambda_sheet - 2*k*p1V",
+    "signed_complex_rank": "-12*k"
+  },
+  "parent_core_sha256": "8d435b605a183edc39fa7aa1b072d13c712a6936aee9bd9d66af7673abc1e760",
+  "proposed_wall_action": {
+    "L3_kernel_at_p_imag_Fourier": "-9.1195889999",
+    "action_change": true,
+    "available_unswitched_neutral_hypers": 140,
+    "incidence_determinant": 9,
+    "integration": "The phase-one fields obey H(omega z)=omega H(z), so partial H is allowed at a fixed site and the constant-mode ambiguity is absent. Vary Hc_i to obtain dbar H_i=gamma_i P_j\u00b2 partial delta_j. The solution is H_i=gamma_i P_j\u00b2 partial G(z\u2212z_j), while Hc_i vanishes at S=0. The Schur complement adds c_i S_i P_i\u00b2 P_j\u00b2 with c_i=beta_i gamma_i K(p L). The odd kernel would cancel for identical symmetric sources. Here the two sources are distinct and each oriented link uses its own hyper. Its spin-normal weight \u22126 supplies the needed frame dependence.",
+    "kernel": {
+      "cutoff": 8,
+      "imaginary_partial_over_sqrt3": "-55371649058266033688641474138498450199690579187212762280113720321546765423217749706131501803142646019738707330965598558771880009193574502719444326616189090681643677109531160032986237949399781227002433100734427724837774609200630565643549519519722595917/6692526180022688547166546164188589258135219216709634869813588000003073793416539962113112357488928685088305424072592703447920517248557457386068125723530774639585018654205015371255189222205411790353618780366117074246411917478742783644959604899005952000",
+      "nonzero": true,
+      "partial_imag_before_2_over_pi": "-14.33038988",
+      "proof": "In cover units L=1 put omega=exp(2 pi i/3) and p=1/(1\u2212omega). Use the cover-normalized action with constant quotient factors absorbed into the couplings. For dbar G=delta\u22121/Acov the periodic inverse gives K(z)=partial\u00b2 G(z)=(2/pi) sum_(m,n) (z+m+n omega)^(-3). This follows by differentiating the periodic completion of the Weierstrass zeta function twice. At p the rational sum records Im(sum)/sqrt(3). The omitted max-norm shell r has 8r terms, each denominator base larger than 3r/4. Thus the tail is at most 8(4/3)^3/N before the factor 2/pi. The magnitude of the partial imaginary part exceeds the tail bound. At \u2212p the kernel reverses sign and at physical L it scales as L^(-3).",
+      "tail_upper_before_2_over_pi": "64/27"
+    },
+    "length_test": {
+      "F_term_null_tangent_at_unit_length": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensionless_length": "L relative to the benchmark",
+      "stationary_branch": "P_i=L, M_i=1/L, S_i=Z_i=0"
+    },
+    "limits": "This is a rigid tree-level test at fixed geometry. Couplings are free, so neither the VEV scale nor the physical masses are predicted. The three ratios adjust for any L. In the branch just constructed the on-shell W is identically zero. No radion force follows from the L dependence of the exchange. A dynamical supergravity completion of these derivative terms is not assumed.",
+    "local_terms": "At each site i use P=X+, M=X\u2212, driver Z and the neutral spectator S of fermion weight \u22121. Retain Z(P M\u2212v\u00b2) and m P S\u00b2/2. Choose three independent neutral bulk hyper pairs H_i,Hc_i from the 140 that retained their original projection, with rotation phases (1,1) and no constant modes. Write z=x+iy, \u2202=(\u2202x\u2212i\u2202y)/2 and dbar=(\u2202x+i\u2202y)/2. Add Hc_i dbar H_i in the bulk, a_i S_i P_i and beta_i S_i P_i\u00b2 partial H_i at site i, and gamma_i P_j\u00b2 partial Hc_i at j=i+1 cyclically. The first bulk term denotes the existing kinetic superpotential in cover normalization. The new wall terms are hypotheses. For dimension-one wall fields and dimension-two bulk fields, a,beta,gamma have mass dimensions 1,\u22123,\u22122. All couplings are external-gauge neutral.",
+    "new_multiplets": 0,
+    "normalized_holomorphic_determinant": 81,
+    "normalized_holomorphic_rank": 12,
+    "normalized_scalar_mass_squared_polynomial": "(lambda - 1)**3*(lambda**3 - 22*lambda**2 + 121*lambda - 81)*(lambda**3 - 10*lambda**2 + 25*lambda - 9)**2",
+    "regulator": "Use smooth, radial wall profiles of unit integral with nonoverlapping supports on the cover, projected by the rotation. The separated holomorphic kernel is unchanged by radial averaging at either end by the mean value property. No same-site exchange occurs at tree level for these independent hypers. The sourced field itself is singular in the zero-width limit. The construction uses finite width and leaves profile-dependent kinetic terms, ultraviolet matching and gravity open. The Fourier comparisons use square cutoffs 48 and 56 and heat times 0.001 and 0.0005 as numerical controls only.",
+    "rigid_flat_chirals_in_test_block": 0,
+    "solution": "With Z_i=S_i=0, solve P_i M_i=v_i\u00b2 and P_i P_j\u00b2=\u2212a_i/c_i. Every nonzero choice of the three ratios has nine solutions on (C*)\u00b3 because the logarithmic exponent matrix I+2 cycle has determinant nine. The driver gradients are independent and the three S gradients add this invertible block after row and column rescaling. Consequently the 12 by 12 holomorphic Hessian is invertible for nonzero inputs, even with the S masses. W and all first derivatives vanish. At v=m=a=1,c=\u22121 and P=M=1 the certificate gives the exact mass check. Positive kinetic metrics preserve rank. The neutral fields do not change the gauge D-terms. At the normalized point the other spectator and Higgs bilinears retain their V138 coefficients because P=M=1 and S=0.",
+    "weights_and_phases": {
+      "Hc dbar H": [
+        2,
+        0
+      ],
+      "P S\u00b2": [
+        2,
+        0
+      ],
+      "P\u00b2 partial Hc": [
+        2,
+        0
+      ],
+      "S P": [
+        2,
+        0
+      ],
+      "S P\u00b2 partial H": [
+        2,
+        0
+      ],
+      "Z P M": [
+        2,
+        0
+      ]
+    }
+  },
+  "relative_lens": {
+    "stack_det_and_relative_turns": [
+      [
+        1,
+        0,
+        [
+          "0",
+          "2/3",
+          "2/3"
+        ]
+      ],
+      [
+        1,
+        1,
+        [
+          "0",
+          "2/3",
+          "2/3"
+        ]
+      ],
+      [
+        1,
+        2,
+        [
+          "0",
+          "2/3",
+          "2/3"
+        ]
+      ],
+      [
+        2,
+        0,
+        [
+          "0",
+          "1/3",
+          "1/3"
+        ]
+      ],
+      [
+        2,
+        1,
+        [
+          "0",
+          "1/3",
+          "1/3"
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          "0",
+          "1/3",
+          "1/3"
+        ]
+      ],
+      [
+        3,
+        0,
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        3,
+        1,
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        3,
+        2,
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    ],
+    "test": "Compare the relative reduced eta on the three-dimensional anomaly probe L(3,1), with split normal, trivial Sp(k) and Spin(11) bundles and an arbitrary flat determinant. Subtract the value at zero compensator with the determinant fixed. For weight r reduced into 0,1,2 the Dirac difference is r(r\u22123)/6. The R-doublet multiplicity is \u221218k. Each complex Fermi line has multiplicity 2k. Compare with \u22124k j\u00b2/3 turns by lens linking. This is an anomaly probe, distinct from the five-dimensional spatial charge projection."
+  },
+  "schema": "susy_v141_dynamical_string_and_vacuum_v1",
+  "terminal_decision": {
+    "baseline_rigid_rescalings": 3,
+    "closed_gates": [],
+    "full_vacuum_stabilized": false,
+    "physical_string_and_tensor_quantum_theory_complete": false,
+    "proposed_rigid_rescalings": 0,
+    "smooth_ADHM_candidate_and_free_region_inflow_match": true,
+    "standalone_internal_fibre_orbifold_passes": false,
+    "wrapped_string_superpotential_derived": false
+  },
+  "version": "V141",
+  "wrapping": {
+    "comparison": "The signed horizontal weight is \u221214k. On the product with d=H+a and basic normal and gauge bundles, sphere integration of k b\u00b7Z\u22122k\u00b2 e(N) gives \u22128k a. The difference \u22126k a vanishes. On the smooth instanton branch the gauge constraints and quotient remove the vector count from the right movers. The remaining 18k and 4k agree with the 4D indices of one Spin(11) adjoint Weyl field and two vector chirals. This projection omits mass insertions and independent wall intersection fields. It provides no nonzero superpotential prefactor. Even at k=1 the free zero-mode measure has many more modes than the two superspace modes.",
+    "horizontal_weight": "-14*k",
+    "invariant_fermionic_components_before_quotient": {
+      "Fermi": "4*k",
+      "antisymmetric": "4*k**2 - 2*k",
+      "half_hyper": "22*k",
+      "vector": "4*k**2 + 2*k"
+    },
+    "left_Fermi": "4*k",
+    "projection": "Wrap the internal quotient once with stack k, periodic spin on the covering torus, no vertical flux and trivial Sp(k) lift. Use V139 horizontal transport. A positive chiral spinor uses the square root of the canonical line, hence phase +1 modulo three, and the opposite spinor has \u22121. Keep the constant modes when this weight plus the internal character vanishes. The real Pfaffian counts each kept component once, since the opposite-spin conjugate has opposite horizontal weight. Nonzero eigenmodes are paired in the index. The two surviving Fermi components have opposite determinant powers \u00b13.",
+    "pushforward_weight": "-8*k",
+    "right_tangent_after_quotient": "18*k",
+    "total_determinant_charge": "0"
+  }
+}
