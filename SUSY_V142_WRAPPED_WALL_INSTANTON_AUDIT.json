@@ -1,0 +1,247 @@
+{
+  "artifact_hashes": {
+    "susy_v142_wrapped_wall_instanton_audit.py": "a27a7400ba9941ea8a61da9cc8bb830c0e12e4a008be1928e27d3ae002de720c",
+    "test_susy_v142_wrapped_wall_instanton_audit.py": "7d9a7effd058de747f9087c762a1c84829c932c6b1225795128e452646cf28c0",
+    "test_v142_wall_instantons.py": "e4ecb1e82e9ec1e42e0fd4a1b501c7b57e7ff4228dfeeeafbfca44d747bcdec5",
+    "v142_wall_instantons.py": "b46701642a082c5103d14affefa3d47488a60953a06aca67b38dc491a96a3056"
+  },
+  "bound_ancestor_cores": {
+    "V133": "f875fcff2192dd232601503e59d54f7c08896bcc539f31315ee05adbb31ac17c",
+    "V134": "61dca0d16d13a60ef99af24becf0ca9de96e96eada20667a88170dd6c85b24fa",
+    "V138": "f0e03cdbc5265d65635ff96572fa49185d63197fe4082efd53df63cdb361a7f2",
+    "V140": "8d435b605a183edc39fa7aa1b072d13c712a6936aee9bd9d66af7673abc1e760"
+  },
+  "core_sha256": "8b682aee4f39b3d6c2da34dce6d8ab4640ae4c9a8735ccfabc6edbfb344032d7",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "massive_color_branch": {
+    "branches": 3,
+    "conditional_W": "3 exp(2 pi i n/3) [Lambda_6^3 det(Yu) det(Yd)]^(1/3) X",
+    "dW_dT_at_fixed_X": "-C*X*exp(-T/3)/3",
+    "derivation": "Treat the Higgs doublets as external chiral sources, with full-rank up and down Yukawa matrices. Order the six color fundamentals by weak component, then family. Up to a determinant-one epsilon rotation the mass matrix is ([Hu,Hd] tensor I3) diag(Yu,Yd). For X nonzero the six flavors have nonzero masses. Matching to pure supersymmetric SU(3) gives the three gaugino-condensate branches. The cube root is collective strong dynamics. One trip around the color theta circle permutes the branches.",
+    "determinant": "(u1*d2\u2212u2*d1)^3 det(Yu) det(Yd)",
+    "modulus_test": "For a further rigid test assume the color instanton factor is exp(\u2212T) for an unfixed chiral coordinate T and hold the remaining thresholds fixed. T denotes a complex gauge coupling coordinate whose imaginary part contains the wrapped angle. It is distinct from the real six-dimensional tensor parameter t. Then W=C\u2080 exp(\u2212T/3) X + f(X). Even allowing an arbitrary T-independent Higgs deformation f, the T derivative is \u2212C\u2080 exp(\u2212T/3) X/3. It cannot vanish at finite T for nonzero X and C\u2080. A second T-dependent term, new constraints or supergravity could change this conclusion. This F-flatness test leaves nonsupersymmetric extrema undecided.",
+    "scale_matching": "Lambda_pure^9=Lambda_6^3 det(m)",
+    "vacuum_test": "At fixed nonzero coefficient C the branch has W=C X. Its two Higgs derivatives are C epsilon Hd and \u2212C epsilon Hu, so there is no supersymmetric Higgs stationary point with X nonzero in this truncation. In the canonical rigid metric with fixed C the Higgs F energy is |C|\u00b2 times the sum of squared Higgs norms. The color phase alone drops out. Moduli derivatives of C multiply X. The original zero-Higgs point has massless quarks, so integrating them out there is invalid. This calculation proves neither a physical mu parameter at the origin nor a stabilized radius. It assumes the color SQCD limit, with other forces and operators neglected."
+  },
+  "minimal_light_selection": {
+    "argument": "In the minimal renormalizable light theory take R(Hu,Hd)=1, R(Q,L)=2/3 and R(U,D,E,N)=1/3. Assign axial charge +1 to matter and \u22122 to Higgs fields. Use ordinary baryon number. The four Yukawas preserve these assignments. Include the unit-instanton factors as spurions of charge (R,B,A)=(0,0,12) for color and (0,3,8) for weak. A holomorphic term without matter insertions can only involve the Higgs invariant X=Hu wedge Hd, neutral moduli and the gauge factors. At powers kc,kw,p of the color factor, weak factor and X, the three equations are 3kw=0, 2p=2 and 12kc+8kw\u22124p=0. The unique solution kc=1/3, kw=0, p=1 is outside the analytic integer-instanton expansion. In particular there is no moduli-only term in that expansion.",
+    "scalar_charges_3R_3B_A": {
+      "D": [
+        1,
+        -1,
+        1
+      ],
+      "E": [
+        1,
+        0,
+        1
+      ],
+      "Hd": [
+        3,
+        0,
+        -2
+      ],
+      "Hu": [
+        3,
+        0,
+        -2
+      ],
+      "L": [
+        2,
+        0,
+        1
+      ],
+      "N": [
+        1,
+        0,
+        1
+      ],
+      "Q": [
+        2,
+        1,
+        1
+      ],
+      "U": [
+        1,
+        -1,
+        1
+      ]
+    },
+    "scope": "This is a holomorphic selection rule for the specified 4D light action with Yukawas only, inert moduli and no extra charged spurions apart from the gauge factors. It counts nonabelian anomalies. It does not postulate exact global symmetries of the ultraviolet theory. Higher-dimension wall operators, masses, nontrivial abelian or gravitational backgrounds, additional strong sectors and soft breaking can change the rule.",
+    "solution": {
+      "kc": "1/3",
+      "kw": "0",
+      "p": "1"
+    },
+    "theta_spurions_3R_3B_A": {
+      "color": [
+        0,
+        0,
+        12
+      ],
+      "weak": [
+        0,
+        9,
+        8
+      ]
+    }
+  },
+  "parent_core_sha256": "d211ac9bac0dcd5b64bb35fbdfe684e1782a8722f79918c250370a203a45433a",
+  "schema": "susy_v142_wrapped_wall_instanton_v1",
+  "terminal_decision": {
+    "closed_gates": [],
+    "full_vacuum_stabilized": false,
+    "independent_axion_charge_generated": false,
+    "light_origin_bilinears_saturate_all_but_two_modes": false,
+    "massive_color_formula_valid_at_massless_origin": false,
+    "physical_string_and_tensor_quantum_theory_complete": false,
+    "smooth_large_instanton_wall_indices_matched": true
+  },
+  "version": "V142",
+  "wall": {
+    "color": {
+      "UV_IR_total": [
+        76,
+        18
+      ],
+      "Xminus_powers_at_Higgs_and_other_sites": [
+        7,
+        1,
+        1
+      ],
+      "Xplus_power_at_Higgs_site": 2,
+      "family_modes": 12,
+      "gaugino_modes": 6,
+      "holomorphic_beta": 3,
+      "horizontal_UV_IR": [
+        -20,
+        -6
+      ],
+      "light_Higgs_modes": 0,
+      "mass_insertion_horizontal_weight": 14,
+      "number_absorbed_by_bilinears": 58,
+      "restriction": {
+        "Higgs_pair_mass_eigenvalues_in_iv_units": [
+          -3,
+          1
+        ],
+        "adjoint": 18,
+        "broken": 12,
+        "embedding_index": 1,
+        "unbroken": 6,
+        "vector": 2
+      },
+      "rows_UV_IR_horizontal": {
+        "bulk_Higgs_elevens": [
+          4,
+          0,
+          1
+        ],
+        "gaugino": [
+          18,
+          6,
+          -1
+        ],
+        "orbit_dual": [
+          12,
+          0,
+          -1
+        ],
+        "orbit_tangent": [
+          12,
+          0,
+          1
+        ],
+        "three_families_including_mirrors": [
+          24,
+          12,
+          0
+        ],
+        "three_wall_elevens": [
+          6,
+          0,
+          -1
+        ]
+      }
+    },
+    "embedding": "Take the Cartan diag(1,\u22121,0,...) in either unitary block and divide the squared-weight trace by two. The 11 restricts to a fundamental and its dual plus singlets for either group, so p1(V)/2 has unit instanton magnitude. In the signed complexified basis the Higgs generator H0/(iv) has eigenvalues \u00b11,\u00b11,\u00b12,\u00b12,\u00b12,0. In the exterior square, nonzero sums of eigenvalues give the complex orbit tangent. The zero sums commute with H0. The unit vector trace gives index two, the adjoint gives 18.",
+    "pairings": "Each broken gaugino mode pairs with an orbit-tangent mode through the Higgs mechanism. The derivative of the gauge orbit map multiplies each broken root by its nonzero H0 eigenvalue. The trace form pairs opposite roots of the dual block, and the real vector form pairs the two components of each spectator instanton index. The V134 matrix H0\u2212iv pairs opposite vector eigenplanes except at +1. The V133 mirror terms remove two colored conjugate pairs per family. All breaking lines, neutral mediators and remaining spectator singlets have zero nonabelian index.",
+    "regime": "Restrict the wrapped b string to smooth, large 4D gauge instantons aligned with the unbroken group, at zero family and light Higgs values. Work below the compactification and wall thresholds, with the displayed nonzero V134 and V138 masses and no additional light charged states. This counts chiral indices and allowed mass contractions in the projected effective theory. It does not compute the six-dimensional intersection determinant or finite normalization.",
+    "topology": "For a smooth localized 4D sector on the one-point compactification S4 the determinant has h=0 since H\u00b2(S4)=0. The tangent Pontryagin number vanishes, and the product branch line has no external component. All such tensor charges from Z1,Z2 are therefore proportional to b. The trivial hypercharge and external bundles introduce no second angle. This excludes singular abelian defects, curved gravitational instantons and extra tensor couplings from the statement.",
+    "transport": "Use V139 horizontal charges, keeping nonzero wall fields as transforming backgrounds. The bulk contributes \u221218+4=\u221214. The orbit and dual indices cancel in the horizontal sum, the three extra elevens contribute \u22126 and the family fermions have weight zero. Thus the full weight \u221220 agrees with the V141 tensor result \u22128 modulo three. X\u2212 and X+ carry horizontal weights +2 and \u22122. The mass insertions have the opposite weight to the removed modes. This identity is a spurion check. A charged condensate need not be invariant under an arbitrary external holonomy.",
+    "weak": {
+      "UV_IR_total": [
+        68,
+        18
+      ],
+      "Xminus_powers_at_Higgs_and_other_sites": [
+        8,
+        1,
+        1
+      ],
+      "Xplus_power_at_Higgs_site": 1,
+      "family_modes": 12,
+      "gaugino_modes": 4,
+      "holomorphic_beta": -1,
+      "horizontal_UV_IR": [
+        -20,
+        -2
+      ],
+      "light_Higgs_modes": 2,
+      "mass_insertion_horizontal_weight": 18,
+      "number_absorbed_by_bilinears": 50,
+      "restriction": {
+        "Higgs_pair_mass_eigenvalues_in_iv_units": [
+          -2,
+          0
+        ],
+        "adjoint": 18,
+        "broken": 14,
+        "embedding_index": 1,
+        "unbroken": 4,
+        "vector": 2
+      },
+      "rows_UV_IR_horizontal": {
+        "bulk_Higgs_elevens": [
+          4,
+          2,
+          1
+        ],
+        "gaugino": [
+          18,
+          4,
+          -1
+        ],
+        "orbit_dual": [
+          14,
+          0,
+          -1
+        ],
+        "orbit_tangent": [
+          14,
+          0,
+          1
+        ],
+        "three_families_including_mirrors": [
+          12,
+          12,
+          0
+        ],
+        "three_wall_elevens": [
+          6,
+          0,
+          -1
+        ]
+      }
+    }
+  }
+}
