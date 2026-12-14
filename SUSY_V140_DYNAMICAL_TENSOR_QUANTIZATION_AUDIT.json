@@ -1,0 +1,313 @@
+{
+  "artifact_hashes": {
+    "susy_v140_dynamical_tensor_quantization_audit.py": "63e648577e8513c6cae789aaec02ee8971d6f59606285f19f47c732181a27e34",
+    "test_susy_v140_dynamical_tensor_quantization_audit.py": "d6363352b5050d87d07140f290b4b79ab00c0e04cbf3b0800e3211e62cb946af",
+    "test_v140_tensor_flux.py": "feb25b8cd47d1a570b9622897b833ceace7e4d0e1840b9e1fb59d4db02ca038a",
+    "test_v140_tensor_spectrum.py": "ede9004803fd651ac13ec58614de09b81912c9944992999894757126be38dfc3",
+    "v140_tensor_flux.py": "b0ad16908859f76f4766586051b266ab1e6adaad54f8c298b9c3d7351ba199da",
+    "v140_tensor_spectrum.py": "e4388de319dd41820a9ea011dc02431f2fb52b4cc633a0fc5b3abc6b51b30ff6"
+  },
+  "compact_scalars": {
+    "absolute_minors": [
+      192,
+      72,
+      1872
+    ],
+    "angle_couplings": "In the stated inverse-line convention the external response is 2 pi i integral (phi1 Z2 + phi2 Z1). The plus sign for the first term follows by integration by parts of \u2212F wedge C2 on a trivial patch. For a nontrivial electric characteristic the flat angle couples by the integral differential cup.",
+    "charge_rows_phi1_phi2": [
+      [
+        -1,
+        -38,
+        24
+      ],
+      [
+        2,
+        -116,
+        24
+      ]
+    ],
+    "common_shift_order": 24,
+    "four_dimensional_kinetic": "For the normalized area form omega, integral omega=1 and ||omega||\u00b2=1/A. Put B1=B_four+phi1 omega. The resulting three-form kinetic coefficient is pi K A. A compact multiplier phi2 imposes dH_four=Z1 using \u22122 pi i integral phi2(dH_four\u2212Z1). Integrating out H_four gives pi/(K A) for ||d phi2||\u00b2. Both phi have period one. For theta_i=2 pi phi_i the coefficients in (1/2) f_i\u00b2 ||d theta_i||\u00b2 are f1\u00b2=K/(2 pi A), f2\u00b2=1/(2 pi K A).",
+    "generator_in_period_one_coordinates": [
+      "1/12",
+      "1/24"
+    ],
+    "probe_numbers": [
+      "integral ell",
+      "integral h\u00b2/2",
+      "integral lambda/24"
+    ],
+    "probe_scope": "On a smooth closed spin four-manifold the intersection form is even, and \u2212integral lambda/12 is the quaternionic spin Dirac index counted in complex dimensions, hence even. The three probe numbers are separately realized by a unit Spin instanton on S4, by h=A+B with the same real gauge plane on S\u00b2 \u00d7 S\u00b2, and by an oriented K3 with trivial gauge data. The first vector is primitive, and the gcd of the maximal minors gives the order of the common shift group of these bulk couplings. This is an external-probe statement. Nonzero total charges need balancing insertions. It does not imply an exact symmetry or a potential for either scalar in the interacting vacuum."
+  },
+  "core_sha256": "8d435b605a183edc39fa7aa1b072d13c712a6936aee9bd9d66af7673abc1e760",
+  "finite_flux_algebra": {
+    "auxiliary_space": "L\u00b3(3) \u00d7 T\u00b2 with T\u00b2 an ordinary torus, used only as a torsion algebra check.",
+    "distinct_clocks": 9,
+    "linking_matrix_numerators_mod_three": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "proof": "The generators are the lens torsion two-class times each torus one-class. Linking is the product of lens linking 1/3 and the skew torus pairing. Translations and clocks obey V(y)U(x)=exp(2 pi i L(x,y)) U(x)V(y). Nine distinct characters and transitive translations give an irreducible nine-state space. Counting simultaneous electric and magnetic torsion labels would yield 81 and would violate this commutator.",
+    "states": 9,
+    "torsion_group": "C3 \u00d7 C3"
+  },
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "gaussian_sources": {
+    "charge_projection": "A nonzero magnetic class prevents a global trivialization. Integrating over flat B shifts in H\u00b2(M;R/Z) pairs the electric characteristic in H\u2074(M;Z) with every flat character. The compact-group average is zero unless that full integral class vanishes. For a trivial total source, the finite measure factor is |Tor H\u00b3(M)|/|Tor H\u00b2(M)|. On S\u00b9 times X5 the Kunneth formula reduces this to |Tor H\u00b3(X5)|, in agreement with the finite flux Hilbert space.",
+    "domain": "Use a compact Euclidean six-dimensional quotient with V139 periods, invariant Hodge domain and fixed positive K. The total source classes must vanish integrally for the unsourced Gaussian amplitude. For topologically trivial differential sources choose global three-form representatives C1,C2 modulo integral closed forms. Their four-form curvatures need not be zero. The Euclidean sign below selects the inverse of the V139 background line.",
+    "exact_mode_exponent_over_pi": "-K*w1**2 + 2*I*e1*w2 - w2**2/K",
+    "hodge_split": "Decompose C_i=c_i+e_i+w_i into harmonic, exact and coexact parts. The lattice sum is over harmonic m. Integrating over the exact fluctuations multiplies the source-free oscillator measure by exp[\u2212pi(K||w1||\u00b2+||w2||\u00b2/K)+2 pi i integral e1 wedge w2]. This follows by completing the square because \u2212star w2 is exact. The remaining harmonic factor is the theta section of c1,c2.",
+    "integrand": "For integral normalized curvature F of a compact two-form B set H1=F+C1. Use exp(\u2212pi K ||H1||\u00b2 \u2212 2 pi i integral F wedge C2). Varying B gives d(K star H1+i C2)=0, so H2=i K star H1 obeys dH2=dC2 and dH1=dC1. The Lorentzian relation uses star\u00b2=+1 in place of Euclidean star\u00b2=\u22121.",
+    "polarization_change": "Poisson summation in the unimodular skew intersection lattice of free H\u00b3 gives the harmonic factor K^(\u2212b3/2) exp(2 pi i integral c1 wedge c2) when exchanging c1,c2 and K with 1/K. The exact-mode phase supplies the rest of integral C1 wedge C2. The harmonic gauge measure contributes K^(b2\u2212b1+b0) in the ratio. Together the coupling factor is K^(chi/2), which is one for a thermal circle product. This compares polarizations, with a fixed gauge-volume convention."
+  },
+  "harmonic_measure": {
+    "euclidean_betti_0_to_3": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "gram": "Let V=l1*l2*l3 and A be the actual quotient area. Unit-period two-forms have diagonal Gram G2=(A*l_i\u00b2/V, V/A), ordered by the three complementary coordinate two-tori then the internal sphere. In the integral Poincare dual basis G3=G2^(-1). The flux energy is pi [K m^T G3 m + n^T G3 n / K]. Electric-magnetic exchange sends K to 1/K and swaps the two integer sums. This is a free-sector identity and may leave the physical gauge cone.",
+    "hilbert_space": "On X5=T\u00b3 \u00d7 (T\u00b2/C3), topologically T\u00b3 \u00d7 S\u00b2, take the direct sum over m in Z\u2074 of L\u00b2((R/Z)\u2074) times the oscillator Fock space. Magnetic flux m is the characteristic class of the compact two-form. The four flat holonomies b are integrated with unit Haar volume. Their Fourier basis exp(2 pi i n.b) gives electric n in Z\u2074. These are free lattices with no torsion on X5.",
+    "measure": "On S\u00b9_beta \u00d7 X5 use the p=2 gauge volume including the reducible scalar transformation. In physical units 2pi B has period 2pi and coupling squared 2pi/K. Harmonic determinants for degrees 2,1,0 enter with powers 1/2,\u22121/2,1/2 and scales K mu\u00b2, K mu\u2074, K mu\u2076. The purely temporal nonzero tower contributes (mu beta)^(-2) using the primed circle determinant. Their product is (K/beta)\u00b2 sqrt(det G2). This is exactly the Poisson prefactor for summing temporal winding at fixed magnetic flux. The scale mu cancels.",
+    "measure_squared": "K**4*g2/beta**4",
+    "spatial_betti_0_to_5": [
+      1,
+      3,
+      4,
+      4,
+      3,
+      1
+    ]
+  },
+  "nonlocal_vacuum_energy": {
+    "L4_times_energy": "-0.3561650083435835",
+    "L4_times_energy_exact": "-8 zeta(3)/27",
+    "absolute_tail_less_than": "2.0454379e-8",
+    "derivation": "On flat R4 times the quotient the two-form and ghosts give the trace of two scalar cover towers. Poisson summation of the two internal momenta in the proper-time determinant, removing the zero winding, gives \u2212sqrt(3)/pi\u00b3 times the sum of (m\u00b2\u2212mn+n\u00b2)^(-3) over nonzero integer pairs, in units L^(-4). Unique factorization of Eisenstein integers gives 6 zeta(3) L(3,chi_-3) for the sum. The cotangent partial fraction at 1/3 gives L(3,chi_-3)=4 pi\u00b3/(81 sqrt(3)).",
+    "direct_sum": "-0.35616499959768",
+    "scope": "Only the nonlocal free tensor contribution at fixed external metric. This excludes other supermultiplet fields, local counterterms and gravitational backreaction. It is not a stabilized radius or a prediction of total vacuum energy.",
+    "winding_cutoff": 60
+  },
+  "oscillators": {
+    "domain": "Use the invariant smooth-cover de Rham complex and its self-adjoint Laplacian, with constant modulus, no extra fixed-point kinetic terms and no singular modes at the cones. A is the quotient area sqrt(3)L\u00b2/6 for cover side L. The rotation acts trivially on the U charge lattice.",
+    "gauge_check": "With zero eigenvalues removed the oscillator determinant is det'(Delta2)^(-1/2) det'(Delta1) det'(Delta0)^(-3/2). The scalar ghost hierarchy is necessary. For every heat-kernel time the physical trace equals twice the scalar trace on the full cover, since nonzero modes occur in free triples and the constant internal sector contributes two. The full spacetime zero sector is handled separately by the compact flux measure.",
+    "little_group_two_form_traces": [
+      6,
+      0,
+      0
+    ],
+    "physical_modes_zero_and_per_nonzero_orbit": [
+      2,
+      6
+    ],
+    "ranks_0_1_2_per_nonzero_orbit": [
+      1,
+      6,
+      15
+    ],
+    "ranks_0_1_2_zero_internal_momentum": [
+      1,
+      4,
+      7
+    ],
+    "shells": [
+      {
+        "norm": 1,
+        "orbits": 2,
+        "physical_oscillators": 12
+      },
+      {
+        "norm": 3,
+        "orbits": 2,
+        "physical_oscillators": 12
+      },
+      {
+        "norm": 4,
+        "orbits": 2,
+        "physical_oscillators": 12
+      },
+      {
+        "norm": 7,
+        "orbits": 4,
+        "physical_oscillators": 24
+      },
+      {
+        "norm": 9,
+        "orbits": 2,
+        "physical_oscillators": 12
+      },
+      {
+        "norm": 12,
+        "orbits": 2,
+        "physical_oscillators": 12
+      }
+    ],
+    "spectrum": "For zero internal momentum the invariant massless fields are one four-dimensional two-form (locally dual to a scalar) and the scalar from integrating B on the quotient sphere. The mixed vector components have no invariant constant mode. At each nonzero orbit of (m,n), the mass squared is 16 pi\u00b2(m\u00b2+mn+n\u00b2)/(3L\u00b2), with six physical polarizations. Opposite orbits are both counted for real fields in the thermal trace. The lowest shell contains two orbits."
+  },
+  "parent_core_sha256": "77b968bab1466a921c8b6ae3aba5f7ec2fe8f84e15485cf76c70ec9c586060c0",
+  "polarization": {
+    "cone": "Take j=(-t,-1/(2t)) on the V91 sheet with t>1. Its Spin(11) and external gauge kinetic factors are t\u22121/t and 148t+236/t. Here t is the real tensor modulus, distinct from the V139 finite character.",
+    "metric_diagonal": [
+      "1/(2*t**2)",
+      "2*t**2"
+    ],
+    "polarization": "Use the primitive null basis of the even unimodular U lattice. Write K=1/(2t\u00b2). With Lorentzian star squared equal to one on three-forms, star H=Omega G H gives H2=K star H1. The two chiral combinations are sqrt(K) H1 \u00b1 H2/sqrt(K). The integral electric and magnetic lattice is kept in the original basis. Independent integer lattices for the two chiral combinations would change the theory.",
+    "quantization": "Choose the electric polarization with a single compact two-form B of period one, with H1=dB locally at zero source. The Lorentzian kinetic term is \u2212pi K integral H1 star H1. In temporal gauge write H1=dt wedge E+M. With orientation dt first the conjugate spatial three-form is D=K star5 E=\u2212H2_spatial, in units of 2 pi. Gauss requires d5 D=0. The positive Hamiltonian is pi times K||M||\u00b2 + K^(-1)||D||\u00b2. Coexact two-forms give harmonic oscillators and integer periods are imposed on the coarse space.",
+    "twisted_duality": [
+      [
+        "0",
+        "2*t**2"
+      ],
+      [
+        "1/(2*t**2)",
+        "0"
+      ]
+    ]
+  },
+  "schema": "susy_v140_dynamical_tensor_quantization_v1",
+  "source_line": {
+    "comparison": "For the u loop the holonomy includes the inverse of the transition and is exp(\u22122 pi i v). For the v loop it is exp(+2 pi i u). With the loop direction first, V139's positive cup gives the opposite two exponents, by integrating the winding of one source against the other. The coefficients extend by bilinearity in the integral intersection pairing. This is an inverse-line check in the continuous flat sector. V139 supplies the background torsion refinement, while the torsion Gauss test checks charge selection separately.",
+    "connection": "For topologically trivial flat source representatives C1,C2 the flux factor is sum_m exp(\u2212pi K ||m+C1||\u00b2\u22122 pi i integral m wedge C2), with m the integral harmonic three-form flux. The phase sign is chosen for the compensating line. In a unit intersection pair (u,v) the transition under u\u2192u+1 is exp(+2 pi i v) by reindexing, and v\u2192v+1 acts trivially. Use the compatible connection d\u22122 pi i u dv.",
+    "inverse_holonomy_turns": [
+      "2/3",
+      "1/5"
+    ],
+    "test_u_v": [
+      "1/5",
+      "1/3"
+    ]
+  },
+  "tensor_cone_core_sha256": "4a581af0dd4cfc6fd3f66ef1e3ea2801b9770c67822d984a02deb602865c0322",
+  "terminal_decision": {
+    "closed_gates": [],
+    "free_tensor_pair_quantized_on_marked_product": true,
+    "inverse_background_line_checked_on_harmonic_loops": true,
+    "orbifold_interacting_regulator_and_gravity_complete": false,
+    "ordinary_nonzero_mode_and_compact_measure_match": true,
+    "physical_string_and_tensor_quantum_theory_complete": false,
+    "rigid_flat_directions": 3
+  },
+  "thermal_trace": {
+    "inputs": "Illustrative dimensionless box beta=L=l1=l2=l3=1, t=sqrt(2), K=1/4. Zero external sources. The Hamiltonian vacuum energy is normal ordered for this comparison.",
+    "log_flux_canonical": "1.737319357230887",
+    "log_flux_dual": "1.737319357230887",
+    "log_flux_winding": "1.737319357230887",
+    "log_oscillators": "0.04146349996342356",
+    "log_partition": "1.778782857194311",
+    "log_truncation_bound": "1.4737034e-18",
+    "method": "The oscillator sum is \u22122 sum log(1\u2212exp(\u2212beta omega)) over the five cover integers except the origin. Use omega\u00b2=(2pi)\u00b2[sum (p_i/l_i)\u00b2 + 4(m\u00b2+mn+n\u00b2)/(3L\u00b2)]. The omitted shells of maximum norm r contain (2r+1)^5\u2212(2r\u22121)^5 points. In the unit box omega >= 2pi sqrt(2/3) r, giving a geometric tail bound. Theta tails use the first omitted term and the next-term ratio. Bounds concern truncation before rounding the displayed 50-digit working-precision results.",
+    "partition": "5.922643327084181",
+    "thermal_box_cutoff": 10,
+    "theta_cutoff": 18
+  },
+  "torsion_gauss": {
+    "allowed_twist_current_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "background": "On the spatial product S\u00b2_H \u00d7 L\u00b3(3) take the V139 coarse-kernel control, with zero underlying gauge instanton class and the same order-three line a. Both sources have class j H a. On S\u00b9 \u00d7 X5 the temporal torsion sectors in H\u00b3 have order three and are paired with H\u2074(X5) through lens linking. The torsion gauge-volume divisor |Tor H\u00b2| is also three.",
+    "derivation": "The magnetic constraint requires a trivialization of the first integral source. The electric sum is (1/3) sum over n=0,1,2 of exp(2 pi i n(j\u2212w)/3). Here w H a is the current multiplied by b=(2,\u22121). Thus the torsion projector suppresses unmatched electric charge. In particular there is no extra factor of three in the source-free partition function. The two constraints are logically separate even when their residues coincide.",
+    "scope": "A passing entry describes charge compatibility only. A current insertion still needs a physical string Hilbert space, its worldsheet fields and the electric anomaly cancellation. No independent electric and magnetic torsion labels are multiplied into the state count.",
+    "sectors": [
+      {
+        "current": 0,
+        "electric_mod3": 0,
+        "electric_projector": 1,
+        "magnetic_mod3": 0,
+        "passes_charge_constraints": true,
+        "twist": 0
+      },
+      {
+        "current": 1,
+        "electric_mod3": 2,
+        "electric_projector": 0,
+        "magnetic_mod3": 2,
+        "passes_charge_constraints": false,
+        "twist": 0
+      },
+      {
+        "current": 2,
+        "electric_mod3": 1,
+        "electric_projector": 0,
+        "magnetic_mod3": 1,
+        "passes_charge_constraints": false,
+        "twist": 0
+      },
+      {
+        "current": 0,
+        "electric_mod3": 1,
+        "electric_projector": 0,
+        "magnetic_mod3": 1,
+        "passes_charge_constraints": false,
+        "twist": 1
+      },
+      {
+        "current": 1,
+        "electric_mod3": 0,
+        "electric_projector": 1,
+        "magnetic_mod3": 0,
+        "passes_charge_constraints": true,
+        "twist": 1
+      },
+      {
+        "current": 2,
+        "electric_mod3": 2,
+        "electric_projector": 0,
+        "magnetic_mod3": 2,
+        "passes_charge_constraints": false,
+        "twist": 1
+      },
+      {
+        "current": 0,
+        "electric_mod3": 2,
+        "electric_projector": 0,
+        "magnetic_mod3": 2,
+        "passes_charge_constraints": false,
+        "twist": 2
+      },
+      {
+        "current": 1,
+        "electric_mod3": 1,
+        "electric_projector": 0,
+        "magnetic_mod3": 1,
+        "passes_charge_constraints": false,
+        "twist": 2
+      },
+      {
+        "current": 2,
+        "electric_mod3": 0,
+        "electric_projector": 1,
+        "magnetic_mod3": 0,
+        "passes_charge_constraints": true,
+        "twist": 2
+      }
+    ]
+  },
+  "version": "V140"
+}
