@@ -1,0 +1,1214 @@
+{
+  "artifact_hashes": {
+    "susy_v145_radiative_wall_and_breaking_audit.py": "4cbd2ba15803985ecb7d2b3711e2eb8e338c37ec1c9e94dc5065f6e4b63ed813",
+    "test_susy_v145_radiative_wall_and_breaking_audit.py": "f6dc98de364aaeaf36ba27e826511873406eb4336b8551c05768b0396ed65e44",
+    "test_v145_messenger_matching.py": "700edd09cf9a78c40484f3f978ec8c49a79c7c5ccb2b23c62de0a15494750b2d",
+    "test_v145_shifted_vacuum.py": "a0ca297b6d2f167e44e9541cd78fe628b2d6b6b0a777c4f746336a2e3e98165c",
+    "test_v145_wall_breaking.py": "64303d4086cf3831a665eb02c05e13a2415c88cdf116bc4b83b3a6476f67290b",
+    "v145_messenger_matching.py": "a27f7418fa9dd44827823ed7e6f62ec3e7bc06067079ad63ea60c43303a8c892",
+    "v145_shifted_vacuum.py": "4b8d5b13de6c92d8a745d3b2122242a4fa5458715d2231a32da346422cfe07b2",
+    "v145_wall_breaking.py": "30fea13faa860ade7526b3033397c57ab44c0bbb89937e195671ae455bbd329f"
+  },
+  "core_sha256": "64d6af878c40c403aa5149b45114d8b560ec500124ca2a22296940297fbf99fa",
+  "gate_ledger": {
+    "G1": "OPEN",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN",
+    "G5": "OPEN",
+    "G6": "OPEN",
+    "G7": "OPEN",
+    "G8": "OPEN"
+  },
+  "matching": {
+    "b_above_heavy_without_new_fields": [
+      11.6,
+      -2.0,
+      2.0,
+      -4.0,
+      0.0
+    ],
+    "boundary": "Impose equal normalized visible and hidden SU(2) gauge actions at a wall scale \u039bw above all projected masses and below the first KK level, taken as 30 M. This is a new renormalization condition. Keep the V144 mass ratios that set both hidden logarithms to zero. Absorb universal terms into S_b=48 at M. In this trial no large hard wall coefficient is inserted in the KK metric. All KK and ultraviolet thresholds above \u039bw are part of the assumed boundary condition.",
+    "comparison_fits": [
+      {
+        "M_GeV": 4695214028000000.0,
+        "S_M_light": [
+          93.4911646,
+          72.1557211,
+          77.3457272
+        ],
+        "S_messenger": [
+          229.415396,
+          177.0881761,
+          138.8411413
+        ],
+        "S_pivot": [
+          349.3759726,
+          197.8806104,
+          86.4753576
+        ],
+        "counts": [
+          7,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          9261.7938,
+          8535.2038,
+          8470.4858,
+          3890.0217,
+          1817.0644
+        ],
+        "gaugino_GeV": [
+          2404.2867,
+          5053.5522,
+          10407.5892
+        ],
+        "gm_GeV": 200000.0,
+        "local_M_difference": [
+          48.1365494,
+          24.0682747,
+          30.0853434
+        ],
+        "loops_below_M": 2,
+        "messenger_GeV": 609940394100.0,
+        "messenger_chiral_components": 53,
+        "messenger_log_below_M": [
+          75.1690214,
+          89.4869302,
+          80.5382372
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 3.489115146e+16,
+        "wall_common_S": 56.02275824,
+        "wall_over_M": 7.431216394,
+        "within_assumed_window": true
+      },
+      {
+        "M_GeV": 4394789103000000.0,
+        "S_M_light": [
+          92.0451653,
+          71.4327215,
+          76.4419776
+        ],
+        "S_messenger": [
+          237.4622628,
+          183.5982686,
+          142.1670918
+        ],
+        "S_pivot": [
+          352.7058998,
+          203.462402,
+          91.7598378
+        ],
+        "counts": [
+          7,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          34539.7488,
+          31776.8405,
+          31521.4173,
+          14682.0417,
+          6964.4481
+        ],
+        "gaugino_GeV": [
+          9526.3504,
+          19659.6519,
+          39232.8505
+        ],
+        "gm_GeV": 800000.0,
+        "local_M_difference": [
+          46.6905501,
+          23.3452751,
+          29.1815938
+        ],
+        "loops_below_M": 2,
+        "messenger_GeV": 304968633300.0,
+        "messenger_chiral_components": 53,
+        "messenger_log_below_M": [
+          80.4360578,
+          95.7572117,
+          86.1814906
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 3.074905102e+16,
+        "wall_common_S": 55.78175835,
+        "wall_over_M": 6.996706849,
+        "within_assumed_window": true
+      },
+      {
+        "M_GeV": 8299863184000000.0,
+        "S_M_light": [
+          105.9021858,
+          79.9545889,
+          87.0943119
+        ],
+        "S_messenger": [
+          223.9998976,
+          178.7669687,
+          144.6609033
+        ],
+        "S_pivot": [
+          351.0261811,
+          200.7051009,
+          89.1384295
+        ],
+        "counts": [
+          6,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          18127.442,
+          16605.8552,
+          16491.6275,
+          7772.4532,
+          3367.7814
+        ],
+        "gaugino_GeV": [
+          4102.2581,
+          9964.8688,
+          20193.3107
+        ],
+        "gm_GeV": 400000.0,
+        "local_M_difference": [
+          60.5475707,
+          31.8671425,
+          39.8339281
+        ],
+        "loops_below_M": 2,
+        "messenger_GeV": 1767844599000.0,
+        "messenger_chiral_components": 51,
+        "messenger_log_below_M": [
+          60.8704794,
+          84.5423325,
+          76.0880992
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 1.181357322e+17,
+        "wall_common_S": 58.62238082,
+        "wall_over_M": 14.23345537,
+        "within_assumed_window": true
+      },
+      {
+        "M_GeV": 2506213210000000.0,
+        "S_M_light": [
+          77.4244951,
+          63.3588178,
+          66.3495981
+        ],
+        "S_messenger": [
+          242.9107769,
+          181.928868,
+          136.3276023
+        ],
+        "S_pivot": [
+          351.0443376,
+          200.6337793,
+          89.0912119
+        ],
+        "counts": [
+          8,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          17614.5709,
+          16298.4808,
+          16157.4731,
+          7333.8744,
+          3705.3505
+        ],
+        "gaugino_GeV": [
+          5469.3946,
+          9968.4111,
+          20204.013
+        ],
+        "gm_GeV": 400000.0,
+        "local_M_difference": [
+          32.0698799,
+          15.2713714,
+          19.0892143
+        ],
+        "loops_below_M": 2,
+        "messenger_GeV": 104584037400.0,
+        "messenger_chiral_components": 55,
+        "messenger_log_below_M": [
+          96.8092085,
+          100.8429256,
+          90.758633
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 8947616788000000.0,
+        "wall_common_S": 53.09045713,
+        "wall_over_M": 3.570173819,
+        "within_assumed_window": false
+      }
+    ],
+    "existing_wall_at_30M": [
+      53.058679,
+      6.802395,
+      20.407184
+    ],
+    "extra_two_loop_gauge": [
+      [
+        20.16,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        120.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        162.0
+      ]
+    ],
+    "flow": "Run V144's light inputs to a 10 TeV pivot, including the MS-bar to DR-bar conversion. Iterate the one-loop split thresholds with gauge-mediated soft masses. Take the heavy Higgs and Higgsino masses equal to the running wino mass as an extra input. Use the V144 top-only Yukawa approximation with tan beta 10 and add the messenger two-loop gauge matrix above the messenger mass. Use one-loop running from M to \u039bw. This ignores messenger Yukawa effects on the gauge evolution, finite conversions beyond V144, other charged mass splittings and higher operators. The fit varies three scales for three gauge data. It is a consistency example.",
+    "matching": "For each visible factor impose S_i(light,M)+L_i=48+(\u0394b_i+n_i) log(\u039bw/M), where \u0394b is the old visible minus hidden running and n the messenger index. Below M the messengers run only from their mass to M. The extra one-loop action at lower energies is n_i log(M/messenger) plus the above-M term. The fit includes the two-loop running below M. Adding the full V144 wall coefficient again would double count the proposed replacement. This effect depends on scale and gauge group.",
+    "messenger_indices": [
+      8.4,
+      10.0,
+      9.0
+    ],
+    "new_multiplets": "At the Higgs wall add seven pairs of hypercharged singlets with Y=\u00b11, five weak adjoint chirals and three color adjoint chirals. These are stabilizer representations, using the weak determinant and the two adjoints, with no hidden charges. Each scalar has normal weight one, so its fermion has weight zero. There is no new perturbative wall index from these real or conjugate representations. No new six-dimensional bulk multiplet is introduced. Messenger masses are taken equal at their threshold.",
+    "one_loop_controls": [
+      {
+        "M_GeV": 8082507594000000.0,
+        "S_M_light": [
+          100.9888088,
+          77.368601,
+          83.861827
+        ],
+        "S_messenger": [
+          233.8921449,
+          183.3060428,
+          141.6458862
+        ],
+        "S_pivot": [
+          351.2893919,
+          201.0935044,
+          88.2835012
+        ],
+        "counts": [
+          6,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          17948.5737,
+          16683.3197,
+          16581.5699,
+          7112.4913,
+          3186.5476
+        ],
+        "gaugino_GeV": [
+          4099.1844,
+          9945.6221,
+          20388.8606
+        ],
+        "gm_GeV": 400000.0,
+        "local_M_difference": [
+          55.6341936,
+          29.2811545,
+          36.6014432
+        ],
+        "loops_below_M": 1,
+        "messenger_GeV": 530880101800.0,
+        "messenger_chiral_components": 51,
+        "messenger_log_below_M": [
+          69.340871,
+          96.3067653,
+          86.6760888
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 9.273986118e+16,
+        "wall_common_S": 57.76038485,
+        "wall_over_M": 11.47414464,
+        "within_assumed_window": true
+      },
+      {
+        "M_GeV": 3724448915000000.0,
+        "S_M_light": [
+          86.7018122,
+          68.761045,
+          73.102382
+        ],
+        "S_messenger": [
+          245.1724865,
+          184.9728727,
+          136.4906517
+        ],
+        "S_pivot": [
+          351.2915323,
+          201.051516,
+          88.2547218
+        ],
+        "counts": [
+          7,
+          5,
+          3
+        ],
+        "gauge_only_sfermion_GeV": [
+          17648.4232,
+          16480.9969,
+          16368.4985,
+          6872.7444,
+          3329.6469
+        ],
+        "gaugino_GeV": [
+          4782.3527,
+          9947.6992,
+          20395.5093
+        ],
+        "gm_GeV": 400000.0,
+        "local_M_difference": [
+          41.3471971,
+          20.6735986,
+          25.8419982
+        ],
+        "loops_below_M": 1,
+        "messenger_GeV": 96131576500.0,
+        "messenger_chiral_components": 53,
+        "messenger_log_below_M": [
+          88.7435776,
+          105.6471161,
+          95.0824045
+        ],
+        "residual_bound": 1e-07,
+        "spin_action": 48.0,
+        "wall_GeV": 2.085760808e+16,
+        "wall_common_S": 54.89119952,
+        "wall_over_M": 5.600186379,
+        "within_assumed_window": false
+      }
+    ],
+    "original": "Use V144 action units S=8\u03c0\u00b2/g\u00b2. Adding the V144 heavy coefficients to the light ones gives (58/5,\u22122,2,\u22124,0). Relative to hidden SU(2) the projected running above M is (78/5,2,6). Even a wall scale just below 30 M only supplies 2 log(30) in the weak direction. This excludes generating the required splitting from these logs alone, under a zero differential boundary condition. The finite wall counterterm remains independent.",
+    "original_visible_minus_hidden2": [
+      15.6,
+      2.0,
+      6.0
+    ],
+    "selected_fit": {
+      "M_GeV": 4543882963000000.0,
+      "S_M_light": [
+        92.7657821,
+        71.7930299,
+        76.8923632
+      ],
+      "S_messenger": [
+        233.4385332,
+        180.3446252,
+        140.5043956
+      ],
+      "S_pivot": [
+        351.0403265,
+        200.6706527,
+        89.1159975
+      ],
+      "counts": [
+        7,
+        5,
+        3
+      ],
+      "gauge_only_sfermion_GeV": [
+        17879.1979,
+        16462.3935,
+        16333.8043,
+        7555.7786,
+        3556.9233
+      ],
+      "gaugino_GeV": [
+        4785.7749,
+        9966.5794,
+        20198.3937
+      ],
+      "gm_GeV": 400000.0,
+      "local_M_difference": [
+        47.411167,
+        23.7055835,
+        29.6319794
+      ],
+      "loops_below_M": 2,
+      "messenger_GeV": 431373133800.0,
+      "messenger_chiral_components": 53,
+      "messenger_log_below_M": [
+        77.8034798,
+        92.6231903,
+        83.3608712
+      ],
+      "residual_bound": 1e-07,
+      "spin_action": 48.0,
+      "wall_GeV": 3.276127627e+16,
+      "wall_common_S": 55.90186117,
+      "wall_over_M": 7.209973614,
+      "within_assumed_window": true
+    },
+    "soft": "Take \u039bG=\u03ba f/messenger and indices n. At the messenger threshold M_i=n_i \u039bG/(2 S_i), m_r\u00b2=2 sum_i C_i(r)n_i[\u039bG/(2 S_i)]\u00b2 to leading order in \u039bG/messenger. Run the gauge contributions to the pivot, neglecting Yukawa and mixing effects on soft masses. The tabulated scalar entries are Q,U,D,L,E. They do not settle electroweak symmetry breaking, the Higgs mass or the physical pole spectrum."
+  },
+  "parent_core_sha256": "92453326e131da8a61bc6f0657f2d69e1f9d617382c4bb43f1e58c2c8b2d62bb",
+  "schema": "susy_v145_radiative_wall_and_breaking_v1",
+  "six_pair_comparison": {
+    "breaking": {
+      "CW": "Use the Coleman-Weinberg supertrace over the two A,B scalar blocks, their Weyl partners and all 51 complex messenger components, subtracting at the O\u2019Raifeartaigh mass m. Fix the bare messenger mass when differentiating. The two real X curvatures are positive. The tree constant f\u00b2 is retained as the renormalized breaking energy in the subsequent gravity test, absorbing the small scheme-dependent constant from this loop.",
+      "CW_over_f_squared": 0.0027614693512,
+      "X_GeV": -1507696.7867,
+      "X_real_imag_mass_GeV": [
+        34810895.054,
+        34810896.423
+      ],
+      "action": "Write P=X+ and N=X\u2212 for the V141 wall fields with w the nonzero reference value of N. Add singlets X,A,B,T and superpotential f X + h X A\u00b2/2 + m A B + P T\u00b2/2. For each messenger use mass m0+\u03ba X N/w multiplying the invariant bilinear, with a half for a real representation. Use canonical kinetic terms near the working point. X,A,B,T have scalar weights 2,0,2,0. Their fermion weights cancel in the linear and cubic indices. The charged bilinears have weight two. The coefficient f and mass scales are new parameters.",
+      "bare_mass_GeV": 1767844236300.0,
+      "f_GeV2": 1.767844176e+19,
+      "h": 0.6,
+      "kappa": 0.04,
+      "lightest_AB_GeV": 7752850917.4,
+      "lightest_messenger_GeV": 1767843976000.0,
+      "limit": "A charged messenger branch can solve F_X=0 at X=\u2212m0/\u03ba in the frozen-wall limit. The local minimum can therefore be metastable. No decay time, microscopic origin of f or full wall backreaction follows. The heavy P,N fields are held fixed when evaluating the breaking sector.",
+      "m_over_sqrt_f": 2.0,
+      "messenger_fractional_split": 2.2626428586e-07,
+      "normal_monomials": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "one_loop_X_curvatures_GeV2": [
+        1211798414400000.0,
+        1211798509800000.0
+      ],
+      "singlet_fermion_weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "source": "On the zero-messenger branch F_B=0 forces A=0. Then the X derivative is f and cannot vanish. B and T minimize at zero and X is flat at tree level. In the A,B scalar blocks the determinants in units of f\u00b2 are mhat\u00b2(mhat\u00b2\u00b1h), where mhat=m/sqrt(f). The messenger squared masses are |m0+\u03ba X|\u00b2\u00b1\u03ba f at N=w. The fit sets \u03ba f/messenger=\u039bG. This fixes f conditionally on \u03ba and the fitted messenger mass.",
+      "sqrt_f_GeV": 4204573909.4,
+      "susy_messenger_branch_X_GeV": -44196105908000.0
+    },
+    "feedback": "After each minimization feed the shifted Spin(14) action back into the gauge equations. Recompute the three fitted scales, f and both hidden responses. Require the next action change to be below 10^(-9). The split messenger correction to an action is \u2212n_i log(1\u2212x\u00b2)/12, from the two scalar masses with x=\u03ba f/messenger\u00b2. It lies below the numerical matching tolerance and was omitted in the flow.",
+    "fit": {
+      "M_GeV": 8299863280000000.0,
+      "S_M_light": [
+        105.9021839,
+        79.9545861,
+        87.0943094
+      ],
+      "S_messenger": [
+        223.9998992,
+        178.7669689,
+        144.6609026
+      ],
+      "S_pivot": [
+        351.0261811,
+        200.7051009,
+        89.1384295
+      ],
+      "counts": [
+        6,
+        5,
+        3
+      ],
+      "gauge_only_sfermion_GeV": [
+        18127.442,
+        16605.8552,
+        16491.6274,
+        7772.4531,
+        3367.7814
+      ],
+      "gaugino_GeV": [
+        4102.2581,
+        9964.8688,
+        20193.3107
+      ],
+      "gm_GeV": 400000.0,
+      "local_M_difference": [
+        60.5475724,
+        31.8671434,
+        39.8339292
+      ],
+      "loops_below_M": 2,
+      "messenger_GeV": 1767844176000.0,
+      "messenger_chiral_components": 51,
+      "messenger_log_below_M": [
+        60.8704812,
+        84.542335,
+        76.0881015
+      ],
+      "residual_bound": 1e-07,
+      "spin_action": 47.9999963504,
+      "wall_GeV": 1.181357425e+17,
+      "wall_common_S": 58.62237747,
+      "wall_over_M": 14.23345645,
+      "within_assumed_window": true
+    },
+    "iterations": 2,
+    "max_messenger_split_threshold": 4.2662939e-14,
+    "stability": {
+      "baseline": {
+        "SU3_baryon_mixing": 0.0001870460452,
+        "baryon_min_coefficients": [
+          0.9999994585,
+          -0.0001870460426
+        ],
+        "baryon_suppression_GeV": 8299863280000000.0,
+        "bulk_actions_pre_shift": [
+          48.0,
+          80.0
+        ],
+        "delta_actions": [
+          -1.083042504e-06,
+          0.0005609807631
+        ],
+        "dimensionless_area": 5.093014045,
+        "epsilon3": 2.62309377e-12,
+        "integrated_mediator_pairs": 0,
+        "negative_real_directions_in_composite_and_moduli_block": 2,
+        "phase_Hessian_over_v3_fourth": [
+          207.122817,
+          0.6665273931
+        ],
+        "positive_energy_GeV4": 3.125238752e+38,
+        "real_action_Hessian_over_v3_fourth": [
+          0.6662734704,
+          207.123046
+        ],
+        "rho2_rho3": [
+          1.000000542,
+          0.9998130239
+        ],
+        "strict_local_minimum_on_reduced_block": false,
+        "t": 1.99998681,
+        "traceless_min_coefficients": [
+          0.9999994585,
+          0.9998129889
+        ],
+        "v2_v3_GeV": [
+          50996122500.0,
+          13442431940.0
+        ]
+      },
+      "drivers": "The 17 driver directions pair with the 17 independent invariants on the constrained chart, including both complex actions. Their Jacobian remains invertible for nonzero operator coefficients and an invertible charge matrix. In this leading approximation their quadratic block is a positive Hermitian square for positive regular kinetic terms. The spectrum statements count signs, without predicting physical pole masses. The test concerns the stationary point connected to V143. It does not classify displaced baryonic branches.",
+      "first_bracketed_zero_MB_over_v3": 49.46741,
+      "first_bracketed_zero_f_multiplier": 2.304933,
+      "limit": "This is a local calculation in a specific reduced theory. Its breaking energy is positive and large. No realistic cosmological constant, lifetime, full compact gravitational solution, visible electroweak vacuum or microscopic protection against additional soft terms has been obtained.",
+      "mediator_scan": [
+        {
+          "SU3_baryon_mixing": 0.0005275088524,
+          "baryon_min_coefficients": [
+            0.9999978935,
+            0.009472491148
+          ],
+          "baryon_suppression_GeV": 134424319400.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            57.93850352
+          ],
+          "delta_actions": [
+            -4.213048631e-06,
+            0.001581275828
+          ],
+          "dimensionless_area": 2.58235189,
+          "epsilon3": 0.01,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.0915645,
+            0.6661991669
+          ],
+          "positive_energy_GeV4": 3.125000576e+38,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6654788787,
+            207.0924552
+          ],
+          "rho2_rho3": [
+            1.000002107,
+            0.9994730469
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 3.26463786,
+          "traceless_min_coefficients": [
+            0.9999978935,
+            0.9994727691
+          ],
+          "v2_v3_GeV": [
+            50996122500.0,
+            13442431940.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.0004678125494,
+          "baryon_min_coefficients": [
+            0.9999981752,
+            0.002032187451
+          ],
+          "baryon_suppression_GeV": 268848638900.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            59.32479788
+          ],
+          "delta_actions": [
+            -3.649631618e-06,
+            0.001402453852
+          ],
+          "dimensionless_area": 2.774502978,
+          "epsilon3": 0.0025,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.0992136,
+            0.6662636741
+          ],
+          "positive_energy_GeV4": 3.12505871e+38,
+          "real_action_Hessian_over_v3_fourth": [
+            0.665625137,
+            207.0999852
+          ],
+          "rho2_rho3": [
+            1.000001825,
+            0.9995326246
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 3.078298143,
+          "traceless_min_coefficients": [
+            0.9999981752,
+            0.9995324061
+          ],
+          "v2_v3_GeV": [
+            50996122500.0,
+            13442431940.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.0004210377279,
+          "baryon_min_coefficients": [
+            0.9999983949,
+            0.0002039622721
+          ],
+          "baryon_suppression_GeV": 537697277800.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            60.71109224
+          ],
+          "delta_actions": [
+            -3.210174509e-06,
+            0.001262316202
+          ],
+          "dimensionless_area": 2.958302864,
+          "epsilon3": 0.000625,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.1045629,
+            0.6663121543
+          ],
+          "positive_energy_GeV4": 3.125099401e+38,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6657376903,
+            207.1052416
+          ],
+          "rho2_rho3": [
+            1.000001605,
+            0.9995793164
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 2.924330078,
+          "traceless_min_coefficients": [
+            0.9999983949,
+            0.9995791394
+          ],
+          "v2_v3_GeV": [
+            50996122500.0,
+            13442431940.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.000372757323,
+          "baryon_min_coefficients": [
+            0.9999986204,
+            -0.000272757323
+          ],
+          "baryon_suppression_GeV": 1344243194000.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            62.54367371
+          ],
+          "delta_actions": [
+            -2.759197073e-06,
+            0.00111764722
+          ],
+          "dimensionless_area": 3.190899028,
+          "epsilon3": 0.0001,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 2,
+          "phase_Hessian_over_v3_fourth": [
+            207.1094905,
+            0.6663602911
+          ],
+          "positive_energy_GeV4": 3.12513692e+38,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6658519745,
+            207.1100739
+          ],
+          "rho2_rho3": [
+            1.00000138,
+            0.9996275203
+          ],
+          "strict_local_minimum_on_reduced_block": false,
+          "t": 2.756864035,
+          "traceless_min_coefficients": [
+            0.9999986204,
+            0.9996273815
+          ],
+          "v2_v3_GeV": [
+            50996122500.0,
+            13442431940.0
+          ]
+        }
+      ],
+      "potential": "Let S_i=S_i0+x_i be the positive real instanton actions and \u03b8_i the two phases measured from a minimum. Work in units of v_i\u00b2 for mesons and v_i^N for baryons. The symmetric solution has dimensionless mesons \u03c1_i exp(i \u03b8_i/N_i) times the identity, with \u03c1_i=exp(\u2212x_i/N_i) and zero baryons. For SU(2) this is the two-flavor determinant form of the Pfaffian. The logarithmic metric gives G=(S_h0\u00b2\u2212S_b0\u00b2)/(S_h\u00b2\u2212S_b\u00b2). The reduced potential is G times [f\u00b2 + sum_i N_i v_i\u2074 |\u03c1_i exp(i \u03b8_i/N_i)\u22121|\u00b2]. The reference normalization G=1 is used in each matching trial. Solve both real derivatives and check the real and angular Hessians.",
+      "regime": "Freeze the massive V141 wall fields at their V143 reference point. Keep the hidden quantum constraints, unit meson driver couplings and the two complex moduli. Take canonical driver metrics and the normalized logarithmic modulus K\u00e4hler potential. To leading order retain the common gravitational prefactor multiplying f\u00b2 and the hidden driver energy. Neglect the tiny OR expectation value divided by the Planck scale, terms suppressed by composite scales over the Planck scale, mediation into the hidden strong sectors and compensating vacuum-energy terms. This tests one gravitational coupling of the breaking energy. Other K\u00e4hler couplings need separate checks.",
+      "rematching": "These mediators also change the hidden running. At fixed targets require \u039b\u2083\u2076=M_B\u00b2 M\u2074 exp(\u2212S_h0), so S_h0=80+2 log(M_B/M). Keep S_b0=48. Both mediators are visible singlets. The altered S_h0 changes the area and tensor scalar. The selected mass is 20 v\u2083, well above the hidden strong scale. Perturbative threshold logs, the holomorphic confining scale and real kinetic normalizations are identified in the same leading convention as V144.",
+      "repair": "V143 did not determine M_B. First test M_B=M, the heavy reference scale. To enhance this interaction introduce two new massive hidden SU(3) triplet pairs on the Higgs wall. One pair has W=M_B R Rbar + D_B Q\u2081 Rbar + R Q\u2082 Q\u2083, with epsilon contraction in the last term. Use another, conjugated pair for the antibaryon driver. Take scalar normal weights 2 and 0 for R and Rbar, so their fermion anomalies cancel. Eliminating them gives \u2212D_B B/M_B and its antibaryon counterpart. The sign is absorbed by the drivers. This is an extra model choice with unit Yukawas.",
+      "selected": {
+        "SU3_baryon_mixing": 0.0004678125494,
+        "baryon_min_coefficients": [
+          0.9999981752,
+          0.002032187451
+        ],
+        "baryon_suppression_GeV": 268848638900.0,
+        "bulk_actions_pre_shift": [
+          48.0,
+          59.32479788
+        ],
+        "delta_actions": [
+          -3.649631618e-06,
+          0.001402453852
+        ],
+        "dimensionless_area": 2.774502978,
+        "epsilon3": 0.0025,
+        "integrated_mediator_pairs": 2,
+        "negative_real_directions_in_composite_and_moduli_block": 0,
+        "phase_Hessian_over_v3_fourth": [
+          207.0992136,
+          0.6662636741
+        ],
+        "positive_energy_GeV4": 3.12505871e+38,
+        "real_action_Hessian_over_v3_fourth": [
+          0.665625137,
+          207.0999852
+        ],
+        "rho2_rho3": [
+          1.000001825,
+          0.9995326246
+        ],
+        "strict_local_minimum_on_reduced_block": true,
+        "t": 3.078298143,
+        "traceless_min_coefficients": [
+          0.9999981752,
+          0.9995324061
+        ],
+        "v2_v3_GeV": [
+          50996122500.0,
+          13442431940.0
+        ]
+      },
+      "transverse": "Write the meson fluctuation as traceless T plus a second-order diagonal adjustment. At fixed action, det(M)\u2212B Btilde=\u03c1^N gives N times that adjustment equal to tr(T\u00b2)/(2\u03c1)+B Btilde/\u03c1^(N\u22121). The normalized traceless quadratic energy is ||T||\u00b2+(\u03c1\u22121) Re tr(T\u00b2)/\u03c1. The baryon part is \u03b5(|B|\u00b2+|Btilde|\u00b2)+2(\u03c1\u22121) Re(B Btilde)/\u03c1^(N\u22121). For SU(2) set \u03b5=1. For SU(3) \u03b5=(v\u2083/M_B)\u00b2 when the two dimension-four superpotential operators have coefficient 1/M_B. Each lower baryon coefficient occurs in two real directions. Mixed derivatives with the action variables vanish at zero baryons and traceless components. A separate high-precision derivative along B=\u00b1Btilde verifies the sign."
+    }
+  },
+  "solution": {
+    "breaking": {
+      "CW": "Use the Coleman-Weinberg supertrace over the two A,B scalar blocks, their Weyl partners and all 53 complex messenger components, subtracting at the O\u2019Raifeartaigh mass m. Fix the bare messenger mass when differentiating. The two real X curvatures are positive. The tree constant f\u00b2 is retained as the renormalized breaking energy in the subsequent gravity test, absorbing the small scheme-dependent constant from this loop.",
+      "CW_over_f_squared": 0.0024911141374,
+      "X_GeV": -1566822.1789,
+      "X_real_imag_mass_GeV": [
+        17195692.507,
+        17195695.403
+      ],
+      "action": "Write P=X+ and N=X\u2212 for the V141 wall fields with w the nonzero reference value of N. Add singlets X,A,B,T and superpotential f X + h X A\u00b2/2 + m A B + P T\u00b2/2. For each messenger use mass m0+\u03ba X N/w multiplying the invariant bilinear, with a half for a real representation. Use canonical kinetic terms near the working point. X,A,B,T have scalar weights 2,0,2,0. Their fermion weights cancel in the linear and cubic indices. The charged bilinears have weight two. The coefficient f and mass scales are new parameters.",
+      "bare_mass_GeV": 431373118270.0,
+      "f_GeV2": 4.313730556e+18,
+      "h": 0.6,
+      "kappa": 0.04,
+      "lightest_AB_GeV": 3829710025.9,
+      "lightest_messenger_GeV": 431372855600.0,
+      "limit": "A charged messenger branch can solve F_X=0 at X=\u2212m0/\u03ba in the frozen-wall limit. The local minimum can therefore be metastable. No decay time, microscopic origin of f or full wall backreaction follows. The heavy P,N fields are held fixed when evaluating the breaking sector.",
+      "m_over_sqrt_f": 2.0,
+      "messenger_fractional_split": 9.2727163834e-07,
+      "normal_monomials": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "one_loop_X_curvatures_GeV2": [
+        295691840790000.0,
+        295691940380000.0
+      ],
+      "singlet_fermion_weights": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "source": "On the zero-messenger branch F_B=0 forces A=0. Then the X derivative is f and cannot vanish. B and T minimize at zero and X is flat at tree level. In the A,B scalar blocks the determinants in units of f\u00b2 are mhat\u00b2(mhat\u00b2\u00b1h), where mhat=m/sqrt(f). The messenger squared masses are |m0+\u03ba X|\u00b2\u00b1\u03ba f at N=w. The fit sets \u03ba f/messenger=\u039bG. This fixes f conditionally on \u03ba and the fitted messenger mass.",
+      "sqrt_f_GeV": 2076952227.7,
+      "susy_messenger_branch_X_GeV": -10784327957000.0
+    },
+    "feedback": "After each minimization feed the shifted Spin(14) action back into the gauge equations. Recompute the three fitted scales, f and both hidden responses. Require the next action change to be below 10^(-9). The split messenger correction to an action is \u2212n_i log(1\u2212x\u00b2)/12, from the two scalar masses with x=\u03ba f/messenger\u00b2. It lies below the numerical matching tolerance and was omitted in the flow.",
+    "fit": {
+      "M_GeV": 4543882957000000.0,
+      "S_M_light": [
+        92.7657806,
+        71.7930279,
+        76.8923613
+      ],
+      "S_messenger": [
+        233.4385344,
+        180.3446254,
+        140.5043951
+      ],
+      "S_pivot": [
+        351.0403265,
+        200.6706527,
+        89.1159975
+      ],
+      "counts": [
+        7,
+        5,
+        3
+      ],
+      "gauge_only_sfermion_GeV": [
+        17879.1979,
+        16462.3934,
+        16333.8043,
+        7555.7785,
+        3556.9233
+      ],
+      "gaugino_GeV": [
+        4785.7749,
+        9966.5794,
+        20198.3937
+      ],
+      "gm_GeV": 400000.0,
+      "local_M_difference": [
+        47.4111679,
+        23.7055839,
+        29.6319799
+      ],
+      "loops_below_M": 2,
+      "messenger_GeV": 431373055600.0,
+      "messenger_chiral_components": 53,
+      "messenger_log_below_M": [
+        77.8034813,
+        92.6231921,
+        83.3608729
+      ],
+      "residual_bound": 1e-07,
+      "spin_action": 47.9999975809,
+      "wall_GeV": 3.276127742e+16,
+      "wall_common_S": 55.90185889,
+      "wall_over_M": 7.209973877,
+      "within_assumed_window": true
+    },
+    "iterations": 2,
+    "max_messenger_split_threshold": 7.1652724e-13,
+    "stability": {
+      "baseline": {
+        "SU3_baryon_mixing": 0.0001239539072,
+        "baryon_min_coefficients": [
+          0.9999996411,
+          -0.0001239539046
+        ],
+        "baryon_suppression_GeV": 4543882957000000.0,
+        "bulk_actions_pre_shift": [
+          48.0,
+          80.0
+        ],
+        "delta_actions": [
+          -7.178612386e-07,
+          0.0003717926
+        ],
+        "dimensionless_area": 5.092995205,
+        "epsilon3": 2.62309377e-12,
+        "integrated_mediator_pairs": 0,
+        "negative_real_directions_in_composite_and_moduli_block": 2,
+        "phase_Hessian_over_v3_fourth": [
+          207.1243116,
+          0.6665743592
+        ],
+        "positive_energy_GeV4": 1.860813604e+37,
+        "real_action_Hessian_over_v3_fourth": [
+          0.6664060535,
+          207.1244634
+        ],
+        "rho2_rho3": [
+          1.000000359,
+          0.9998760768
+        ],
+        "strict_local_minimum_on_reduced_block": false,
+        "t": 1.999991258,
+        "traceless_min_coefficients": [
+          0.9999996411,
+          0.9998760615
+        ],
+        "v2_v3_GeV": [
+          27918581800.0,
+          7359258262.0
+        ]
+      },
+      "drivers": "The 17 driver directions pair with the 17 independent invariants on the constrained chart, including both complex actions. Their Jacobian remains invertible for nonzero operator coefficients and an invertible charge matrix. In this leading approximation their quadratic block is a positive Hermitian square for positive regular kinetic terms. The spectrum statements count signs, without predicting physical pole masses. The test concerns the stationary point connected to V143. It does not classify displaced baryonic branches.",
+      "first_bracketed_zero_MB_over_v3": 61.689116,
+      "first_bracketed_zero_f_multiplier": 2.831142,
+      "limit": "This is a local calculation in a specific reduced theory. Its breaking energy is positive and large. No realistic cosmological constant, lifetime, full compact gravitational solution, visible electroweak vacuum or microscopic protection against additional soft terms has been obtained.",
+      "mediator_scan": [
+        {
+          "SU3_baryon_mixing": 0.0003494621376,
+          "baryon_min_coefficients": [
+            0.9999986037,
+            0.009650537862
+          ],
+          "baryon_suppression_GeV": 73592582620.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            57.93850352
+          ],
+          "delta_actions": [
+            -2.792563083e-06,
+            0.001047837282
+          ],
+          "dimensionless_area": 2.582275929,
+          "epsilon3": 0.01,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.1036013,
+            0.6663568379
+          ],
+          "positive_energy_GeV4": 1.860719621e+37,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6658793812,
+            207.1041917
+          ],
+          "rho2_rho3": [
+            1.000001396,
+            0.9996507819
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 3.264717498,
+          "traceless_min_coefficients": [
+            0.9999986037,
+            0.9996506599
+          ],
+          "v2_v3_GeV": [
+            27918581800.0,
+            7359258262.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.0003099318895,
+          "baryon_min_coefficients": [
+            0.9999987905,
+            0.00219006811
+          ],
+          "baryon_suppression_GeV": 147185165200.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            59.32479788
+          ],
+          "delta_actions": [
+            -2.419094099e-06,
+            0.0009293637061
+          ],
+          "dimensionless_area": 2.774438783,
+          "epsilon3": 0.0025,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.10867,
+            0.6663995873
+          ],
+          "positive_energy_GeV4": 1.860742559e+37,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6659763283,
+            207.1091815
+          ],
+          "rho2_rho3": [
+            1.00000121,
+            0.9996902601
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 3.078355834,
+          "traceless_min_coefficients": [
+            0.9999987905,
+            0.9996901641
+          ],
+          "v2_v3_GeV": [
+            27918581800.0,
+            7359258262.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.0002789551971,
+          "baryon_min_coefficients": [
+            0.9999989361,
+            0.0003460448029
+          ],
+          "baryon_suppression_GeV": 294370330500.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            60.71109224
+          ],
+          "delta_actions": [
+            -2.127798099e-06,
+            0.0008365156362
+          ],
+          "dimensionless_area": 2.958247415,
+          "epsilon3": 0.000625,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 0,
+          "phase_Hessian_over_v3_fourth": [
+            207.1122148,
+            0.6664317155
+          ],
+          "positive_energy_GeV4": 1.860758616e+37,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6660509325,
+            207.1126647
+          ],
+          "rho2_rho3": [
+            1.000001064,
+            0.9997212003
+          ],
+          "strict_local_minimum_on_reduced_block": true,
+          "t": 2.924373466,
+          "traceless_min_coefficients": [
+            0.9999989361,
+            0.9997211226
+          ],
+          "v2_v3_GeV": [
+            27918581800.0,
+            7359258262.0
+          ]
+        },
+        {
+          "SU3_baryon_mixing": 0.0002469786984,
+          "baryon_min_coefficients": [
+            0.9999990856,
+            -0.0001469786984
+          ],
+          "baryon_suppression_GeV": 735925826200.0,
+          "bulk_actions_pre_shift": [
+            48.0,
+            62.54367371
+          ],
+          "delta_actions": [
+            -1.828869367e-06,
+            0.0007406617526
+          ],
+          "dimensionless_area": 3.190852146,
+          "epsilon3": 0.0001,
+          "integrated_mediator_pairs": 2,
+          "negative_real_directions_in_composite_and_moduli_block": 2,
+          "phase_Hessian_over_v3_fourth": [
+            207.1154802,
+            0.6664636162
+          ],
+          "positive_energy_GeV4": 1.860773421e+37,
+          "real_action_Hessian_over_v3_fourth": [
+            0.6661266827,
+            207.1158669
+          ],
+          "rho2_rho3": [
+            1.000000914,
+            0.9997531432
+          ],
+          "strict_local_minimum_on_reduced_block": false,
+          "t": 2.756895162,
+          "traceless_min_coefficients": [
+            0.9999990856,
+            0.9997530823
+          ],
+          "v2_v3_GeV": [
+            27918581800.0,
+            7359258262.0
+          ]
+        }
+      ],
+      "potential": "Let S_i=S_i0+x_i be the positive real instanton actions and \u03b8_i the two phases measured from a minimum. Work in units of v_i\u00b2 for mesons and v_i^N for baryons. The symmetric solution has dimensionless mesons \u03c1_i exp(i \u03b8_i/N_i) times the identity, with \u03c1_i=exp(\u2212x_i/N_i) and zero baryons. For SU(2) this is the two-flavor determinant form of the Pfaffian. The logarithmic metric gives G=(S_h0\u00b2\u2212S_b0\u00b2)/(S_h\u00b2\u2212S_b\u00b2). The reduced potential is G times [f\u00b2 + sum_i N_i v_i\u2074 |\u03c1_i exp(i \u03b8_i/N_i)\u22121|\u00b2]. The reference normalization G=1 is used in each matching trial. Solve both real derivatives and check the real and angular Hessians.",
+      "regime": "Freeze the massive V141 wall fields at their V143 reference point. Keep the hidden quantum constraints, unit meson driver couplings and the two complex moduli. Take canonical driver metrics and the normalized logarithmic modulus K\u00e4hler potential. To leading order retain the common gravitational prefactor multiplying f\u00b2 and the hidden driver energy. Neglect the tiny OR expectation value divided by the Planck scale, terms suppressed by composite scales over the Planck scale, mediation into the hidden strong sectors and compensating vacuum-energy terms. This tests one gravitational coupling of the breaking energy. Other K\u00e4hler couplings need separate checks.",
+      "rematching": "These mediators also change the hidden running. At fixed targets require \u039b\u2083\u2076=M_B\u00b2 M\u2074 exp(\u2212S_h0), so S_h0=80+2 log(M_B/M). Keep S_b0=48. Both mediators are visible singlets. The altered S_h0 changes the area and tensor scalar. The selected mass is 20 v\u2083, well above the hidden strong scale. Perturbative threshold logs, the holomorphic confining scale and real kinetic normalizations are identified in the same leading convention as V144.",
+      "repair": "V143 did not determine M_B. First test M_B=M, the heavy reference scale. To enhance this interaction introduce two new massive hidden SU(3) triplet pairs on the Higgs wall. One pair has W=M_B R Rbar + D_B Q\u2081 Rbar + R Q\u2082 Q\u2083, with epsilon contraction in the last term. Use another, conjugated pair for the antibaryon driver. Take scalar normal weights 2 and 0 for R and Rbar, so their fermion anomalies cancel. Eliminating them gives \u2212D_B B/M_B and its antibaryon counterpart. The sign is absorbed by the drivers. This is an extra model choice with unit Yukawas.",
+      "selected": {
+        "SU3_baryon_mixing": 0.0003099318895,
+        "baryon_min_coefficients": [
+          0.9999987905,
+          0.00219006811
+        ],
+        "baryon_suppression_GeV": 147185165200.0,
+        "bulk_actions_pre_shift": [
+          48.0,
+          59.32479788
+        ],
+        "delta_actions": [
+          -2.419094099e-06,
+          0.0009293637061
+        ],
+        "dimensionless_area": 2.774438783,
+        "epsilon3": 0.0025,
+        "integrated_mediator_pairs": 2,
+        "negative_real_directions_in_composite_and_moduli_block": 0,
+        "phase_Hessian_over_v3_fourth": [
+          207.10867,
+          0.6663995873
+        ],
+        "positive_energy_GeV4": 1.860742559e+37,
+        "real_action_Hessian_over_v3_fourth": [
+          0.6659763283,
+          207.1091815
+        ],
+        "rho2_rho3": [
+          1.00000121,
+          0.9996902601
+        ],
+        "strict_local_minimum_on_reduced_block": true,
+        "t": 3.078355834,
+        "traceless_min_coefficients": [
+          0.9999987905,
+          0.9996901641
+        ],
+        "v2_v3_GeV": [
+          27918581800.0,
+          7359258262.0
+        ]
+      },
+      "transverse": "Write the meson fluctuation as traceless T plus a second-order diagonal adjustment. At fixed action, det(M)\u2212B Btilde=\u03c1^N gives N times that adjustment equal to tr(T\u00b2)/(2\u03c1)+B Btilde/\u03c1^(N\u22121). The normalized traceless quadratic energy is ||T||\u00b2+(\u03c1\u22121) Re tr(T\u00b2)/\u03c1. The baryon part is \u03b5(|B|\u00b2+|Btilde|\u00b2)+2(\u03c1\u22121) Re(B Btilde)/\u03c1^(N\u22121). For SU(2) set \u03b5=1. For SU(3) \u03b5=(v\u2083/M_B)\u00b2 when the two dimension-four superpotential operators have coefficient 1/M_B. Each lower baryon coefficient occurs in two real directions. Mixed derivatives with the action variables vanish at zero baryons and traceless components. A separate high-precision derivative along B=\u00b1Btilde verifies the sign."
+    }
+  },
+  "terminal_decision": {
+    "closed_gates": [],
+    "conditional_radiative_fit": true,
+    "full_coupled_vacuum_verified": false,
+    "new_wall_spectrum_and_boundary": true,
+    "original_finite_kinetic_term_fixed_by_6D": false,
+    "original_high_baryon_suppression_stable_in_test": false,
+    "realistic_cosmological_constant": false,
+    "selected_reduced_stationary_point_positive": true
+  },
+  "version": "V145"
+}
